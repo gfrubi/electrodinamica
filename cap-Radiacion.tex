@@ -1,6 +1,6 @@
 \chapter{Teoría Clásica de la Radiación Electromagnética}\label{caprad}
 
-\section{Resolviendo las ecuaciones de Maxwell.}\label{resolvmax}
+\section{Resolviendo las ecuaciones de Maxwell}\label{resolvmax}
 
 Las ecuaciones de Maxwell inhomogéneas, escritas en términos de los potenciales electromagnéticos y en el gauge de Lorenz, se reducen a
 %\begin{equation}
@@ -164,7 +164,7 @@ $\vec{x}$ y en un instante $t$ dado \textit{en términos de la distribución de 
 Para entender mejor estas relaciones, considere por simplicidad el caso en que las fuentes del sistema ($\vec{\rho}$ y $\vec{J}$) son no nulas sólo en un intervalo finito de tiempo $t\in (t_{\rm i},t_{\rm f})$. Esto ocurre, por ejemplo, en un condensador inicialmente descargado, que luego se carga al ser conectado a una batería, y que luego se descarga. Si $\Psi_{\rm i}(\vec{x},t)$ representa el campo ``inicial'', en tiempos $t<t_{\rm i}$, entonces podemos usar los potenciales retardados para \textit{pre}decir el campo en tiempos posteriores: $\Psi=\Psi_{\rm i}+\Psi_{\rm ret}$, ya que $\Psi_{\rm ret}(\vec{x},t)=0$ para $t<t_{\rm i}$. Por el contrario, si la información de la que disponemos es el campo $\Psi_{\rm f}$ en tiempos posteriores $t>t_{\rm f}$ entonces podemos usar los potenciales avanzados para ``\textit{retro}decir" los valores anteriores del campo: $\Psi=\Psi_{\rm f}+\Psi_{\rm av}$, ya que 
 $\Psi_{\rm ret}(\vec{x},t)=0$ para $t>t_{\rm f}$. Note que tanto $\Psi_{\rm i}$ como $\Psi_{\rm f}$ satisfacen la ecuación de la onda homogénea.
 
-Como en general nos interesa predecir los campos producidos por una distribución de cargas y corrientes, es decir, calcular cuanto valdrán los campos electromagnéticos en el futuro, nos concentraremos en los potenciales retardados. Las expresiones para estos potenciales son similares a aquellas válidas en los casos electrostático y magnetostático, ver \eqref{perho} y \eqref{defA} respectivamente, salvo que las fuentes dentro de la integral están evaluadas en el tiempo retardado, que depende tanto del tiempo como de la posición\footnote{Note que esta propiedad no es en general válida si los potenciales satisfacen gauges distintos al de Lorenz.}. Esto muestra que los potenciales retardados en un punto $\vec{x}$ y tiempo $t$ son una \textit{superposición de términos proporcionales a las fuentes ubicadas en \textit{cada punto} $\vec{x}'$, pero en tiempos anteriores} $t_{\rm ret}$, de forma tal que el \textit{evento}\footnote{es decir, un punto determinado del espacio y del tiempo.} definido por $(ct_{\rm ret},\vec{x}')$ tiene una \textit{relación tipo luz} con el evento $(ct,\vec{x})$. Esto último significa, como se desprende de (\ref{deftret}), que
+Como en general nos interesa predecir los campos producidos por una distribución de cargas y corrientes, es decir, calcular cuánto valdrán los campos electromagnéticos en el futuro, nos concentraremos en los potenciales retardados. Las expresiones para estos potenciales son similares a aquellas válidas en los casos electrostático y magnetostático, ver \eqref{perho} y \eqref{defA} respectivamente, salvo que las fuentes dentro de la integral están evaluadas en el tiempo retardado, que depende tanto del tiempo como de la posición\footnote{Note que esta propiedad no es en general válida si los potenciales satisfacen gauges distintos al de Lorenz.}. Esto muestra que los potenciales retardados en un punto $\vec{x}$ y tiempo $t$ son una \textit{superposición de términos proporcionales a las fuentes ubicadas en \textit{cada punto} $\vec{x}'$, pero en tiempos anteriores} $t_{\rm ret}$, de forma tal que el \textit{evento}\footnote{es decir, un punto determinado del espacio y del tiempo.} definido por $(ct_{\rm ret},\vec{x}')$ tiene una \textit{relación tipo luz} con el evento $(ct,\vec{x})$. Esto último significa, como se desprende de (\ref{deftret}), que
 \begin{equation}\marginnote{relación tipo luz}
  c^2(t-t_{\rm ret})^2-|\vec{x}-\vec{x}'|^2=0.
 \end{equation}
@@ -187,7 +187,7 @@ A partir de las expresiones para los potenciales retardados en el gauge de Loren
 \vec{B}(\vec{x},t)=\frac{\mu}{4\pi} \int_V\left[
 \frac{\vec{J}(\vec{x}',t_{\rm ret})\times(\vec{x}-\vec{x}')}{\vert \vec{x}-\vec{x}'\vert^3}+ \frac{1}{c}\frac{ \dot{\vec{J}}(\vec{x}',t_{\rm ret})\times(\vec{x}-\vec{x}')}{\vert\vec{x}-\vec{x}' \vert^2} \right]dV', \label{b3}
 \end{equation}
-donde $\dot{f}(\vec{x},t)$ denota la derivada partial respecto a la variable temporal de la que depende la función $f(\vec{x},t)$, es decir $\dot{f}(\vec{x},t):=(\partial_t f)(\vec{x},t)$. Las relaciones anteriores son conocidas como \textbf{ecuaciones de Jefimenko}\footnote{\href{http://en.wikipedia.org/wiki/Jefimenko}{Oleg Jefimenko} (1922-2009): físico estadounidense.}. Note que estas expresiones para los campos eléctrico y magnético difieren de aquellas que se encontrarían directamente usando la solución de las ecuaciones inhomogéneas \eqref{EcOihE} y \eqref{EcOihB}. ?`Puede explicar por qué ocurre esto?.
+donde $\dot{f}(\vec{x},t)$ denota la derivada parcial respecto a la variable temporal de la que depende la función $f(\vec{x},t)$, es decir $\dot{f}(\vec{x},t):=(\partial_t f)(\vec{x},t)$. Las relaciones anteriores son conocidas como \textbf{ecuaciones de Jefimenko}\footnote{\href{http://en.wikipedia.org/wiki/Jefimenko}{Oleg Jefimenko} (1922-2009): físico estadounidense.}. Note que estas expresiones para los campos eléctrico y magnético difieren de aquellas que se encontrarían directamente usando la solución de las ecuaciones inhomogéneas \eqref{EcOihE} y \eqref{EcOihB}. ?`Puede explicar por qué ocurre esto?
 
 
 \section{Potenciales de Liénard-Wiechert}
@@ -328,7 +328,7 @@ La delta de Dirac impone la evaluación del integrando en el punto correspondien
 \begin{equation}
  \vec{x}'=\vec{z}(t-|\vec{x}-\vec{x}'|/c),
 \end{equation}
-para un punto evento $(ct,\vec{x})$ dado. Equivalentemente, en términos del tiempo retardado, $\vec{x}'$ debe ser evaluado en aquel punto sobre la trayectoria de la carga por donde ésta pasó en el tiempo retardado $t'$, que satisface
+para un evento $(ct,\vec{x})$ dado. Equivalentemente, en términos del tiempo retardado, $\vec{x}'$ debe ser evaluado en aquel punto sobre la trayectoria de la carga por donde ésta pasó en el tiempo retardado $t'$, que satisface
 \begin{equation}
  t'=t-\frac{1}{c}|\vec{x}-\vec{z}(t')|.
 \end{equation}
@@ -342,7 +342,7 @@ Con esto, obtenemos
 \begin{equation}
  I(\vec{x},t)=\left.\frac{f(\vec{x},\vec{x}'(\vec{y}),t)}{ 1-\vec\beta\cdot\hat{n} } \right|_{\vec{y}=\vec{0}},
 \end{equation}
-que es equivalente (\ref{Ir2}).
+que es equivalente a (\ref{Ir2}).
 
 \subsection{Ejemplo: carga en movimiento con velocidad constante}
 Consideremos el caso en que la trayectoria de la partícula es $\vec{z}(t)=\vec{v}t$, con $\vec{v}=v\hat{x}$.
@@ -404,14 +404,14 @@ Con esto, podemos escribir el campo eléctrico como
 \end{equation}
 con $\beta:=v/c$.
 
-Podemos ver de esta expresión que el campo eléctrico es similar al campo Coulombiano de una carga en reposo, pero ahora modulado por la función $(1-\beta^2)/{(1-\beta^2\sin^2\theta)^{3/2}}$ que depende tanto de la velocidad de la carga como de la orientación en espacio a través de su dependencia en $\theta$. Como consecuencia, la distribución esféricamente simétrica del campo eléctrico del caso electrostático (y/o sus líneas de campo) se ve ``comprimida'' en la dirección de movimiento por un factor $(1-\beta^2)<1$ y ``expandida'' en el plano perpendicular por un factor $(1-\beta^2)^{-1/2}>1$.
+Podemos ver de esta expresión que el campo eléctrico es similar al campo Coulombiano de una carga en reposo, pero ahora modulado por la función $(1-\beta^2)/{(1-\beta^2\sin^2\theta)^{3/2}}$ que depende tanto de la velocidad de la carga como de la orientación en el espacio a través de su dependencia en $\theta$. Como consecuencia, la distribución esféricamente simétrica del campo eléctrico del caso electrostático (y/o sus líneas de campo) se ve ``comprimida'' en la dirección de movimiento por un factor $(1-\beta^2)<1$ y ``expandida'' en el plano perpendicular por un factor $(1-\beta^2)^{-1/2}>1$.
 
 Note además que el campo magnético es proporcional al campo eléctrico en cada punto, con la relación
 \begin{equation}
 \vec{B} = \frac{1}{c^2}\vec{v}\times\vec{E}.
 \end{equation}
 
-En la sección \ref{secEjEBvc} recobraremos estos resultados usando transformaciones de Lorentz. Animaciones de estos campos pueden ser encontrados \href{http://web.mit.edu/viz/EM/visualizations/electrostatics/ElectricFieldConfigurations/MovingChargePosElec/movingChargePosElec.htm}{aquí} para el campo eléctrico y \href{http://web.mit.edu/viz/EM/visualizations/magnetostatics/MagneticFieldConfigurations/MovingChargePosMag/MovingChargePosMag.htm}{aquí} para el campo magnético \cite{MIT}.
+En la sección \ref{secEjEBvc} recobraremos estos resultados usando transformaciones de Lorentz. Animaciones de estos campos pueden ser encontradas \href{http://web.mit.edu/viz/EM/visualizations/electrostatics/ElectricFieldConfigurations/MovingChargePosElec/movingChargePosElec.htm}{aquí} para el campo eléctrico y \href{http://web.mit.edu/viz/EM/visualizations/magnetostatics/MagneticFieldConfigurations/MovingChargePosMag/MovingChargePosMag.htm}{aquí} para el campo magnético \cite{MIT}.
 
 
 \section{Campo electromagnético generado por cargas con movimiento acelerado}
@@ -492,7 +492,7 @@ Con esto, (\ref{dtRj}) y (\ref{dtR}) determinan las derivadas faltantes:
 \begin{equation}
 \boxed{\partial_t R=-\frac{c(\vec\beta\cdot\hat{n})}{1-\vec{\beta}\cdot\hat{n}}.}
 \end{equation}
-Sustitución en (\ref{dtA}) conduce entonces a
+La sustitución en (\ref{dtA}) conduce entonces a
 \begin{eqnarray}
  \partial_t \vec{A}
 &=&\frac{\mu c}{4\pi}\frac{q}{(R-\vec{\beta}\cdot\vec{R})^2}\left[\frac{1}{c}\vec{a}R+\frac{1}{c}
@@ -558,7 +558,7 @@ P_{\rm rad}(t)=\lim_{r\rightarrow\infty}\oint_S \vec{S}_{(2)}\cdot
 d\vec{S}=\frac{1}{\mu}\lim_{r\rightarrow\infty}\oint_S \left[ \left(
 \vec{E}_{(2)}\times\vec{B}_{(2)}\right) \cdot \hat{n}\right] \,r^2 d\Omega.
 \end{equation}
-En otras palabras, el sistema radía energía (``al infinito'') \textit{sólo si la
+En otras palabras, el sistema radia energía (``al infinito'') \textit{sólo si la
 carga acelera}. Por esto, $\vec{E}_{(2)}$ recibe el nombre de \textbf{campo de
 radiación} o \textbf{campo lejano}, mientras que $\vec{E}_{(1)}$ es llamado
 \textbf{campo cercano}.
@@ -677,7 +677,7 @@ La energía radiada (muy lejos de la región donde se mueve la carga) es dada po
 \left[ \left( \hat{n}-\vec{\beta}\right)\times{\vec{a}}\right]\right|^2}{\left(
 1-\hat{n}\cdot\vec{\beta}\right) ^{6}}\right|_{\rm ret}\,dt\,d\Omega .
 \end{equation}
-Considere el caso particular en que \textit{la carga acelera sólo en un cierto intervalo de tiempo}, por ejemplo, $\vec{a}(t)\neq\vec{0}$ sólo entre $t=T_1$ y $t=T_2$. La radiación emitida es entonces causada por la aceleración de la carga en ese periodo de tiempo. Sin embargo, debido a que el integrando está evaluado en el tiempo retardado $t'(\vec{x},t)$, el intervalo de tiempo en que se realiza la integración (\ref{Ecasi}) para calcular la energía radiada  (``muy lejos'') difiere del intervalo de tiempo en que la carga aceleró. ésta es una consecuencia de la velocidad finita ($c$) de propagación de las señales electromagnéticas. En el ejemplo particular analizado, la contribución a la integral sólo será no nula en un intervalo de tiempo entre $t=t_1$ y $t=t_2$, de modo que
+Considere el caso particular en que \textit{la carga acelera sólo en un cierto intervalo de tiempo}, por ejemplo, $\vec{a}(t)\neq\vec{0}$ sólo entre $t=T_1$ y $t=T_2$. La radiación emitida es entonces causada por la aceleración de la carga en ese periodo de tiempo. Sin embargo, debido a que el integrando está evaluado en el tiempo retardado $t'(\vec{x},t)$, el intervalo de tiempo en que se realiza la integración (\ref{Ecasi}) para calcular la energía radiada  (``muy lejos'') difiere del intervalo de tiempo en que la carga aceleró. Ésta es una consecuencia de la velocidad finita ($c$) de propagación de las señales electromagnéticas. En el ejemplo particular analizado, la contribución a la integral sólo será no nula en un intervalo de tiempo entre $t=t_1$ y $t=t_2$, de modo que
 \begin{equation}
  E=\frac{q^2\mu}{16\pi^2 c}\oint_\Omega\int_{t_1}^{t_2}\left.\frac{\left|\hat{n}\times
 \left[ \left( \hat{n}-\vec{\beta}\right)\times{\vec{a}}\right]\right|^2}{\left(
@@ -838,7 +838,7 @@ Obtenemos entonces que la sección diferencial de scattering es dada por
 \boxed{\frac{d\sigma}{d\Omega}  =\left(\frac{q^2\mu}{4\pi m}\right)^2\left|
 \hat{n}\times\vec{\epsilon}_0\right|^2 .}\label{seeT}
 \end{equation}
-La cantidad $r_q:={q^2\mu}/{4\pi m}=(1/{4\pi\varepsilon})({q^2}/{mc^2})$ tiene dimensiones de longitud, y juega el rol de ``\textit{tamaño efectivo}'' de la carga para el proceso de scattering considerado\footnote{Compare, por ejemplo, con la sección diferencial de scaterring de una esfera de radio $R$ impactada por pequeñas partículas de prueba (de masa despreciable): $d\sigma/d\Omega=R^2/4$, $\sigma=\pi R^2$.}. Por ejemplo, para el electrón en el vacío $r_{\rm e}=(1/{4\pi\varepsilon_0})({e^2}/{m_{\rm e}c^2})\approx 2,8\times 10^{-15}m$. Esta distancia característica (de la interacción electromagnética) del electrón es llamada \textbf{radio clásico del electrón}.
+La cantidad $r_q:={q^2\mu}/{4\pi m}=(1/{4\pi\varepsilon})({q^2}/{mc^2})$ tiene dimensiones de longitud, y juega el rol de ``\textit{tamaño efectivo}'' de la carga para el proceso de scattering considerado\footnote{Compare, por ejemplo, con la sección diferencial de scattering de una esfera de radio $R$ impactada por pequeñas partículas de prueba (de masa despreciable): $d\sigma/d\Omega=R^2/4$, $\sigma=\pi R^2$.}. Por ejemplo, para el electrón en el vacío $r_{\rm e}=(1/{4\pi\varepsilon_0})({e^2}/{m_{\rm e}c^2})\approx 2,8\times 10^{-15}m$. Esta distancia característica (de la interacción electromagnética) del electrón es llamada \textbf{radio clásico del electrón}.
 
 Para evaluar (\ref{seeT}) requerimos de una expresión explícita para
 $\left|\hat{n}\times\vec{\epsilon}_0\right|^2$. El cálculo es más sencillo si elegimos los ejes coordenados de modo que el vector de onda inicial $\vec{k}_0$ sea paralelo al eje $z$ y el vector $\epsilon_0$ paralelo al eje $x$. Ver figura \ref{fig:thomson}. En este caso, podemos escribir, $\vec{k}_0=k_0\hat{z}$, 
@@ -919,7 +919,7 @@ Como era de esperar, en este caso obtenemos una sección diferencial de scatteri
 \label{fig:thomson_2d}
 \end{figure}
 Ésta es la llamada \textbf{fórmula de Thomson} para scattering de radiación
-por cargas libres, y es apropiada para describir muchas situaciones físicas, com por ejemplo \textit{scattering de rayos X no-polarizados por electrones}, o \textit{rayos gamma por protones}. 
+por cargas libres, y es apropiada para describir muchas situaciones físicas, como por ejemplo \textit{scattering de rayos X no-polarizados por electrones}, o \textit{rayos gamma por protones}. 
 La distribución angular se muestra en la figura \ref{fig:thomson_2d}. 
 
 La \textbf{sección total de scattering}, definida en general como la integral sobre el ángulo sólido de la sección diferencial, es llamada en este caso \textbf{sección transversal de Thomson}, y es dada por
@@ -935,7 +935,7 @@ La fórmula clásica de Thomson se ajusta a las observaciones sólo para frecuen
 \frac{k'}{k}=\frac{1}{1+\frac{\hbar\omega}{mc^2}\left(  1-\cos
 \theta\right)  }, \label{Thomson}
 \end{equation}
-donde $\theta$ es el ángulo de scattering en la sistema laboratorio (el marco
+donde $\theta$ es el ángulo de scattering en el sistema laboratorio (el marco
 de referencia en reposo con la carga blanco). Un cálculo cuántico del
 scattering de fotones por partículas de carga $q$ y masa $m$ produce la sección
 transversal siguiente:
@@ -961,7 +961,7 @@ ${d\sigma}/{d\Omega}$ en función de $\theta$ para distintos valores de $x:={\hb
 \label{thomson}
 \end{figure}
 
-Nota: Además existe una expresión que incluye correcciones relativistas y de la interacción de la radiación con el momentum magnético del electrón:
+Nota: Además existe una expresión que incluye correcciones relativistas y de la interacción de la radiación con el momento magnético del electrón:
 \begin{equation}
 \frac{d\sigma }{d\Omega}=\frac{1}{2}\left(\frac{q^2\mu}{4\pi m}\right)^2
 \left(  \frac{1}{1+x\left(  1-\cos
@@ -1062,7 +1062,7 @@ de modo que
 \begin{equation}
 \boxed{\left\langle\frac{dP}{d\Omega}\right\rangle (\hat{n}) = \sum_{m=1}^{\infty}\left\langle\frac{dP_{m}}{d\Omega}\right\rangle (\hat{n}) .}
 \end{equation}
-La expresiones anteriores son válidas para cualquier fuente (compacta). Note además que la contribución correspondiente a $m=0$ será nula ya que corresponde a la parte del campo independiente del tiempo, que no tiene componente radiativa ya que decae al menos con una potencia $1/r^2$.
+Las expresiones anteriores son válidas para cualquier fuente (compacta). Note además que la contribución correspondiente a $m=0$ será nula ya que corresponde a la parte del campo independiente del tiempo, que no tiene componente radiativa ya que decae al menos con una potencia $1/r^2$.
 
 \subsubsection{Caso carga puntual}
 Para el caso del campo producido por una carga puntual, la expresión (\ref{defAm}) nos permite entonces escribir:
@@ -1279,7 +1279,7 @@ m}{c}\cos\theta\right)  \right]^2.}
 Podemos comprobar que \textit{la mayor cantidad de energía se irradia en la
 frecuencia fundamental} $\omega_1$ (es decir, para $m=1$), mientras que los
 armónicos superiores son en general suprimidos. Para movimientos
-no-relativistas ($\beta\ll 1$) sólo la frecuencia fundamental radía
+no-relativistas ($\beta\ll 1$) sólo la frecuencia fundamental radia
 significativamente.
 
  En el límite no relativista, $\beta\ll 1$, podemos usar\footnote{Ver \cite{GR00}, página 908, expresión 8.440, o \cite{AW01} página 670, expresión (11.5).}
@@ -1347,7 +1347,7 @@ llegamos a
 &=&\frac{1}{\mu c}\lim_{r\to\infty}\int_{-\infty}^{\infty}r^2\left|\tilde{\vec{E}}(\vec{x},\omega)\right|^2 d\omega. \label{dedO1}
 \end{eqnarray}
 
-Note que la igualdad entre las expresiones (\ref{dEdO0}) y (\ref{dedO1}) no es más que el resultado usualmente conocido como \textit{teorema de Parceval}.
+Note que la igualdad entre las expresiones (\ref{dEdO0}) y (\ref{dedO1}) no es más que el resultado usualmente conocido como \textit{teorema de Parseval}.
 
 Definimos la\textit{ energía radiada por unidad de ángulo sólido y por intervalo de frecuencia (angular)} ${d^2E}/{d\Omega d\omega}$, de modo que
 \begin{equation}
@@ -1447,7 +1447,7 @@ La función $g(\vec{x},t)$ puede elegirse como nula imponiendo la condición que
 \begin{equation}
 \boxed{\phi(\vec{x},t)=\frac{1}{4\pi\varepsilon}\left[\frac{\hat{r}\cdot\vec{p}}{r^2}+\frac{\hat{r}\cdot\dot{\vec{p}}}{cr}\right]_{t-{r}/{c}}.} \label{phidipid}
 \end{equation}
-Vemos de este resultado que es posible diferenciar dos regiones del espacio, determinados por cuál de los dos términos que compone el potencial escalar será predominante:
+Vemos de este resultado que es posible diferenciar dos regiones del espacio, determinadas por cuál de los dos términos que componen el potencial escalar será predominante:
 
 \subsection{Zona cercana}
 
@@ -1460,7 +1460,7 @@ es decir, en que \textit{el campo tiene la misma forma que en el caso estático}
 |\dot{p}|r\ll c|p|.
 \end{equation}
 
-\subsection{Zona de lejana o de radiación}
+\subsection{Zona lejana o de radiación}
 La \textbf{zona lejana o zona de radiación} (far zone), por otro lado, corresponde a distancias lejanas tales que $|\dot{p}|r\gg c|p|$, de modo que
 \begin{equation}
 \phi(\vec{x},t)\approx\frac{1}{4\pi\varepsilon}\left.\frac{\hat{r}\cdot\dot{\vec{p}}}{cr}\right|_{\rm ret}.
@@ -1609,7 +1609,7 @@ donde $\theta$ es ahora el ángulo entre $\ddot{\vec{\mu}}$ y $\hat{r}$. La pote
 \section{Resistencia de radiación}
 
 En un circuito eléctrico con una fuente y una resistencia, la potencia instantánea disipada (en calor) por la resistencia es dada por $P(t)=RI^2(t)$. Para el caso de corrientes periódicas, la potencia disipada promedio es entonces dada por $\left\langle P\right\rangle=R\left\langle I^2\right\rangle$.
-Análogamente, en el caso de un sistema de cargas y corrientes que radía una potencia promedio $\left\langle P_{\rm rad}\right\rangle$ y es alimentada por una corriente $I(t)$, se define la \textit{resistencia de radiación} $R_{\rm rad}$ por
+Análogamente, en el caso de un sistema de cargas y corrientes que radia una potencia promedio $\left\langle P_{\rm rad}\right\rangle$ y es alimentado por una corriente $I(t)$, se define la \textit{resistencia de radiación} $R_{\rm rad}$ por
 \begin{equation}
 R_{\rm rad}:=\frac{\left\langle P_{\rm rad}\right\rangle}{\left\langle I^2\right\rangle}.
 \end{equation}
@@ -1658,7 +1658,7 @@ Consideremos finalmente que con una misma corriente se alimenta el condensador d
 \begin{equation}
 \frac{R_{\rm rad}^{\vec\mu}}{R_{\rm rad}^{\vec{p}}}\approx 4\pi^4\left(\frac{a}{\lambda}\right)^2=\pi^2\left(\frac{2\pi a}{\lambda}\right)^2\approx 10\left(\frac{2\pi a}{\lambda}\right)^2.
 \end{equation}
-Por lo tanto, como hemos supuesto que $a\ll\lambda/2\pi$, encontramos que  $R_{\rm rad}^{\vec\mu}\ll R_{\rm rad}^{\vec{p}}$. En este sentido un pequeño condensador radía más ``eficientemente'' que una espira de similar tamaño, alimentada con la misma corriente alterna.
+Por lo tanto, como hemos supuesto que $a\ll\lambda/2\pi$, encontramos que  $R_{\rm rad}^{\vec\mu}\ll R_{\rm rad}^{\vec{p}}$. En este sentido un pequeño condensador radia más ``eficientemente'' que una espira de similar tamaño, alimentada con la misma corriente alterna.
 
 \section{Antenas lineales}
 
@@ -1691,7 +1691,7 @@ La corriente en el centro ($z=0$) es dada por
 \label{fig:antena}
 \end{figure}
 
-Consideraremos el caso en que el largo $d$ de la antena \textit{no} es despreciable comparado con la longitud de onda $\lambda=2\pi c/\omega$ de la radiación emitida. En este caso no es posible utilizar la expansión multipolar de la sección \ref{sec:emr}. Por lo tanto, para determinar los campos radiativos debemos utilizar la expresiones  (\ref{phirad}) y (\ref{Arad}). En nuestro caso, donde la corriente que circula por el sistema es conocida, basta determinar el potencial vectorial usando (\ref{Arad}), puesto que a partir de él podemos calcular el campo magnético por medio del rotor. La componente radiativa del campo eléctrico puede luego determinarse usando $\vec{E}_{\rm rad}=c\vec{B}_{\rm rad}\times\hat{r}$. Además, como en nuestro caso la distribución de corriente es lineal, (\ref{Arad}) se reduce a
+Consideraremos el caso en que el largo $d$ de la antena \textit{no} es despreciable comparado con la longitud de onda $\lambda=2\pi c/\omega$ de la radiación emitida. En este caso no es posible utilizar la expansión multipolar de la sección \ref{sec:emr}. Por lo tanto, para determinar los campos radiativos debemos utilizar las expresiones  (\ref{phirad}) y (\ref{Arad}). En nuestro caso, donde la corriente que circula por el sistema es conocida, basta determinar el potencial vectorial usando (\ref{Arad}), puesto que a partir de él podemos calcular el campo magnético por medio del rotor. La componente radiativa del campo eléctrico puede luego determinarse usando $\vec{E}_{\rm rad}=c\vec{B}_{\rm rad}\times\hat{r}$. Además, como en nuestro caso la distribución de corriente es lineal, (\ref{Arad}) se reduce a
 \begin{eqnarray}
  \vec{A}_{\rm rad}&=&\frac{\mu}{4\pi}\frac{\hat{z}}{r}\int_{-d/2}^{d/2}I(z,t-\frac{r}{c}+\frac{z}{c}\cos\theta)\,dz \\
 &=&\frac{\mu}{4\pi}\frac{\hat{z}I_0}{r}\int_{-d/2}^{d/2}\sin\left(\frac{kd}{2}-k|z|\right)\cos\left[\omega (t-\frac{r}{c}+\frac{z}{c}\cos\theta)\right]\,dz \\
@@ -1725,7 +1725,7 @@ La potencia instantánea radiada por unidad de ángulo sólido puede entonces ca
  \frac{dP}{d\Omega}&=&\frac{c}{\mu}\left|\vec{B}_{\rm rad}\right|^2 r^2\\
 &=&\frac{\mu c I_0^2}{4\pi^2}\sin^2\left[\omega\left(t-\frac{r}{c}\right)\right]\frac{\left[\cos\left(\frac{1}{2}kd\cos\theta\right)-\cos\left(\frac{1}{2}kd\right)\right]^2}{\sin^2\theta}.
 \end{eqnarray}
-Ya que el movimiento es periódico es más útil considerar la potencia promedio radiada:
+Ya que el movimiento es periódico, es más útil considerar la potencia promedio radiada:
 \begin{equation}
  \left\langle\frac{dP}{d\Omega}\right\rangle=\frac{\mu cI_0^2}{8\pi^2}\left[\frac{\cos\left(\frac{1}{2}kd\cos\theta\right)-\cos\left(\frac{1}{2}kd\right)}{\sin\theta}\right]^2.
 \end{equation}
@@ -1765,7 +1765,7 @@ Finalmente evaluando con $c\mu_0/4\pi\approx 30\, {\rm Nm\,A^{-2}s^{-1}}$, obten
  \left\langle P\right\rangle
 =36.564[\Omega]\,I_0^2.
 \end{equation}
-De aquí obtenemos que la \textit{la resistencia de radiación de una antena de media onda} es
+De aquí obtenemos que \textit{la resistencia de radiación de una antena de media onda} es
 \begin{equation}
  R_{\rm rad}\approx 73.13\,\Omega,
 \end{equation}
@@ -1899,7 +1899,7 @@ Análogamente, para el momento dipolar magnético podemos considerar la siguient
 &=&\int_V(x_jJ_i+x_iJ_j)\,dV-\int_Vx_ix_j(\partial_t\rho)\,dV \\
 &=&2M_{(ij)}-\dot{Q}_{ij}.
 \end{eqnarray}
-En otras palabras, \textit{la parte simétrica de $M_{ij}$ es igual a la variación temporal del momento cuadrupolar eléctrico}. Por otro lado, la parte antisimétrica es, por definición, proporcional al \textit{(pesudo-)vector momento dipolar magnético} $\vec{\mu}$:
+En otras palabras, \textit{la parte simétrica de $M_{ij}$ es igual a la variación temporal del momento cuadrupolar eléctrico}. Por otro lado, la parte antisimétrica es, por definición, proporcional al \textit{(pseudo-)vector momento dipolar magnético} $\vec{\mu}$:
 \begin{equation}
  M_{[ij]}=\epsilon_{ijk}\mu_k, \qquad \mu_k:=\frac{1}{2}\epsilon_{ijk}\int_Vx_jJ_k\,dV.
 \end{equation}

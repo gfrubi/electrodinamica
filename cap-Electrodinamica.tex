@@ -35,7 +35,7 @@ t)+dt\,\partial_tB_i(\vec{x},t)\right ] dS_i-\int_SB_i(\vec{x},t)dS_i\\
 &=&dt\int_S\left[v_j\,\partial_jB_i(\vec{x},t)+\partial_tB_i(\vec{x},t)\right
 ] dS_i.
 \end{eqnarray}
-En la penúltima igualdad usamos el hecho que el elemento de superficie $dS_i$ sobre la superficie $S(t)$ y $S(t+dt)$ son iguales, ya que la superficie se mueve rígidamente (es decir, con igual velocidad en cada punto). Así obtenemos que
+En la penúltima igualdad usamos el hecho que los elementos de superficie $dS_i$ sobre las superficies $S(t)$ y $S(t+dt)$ son iguales, ya que la superficie se mueve rígidamente (es decir, con igual velocidad en cada punto). Así obtenemos que
 \begin{equation}\label{dPhidt0}
  \frac{d\Phi}{dt}=\int_S\left[v_j\,\partial_jB_i(\vec{x},t)+\partial_tB_i(\vec
 {x},t)\right] dS_i.
@@ -105,7 +105,7 @@ o, en forma diferencial:
 Consideremos ahora una espira por la que circula una corriente $I$ y el campo magnético \textit{que ella misma produce}. Si $I$ no varía en el tiempo, no existe fem inducida ya que el flujo magnético por la espira permanece constante (suponemos una espira fija, en reposo). Calcularemos la energía necesaria para cambiar la corriente $I$ y el correspondiente campo magnético $\vec{B}$ en una pequeña cantidad. Durante el intervalo de tiempo $dt$ en que la corriente cambia en $dI$ y el campo magnético en $d\vec{B}$, se genera un campo eléctrico inducido y su correspondiente fem $\varepsilon$ (que en general se superponen al campo y fem que mantenían la corriente $I$ fluyendo originalmente). Este campo inducido ``intenta reducir'' el cambio de la corriente (ley de Lenz) y el campo realiza trabajo sobre las cargas en movimiento en la espira. 
 %Calcularemos la energía transferida a las cargas que se ponen en movimiento para formar la corriente inducida en una espira, debido a la inducción de Faraday. Para esto, consideraremos una espira que forma una curva cerrada $\cal C$ por la que circula una corriente inducida $I$. 
 
-Dividiremos la curva en elementos de longitud $d\vec{\ell}=d\ell \,\hat{t}$, en los que existe una carga $dq=\lambda d\ell$. El vector unitario $\hat{t}$ está definido de modo que $d\vec{\ell}$ tiene la orientación standard respecto al vector normal $\hat{n}$ a la superficie que encierra la espira. El campo eléctrico $\vec{E}$ ejerce trabajo sobre las cargas $dq$. En un intervalo de tiempo $dt$ el trabajo realizado sobre las cargas $dq$ es entonces 
+Dividiremos la curva en elementos de longitud $d\vec{\ell}=d\ell \,\hat{t}$, en los que existe una carga $dq=\lambda d\ell$. El vector unitario $\hat{t}$ está definido de modo que $d\vec{\ell}$ tiene la orientación estándar respecto al vector normal $\hat{n}$ a la superficie que encierra la espira. El campo eléctrico $\vec{E}$ ejerce trabajo sobre las cargas $dq$. En un intervalo de tiempo $dt$ el trabajo realizado sobre las cargas $dq$ es entonces 
 \begin{align}
 dq\,\vec{E}\cdot d\vec{\ell} &= (\lambda d\ell) \vec{E}\cdot (\vec{v}\,dt) \\
 &= (\lambda d\ell) \vec{E}\cdot (v\,\hat{t})\,dt \\
@@ -170,7 +170,7 @@ Usando (\ref{UHB}) podemos escribir la energía almacenada en un sistema de camp
 \begin{equation}
  \boxed{U=\int_{R^3} u_B(x)\,dV, \qquad u_B(x):=\frac{1}{2}\vec{H}(x)\cdot\vec{B}(x).}
 \end{equation}
-En el caso particular de medio lineales e isótropos la densidad de energía magnética se reduce a
+En el caso particular de medios lineales e isótropos la densidad de energía magnética se reduce a
 \begin{equation}
  u_B(x)=\frac{\mu}{2}\vec{H}^2(x)=\frac{1}{2\mu}\vec{B}^2(x).
 \end{equation}
@@ -206,7 +206,7 @@ t}\left(\vec\nabla\cdot\vec{D}\right)+\vec{\nabla}\cdot\vec{J}\\
 &=& \vec\nabla\cdot\left[\frac{\partial\vec{D}}{\partial t}
 +\vec{J}\right].
 \end{eqnarray}
-De aquí vemos que en el caso de corrientes generales (no-estáticas), $\vec{J}$ tiene divergencia no nula, pero la combinación $\vec{J}+{\partial\vec{D}}/{\partial t}$ \textit{siempre tiene divergencia nula}. A partir de esta observación, Maxwell \textit{postuló} que el lado derecho de la ecuación (\ref{cmax3}) debía ser reemplazada por la combinación $\vec{J}+{\partial\vec{D}}/{\partial t}$. En otras palabras, Maxwell postuló que a la densidad de corriente debería agregarse el término ${\partial\vec{D}}/{\partial t}$, llamado \textit{corriente de desplazamiento}.
+De aquí vemos que en el caso de corrientes generales (no-estáticas), $\vec{J}$ tiene divergencia no nula, pero la combinación $\vec{J}+{\partial\vec{D}}/{\partial t}$ \textit{siempre tiene divergencia nula}. A partir de esta observación, Maxwell \textit{postuló} que el lado derecho de la ecuación (\ref{cmax3}) debía ser reemplazado por la combinación $\vec{J}+{\partial\vec{D}}/{\partial t}$. En otras palabras, Maxwell postuló que a la densidad de corriente debería agregarse el término ${\partial\vec{D}}/{\partial t}$, llamado \textit{corriente de desplazamiento}.
 
 Con esto, las ecuaciones de Maxwell adoptan la forma:
 \begin{align}
@@ -254,7 +254,7 @@ t}+\vec{H}\cdot\frac{\partial\vec{B}}{\partial t}+
 \vec\nabla\cdot(\vec{E}\times\vec{H})
 +\vec{E}\cdot\vec{J}=0.} \label{cEem0}
 \end{equation}
-Es útil definir el \textit{vector de Poynting}\footnote{John Henry Poynting (1852-1914): físico inglés. Ver \url{http://es.wikipedia.org/wiki/John_Henry_Poynting} $\leftarrow$ \textbf{Esta página podría ser mejorada considerablemente, traduciendo la correspondiente en inglés!. ?`voluntari@s?}} como
+Es útil definir el \textit{vector de Poynting}\footnote{John Henry Poynting (1852-1914): físico inglés. Ver \url{http://es.wikipedia.org/wiki/John_Henry_Poynting} $\leftarrow$ \textbf{!`Esta página podría ser mejorada considerablemente, traduciendo la correspondiente en inglés! ?`voluntari@s?}} como
 \begin{equation}\label{defPoy}\marginnote{Vector de Poynting}
 \boxed{\vec{S}:=\vec{E}\times\vec{H}.}
 \end{equation}
@@ -315,7 +315,7 @@ es la \textbf{energía electromagnética} y, de acuerdo al \textit{teorema de tr
 \end{equation}
 es la variación de energía mecánica total de las cargas contenidas en $V$.
 
-De esta forma podemos interpretar \eqref{balanceEem} como una expresión de balance de energía. La energía total $E^{\rm em}_V+E^{\rm mec}_V$ en un volumen dado $V$, compuesta de la suma de la energía del campo electromagnético y de la energía mecánica de las cargas en $V$, es constante sólo si el flujo neto de energía transportada por el campo electromagnético en la superficie $\partial V$ es nula. Por otro lado si, por ejemplo, el campo electromagnético generado por las cargas en $V$ logra producir un flujo neto $\oint_{\partial V}\vec{S}\cdot d\vec{S}$ positivo a través de $\partial V$, entonces la energía total en $V$ necesariamente disminuirá.
+De esta forma podemos interpretar \eqref{balanceEem} como una expresión de balance de energía. La energía total $E^{\rm em}_V+E^{\rm mec}_V$ en un volumen dado $V$, compuesta de la suma de la energía del campo electromagnético y de la energía mecánica de las cargas en $V$, es constante sólo si el flujo neto de energía transportada por el campo electromagnético en la superficie $\partial V$ es nulo. Por otro lado si, por ejemplo, el campo electromagnético generado por las cargas en $V$ logra producir un flujo neto $\oint_{\partial V}\vec{S}\cdot d\vec{S}$ positivo a través de $\partial V$, entonces la energía total en $V$ necesariamente disminuirá.
 
 \section{Conservación del momentum lineal}\label{sec:momentum}
 La \textbf{fuerza total que el campo electromagnético ejerce sobre las cargas} contenidas en un volumen $V$ es dada por la fuerza de Lorentz:
@@ -425,7 +425,7 @@ momentum de campo coincide con la del flujo de energía de
 éste.
 
 \section{Conservación del momentum angular*}\label{sec:momentum_angular}
-Análogamante al caso del momentum lineal, buscamos una ecuación de balance/conservación del momento angular. El término análogo a la (densidad de) fuerza de Lorentz $f_i$ y que determina (si no hay otras fuerzas involucradas) el cambio del momentum lineal de las cargas, es ahora la \textbf{densidad de torque} (torque que el campo realiza sobre las cargas, por unidad de volumen), y está relacionado (si no hay torques no-electromagnéticos actuando) con el cambio del momento angular de las cargas. 
+Análogamente al caso del momentum lineal, buscamos una ecuación de balance/conservación del momento angular. El término análogo a la (densidad de) fuerza de Lorentz $f_i$ y que determina (si no hay otras fuerzas involucradas) el cambio del momentum lineal de las cargas, es ahora la \textbf{densidad de torque} (torque que el campo realiza sobre las cargas, por unidad de volumen), y está relacionado (si no hay torques no-electromagnéticos actuando) con el cambio del momento angular de las cargas. 
 
 Recordamos que el momento angular (con respecto al origen del sistema de coordenadas) de una partícula de momentum $\vec{p}$ ubicada en la posición $\vec{x}$ es
 \begin{equation}
@@ -472,7 +472,7 @@ _{ijk}\partial _{t}\left( x_{j}\pi _{k}\right)   \notag \\
 &= -\partial _{m}\left( \epsilon _{ijk}x_{j}T_{km}\right) +\epsilon
 _{ijk}T_{kj}-\partial _{t}\left( \epsilon _{ijk}x_{j}\pi _{k}\right) 
 \end{align}
-En el caso de un medio linear \textit{e isótropo} el tensor de tensiones $T_{ij}$ es simétrico, y por lo tanto el término $\epsilon_{ijk}T_{kj}$ se anula. Entonces,
+En el caso de un medio lineal \textit{e isótropo} el tensor de tensiones $T_{ij}$ es simétrico, y por lo tanto el término $\epsilon_{ijk}T_{kj}$ se anula. Entonces,
 \begin{equation}
 \tau_i =-\partial _{m}\left( \epsilon
 _{ijk}x_{j}T_{km}\right) -\partial _{t}\left( \epsilon _{ijk}x_{j}\pi
@@ -514,7 +514,7 @@ es el momento angular total del campo en el volumen $V$.
 
 \subsection{Campos electromagnéticos y ecuación de la onda}
 
-Consideremos un \textit{medio lineal, isótropo y homogéneo}. En este caso, a ley de Ampère-Maxwell se reduce a
+Consideremos un \textit{medio lineal, isótropo y homogéneo}. En este caso, la ley de Ampère-Maxwell se reduce a
 \begin{equation}
 \varepsilon_{ijk}\partial_jB_k=\mu\vec{J}+\varepsilon\mu\frac{\partial E_i}{\partial t}.
 \end{equation}
@@ -540,7 +540,7 @@ Similarmente, calculando la derivada con respecto al tiempo de la ley de Faraday
 De esta forma encontramos que \textit{las ecuaciones de Maxwell implican que los
 campos eléctrico y magnético satisfacen la ecuación de onda inhomogénea}. Es importante notar que \textit{no todas} las soluciones de la ecuación de onda son necesariamente soluciones de las ecuaciones de Maxwell. En otras palabras, \eqref{EcOihE} y \eqref{EcOihB} son \textit{condiciones necesarias, pero no suficientes} para que los campos satisfagan las ecuaciones de Maxwell.
 
-\textit{En regiones en libres de cargas y corrientes} \eqref{EcOihE} y \eqref{EcOihB} se reducen a la ecuación de onda homogénea para cada componente (cartesiana) de los campos eléctrico y magnético:
+\textit{En regiones libres de cargas y corrientes} \eqref{EcOihE} y \eqref{EcOihB} se reducen a la ecuación de onda homogénea para cada componente (cartesiana) de los campos eléctrico y magnético:
 \begin{equation}\label{econdaE}
 \boxed{\nabla^2E_i-\varepsilon\mu\frac{\partial^2E_i}{\partial t^2}=0.}
 \end{equation}
@@ -580,7 +580,7 @@ $v_{\rm f}:=\omega/k$,
 \begin{equation}
 v_{\rm f}=\frac{1}{\sqrt{\varepsilon\mu}},
 \end{equation}
-que además, coincide con la \textbf{velocidad de grupo}, 
+que, además, coincide con la \textbf{velocidad de grupo}, 
 \begin{equation}
 v_{\rm g} := \frac{\partial\omega}{\partial k}=\frac{1}{\sqrt{\varepsilon\mu}}=v_{\rm g}=:c.
 \end{equation}
@@ -690,7 +690,7 @@ que es una onda con polarización lineal con amplitud $\sqrt{(E_{1}^0)^2+(E_{2}^
 &= \operatorname{Re}\left[E_{1\rm c}\left(\hat{x}\pm i\hat{y}\right) e^{i(kz-\omega t)}\right]\\
 &= E_{1}^0\left[\cos(kz-\omega t+\varphi_1)\hat{x} \mp \sin(kz-\omega t+\varphi_1)\hat{y}\right].
 \end{align}
-Estas ondas tienen \textbf{polarización circular}. En el caso del signo $+$ tendremos que el vector $\vec{E}$ gira en \textit{sentido antihorario} al mirar la onda ``acercándose", y es llamada \textbf{polarización circular izquierda (LCP)}. En el otro caso, el campo girará en sentido horario y diremos que la onda tiene \textbf{polarización circular derecha (RCP)}\footnote{Warning!. No hay absoluto consenso sobre esta convención de nombres, por lo que es siempre recomendable verificar la orientación del giro del campo en cada caso. Aquí seguimos la convención descrita en \cite{Jackson}, que es la más empleada en óptica (pero opuesta, por ejemplo a la usada en \cite{Griffiths2013}!). Otra forma de referirse a ambos casos, más usada en el contexto de física de partículas, es decir que la onda tiene \textbf{helicidad positiva o negativa}, para los casos LCP y RCP respectivamente.}.
+Estas ondas tienen \textbf{polarización circular}. En el caso del signo $+$ tendremos que el vector $\vec{E}$ gira en \textit{sentido antihorario} al mirar la onda ``acercándose", y es llamada \textbf{polarización circular izquierda (LCP)}. En el otro caso, el campo girará en sentido horario y diremos que la onda tiene \textbf{polarización circular derecha (RCP)}\footnote{!`Atención! No hay absoluto consenso sobre esta convención de nombres, por lo que es siempre recomendable verificar la orientación del giro del campo en cada caso. Aquí seguimos la convención descrita en \cite{Jackson}, que es la más empleada en óptica (pero opuesta, por ejemplo, a la usada en \cite{Griffiths2013}!). Otra forma de referirse a ambos casos, más usada en el contexto de física de partículas, es decir que la onda tiene \textbf{helicidad positiva o negativa}, para los casos LCP y RCP respectivamente.}.
 
 Como vemos, el uso de amplitudes complejas es bastante útil en este caso, ya que permite escribir expresiones más compactas. Podemos introducir una nueva base de amplitudes complejas $\hat\epsilon_\pm$, definidas por
 \begin{equation}
@@ -771,7 +771,7 @@ que son las mismas relaciones obtenidas para las amplitudes (complejas) de una o
 
 
 \section{Guías de onda}
-Supondremos que la guía de onda es un conductor perfecto, de modo que $\vec{E}=\vec{0}$ en el interior del conductor. De la ley de Faraday encontramos entonces que y $\partial_t\vec{B}=\vec{0}$. Si suponemos que el campo magnético inicial es nulo, entonces $\vec{B}=\vec{0}$ para todo tiempo posterior. Las condiciones de frontera en la pared interior son
+Supondremos que la guía de onda es un conductor perfecto, de modo que $\vec{E}=\vec{0}$ en el interior del conductor. De la ley de Faraday encontramos entonces que $\partial_t\vec{B}=\vec{0}$. Si suponemos que el campo magnético inicial es nulo, entonces $\vec{B}=\vec{0}$ para todo tiempo posterior. Las condiciones de frontera en la pared interior son
 \begin{equation}\label{CdBGO}
 \vec{E}_\parallel=0, \qquad B_\perp=0
 \end{equation}
@@ -839,7 +839,7 @@ Supondremos que el ancho de la guía rectangular a lo largo de los ejes $x$ e $y
 \includegraphics[scale=0.4]{fig/fig-guia-onda-rectangular.png}
 \end{center}
 
-\subsubsection{Modos TE:} Analizaremos primero la propagación de modos TE. Entonces debemos encontrar soluciones no-triviales de la ecuación \eqref{EOBzGO} que satisfaga la condición de borde (\ref{CdBGO}b). Usando el método de separación de variables, buscamos soluciones separables de la forma
+\subsubsection{Modos TE:} Analizaremos primero la propagación de modos TE. Entonces debemos encontrar soluciones no-triviales de la ecuación \eqref{EOBzGO} que satisfagan la condición de borde (\ref{CdBGO}b). Usando el método de separación de variables, buscamos soluciones separables de la forma
 \begin{equation}
 B_z^{0,\rm sep}(x, y) = X(x) Y(y),
 \end{equation}
@@ -856,7 +856,7 @@ La condición de borde en $x=0$ y $x=a$ es $B_x=0$ y la relación \eqref{BxGO} i
 \begin{equation}
 X(x) \propto \cos(k_x x), \qquad k_x = \frac{m\pi}{a}, \quad m=0,1,2,\dots.
 \end{equation}
-Similarmente, en los bordes $y=0$ e $y=b$ implican que $(\partial_yB_z)=0$, por lo que las funciones $Y$ deben satisfacer $Y'(0)=Y'(b)=0$. Por lo tanto
+Similarmente, las condiciones en los bordes $y=0$ e $y=b$ implican que $(\partial_yB_z)=0$, por lo que las funciones $Y$ deben satisfacer $Y'(0)=Y'(b)=0$. Por lo tanto
 \begin{equation}
 Y(y) \propto \cos(k_y y), \qquad k_y = \frac{n\pi}{a}, \quad n=0,1,2,\dots.
 \end{equation}
@@ -877,13 +877,13 @@ La relación de dispersión \eqref{RelDispGOR} permite entonces escribir
 \begin{equation}\label{kGOR}
 k = \sqrt{\frac{\omega^2}{c^2} - \left(\frac{m \pi}{a}\right)^2 - \left(\frac{n \pi}{b}\right)^2}.
 \end{equation}
-Cada modo TE posible es entonces caracterizado por los valores de $m$ y $n$, y son denotamos como modos TE$_{mn}$. A partir de \eqref{kGOR} vemos que existirá una frecuencia mínima (``cutoff frequency'') $\omega_{mn}$ para cada modo: existirán modos TE propagantes sólo si $\omega>\omega_{mn}$, con
+Cada modo TE posible es entonces caracterizado por los valores de $m$ y $n$, y los denotamos como modos TE$_{mn}$. A partir de \eqref{kGOR} vemos que existirá una frecuencia mínima (``cutoff frequency'') $\omega_{mn}$ para cada modo: existirán modos TE propagantes sólo si $\omega>\omega_{mn}$, con
 \begin{equation}
 \omega_{mn} = c \sqrt{\left(\frac{m \pi}{a}\right)^2 + \left(\frac{n \pi}{b}\right)^2}.
 \end{equation}
 Si $\omega<\omega_{mn}$ entonces $k$ sería imaginario y no tendríamos una onda propagante, sino un modo que se atenuará exponencialmente.
 
-La solución correspondiente a $m=n=0$ no es un modo propagante, puesto que en este caso $B_z=B_0=\text{cte.}$, $B_x=B_y=0$ y $\vec{E}=\vec{0}$, por lo que en este caso sólo tendremos un campo magnético constate y homogéneo a lo largo de la guía.
+La solución correspondiente a $m=n=0$ no es un modo propagante, puesto que en este caso $B_z=B_0=\text{cte.}$, $B_x=B_y=0$ y $\vec{E}=\vec{0}$, por lo que en este caso sólo tendremos un campo magnético constante y homogéneo a lo largo de la guía.
 
  El modo con menor frecuencia de cutoff es el modo TE$_{10}$
 \begin{equation}
@@ -894,7 +894,7 @@ Si expresamos \eqref{kGOR} como
 \begin{equation}
 k = \sqrt{\omega^2 - \omega_{mn}^2},
 \end{equation}
-entonces podemos escribir la velocidades de fase y grupo de las ondas propagadas como
+entonces podemos escribir las velocidades de fase y grupo de las ondas propagadas como
 \begin{equation}
 v_{\rm f} = \frac{\omega}{k} = \frac{c}{\sqrt{1 - \left(\frac{\omega_{mn}}{\omega}\right)^2}} > c,
 \end{equation}
@@ -928,7 +928,7 @@ La menor frecuencia permitida para los modos TM corresponde al caso en que $n=m=
 
 Vemos de \eqref{ExGO}--\eqref{ByGO} que si $E^0_z=0$ y $B^0_z=0$ todo el campo se anula, de modo que no existen modos TEM no-triviales en una guía de onda rectangular.
 
-Es posible demostrar que \textit{en una guía de ondas completamente hueca, pero de sección transversal arbitratria, no pueden existir modos TEM}. En efecto, si $E_z=0$ y $B_z= 0$ entonces la ecuación de Gauss implica que $\partial_xE_x+\partial_yE_y=0$ y la componente $z$ de la ecuación de Faraday implica $\partial_xE_y-\partial_yE_x=0$. Entonces podemos escribir $E_x=-\partial_x\phi$, $E_y=-\partial_y\phi$ con $\nabla^2\phi=0$. Sin embargo, las condiciones de borde (\ref{CdBGO}a) implican que $\phi$ debe ser constante en el borde, y entonces la única solución para $\phi$ es una constante, que implica $E_x=E_y=0$.
+Es posible demostrar que \textit{en una guía de ondas completamente hueca, pero de sección transversal arbitraria, no pueden existir modos TEM}. En efecto, si $E_z=0$ y $B_z= 0$ entonces la ecuación de Gauss implica que $\partial_xE_x+\partial_yE_y=0$ y la componente $z$ de la ecuación de Faraday implica $\partial_xE_y-\partial_yE_x=0$. Entonces podemos escribir $E_x=-\partial_x\phi$, $E_y=-\partial_y\phi$ con $\nabla^2\phi=0$. Sin embargo, las condiciones de borde (\ref{CdBGO}a) implican que $\phi$ debe ser constante en el borde, y entonces la única solución para $\phi$ es una constante, que implica $E_x=E_y=0$.
 
 \subsection{Guía de onda circular}
 
@@ -941,7 +941,7 @@ Modos TM:
 \begin{equation}
 E_z^{0,mn}(\rho,\varphi)=E_0J_m(\frac{\alpha_{mn}\rho}{R})e^{\pm im\varphi}.
 \end{equation}
-Aquí $\alpha_{mn}$ y $\beta_{mn}$ denotan en $n$-ésimo cero de $J_m(x)$ y $J'_m(x)$, respectivamente.
+Aquí $\alpha_{mn}$ y $\beta_{mn}$ denotan el $n$-ésimo cero de $J_m(x)$ y $J'_m(x)$, respectivamente.
 
 El modo TE$_{11}$ es el que posee la menor frecuencia de corte,
 \begin{equation}
@@ -1040,7 +1040,7 @@ Esto implica, como condición necesaria y suficiente, que la función $\chi$ deb
 \end{equation}
 es decir, la ecuación de Poisson con una ``fuente'' conocida ($\vec\nabla\cdot\vec{A}_0$, dados los potenciales originales). Ya que han sido demostrados \textbf{teoremas de existencia} para esta ecuación, es decir, que ella siempre tiene soluciones, queda demostrado que es \textit{posible} imponer el gauge de Coulomb. Note, sin embargo, que la función $\chi$ que determina los nuevos potenciales que satisfacen el gauge de Coulomb \textit{no es única}, ya que si $\chi_1$ es solución de (\ref{ePchi}) entonces $\chi_2=\chi_1+\tilde\chi$ también es solución, siempre que $\tilde\chi$ sea una solución de la ecuación de Laplace ($\nabla^2\tilde\chi=0$). Existe entonces una ``\textbf{libertad remanente}'' para seguir realizando transformaciones de gauge, generadas por funciones $\tilde\chi$ que satisfacen la ecuación de Laplace, y que permiten imponer algunas condiciones\footnote{Ojo: no \textit{cualquier} condición, sino aquellas que sean compatibles con el resto de las condiciones, y con las ecuaciones de Maxwell.} adicionales a los potenciales, siempre dentro de la ``familia de potenciales'' que satisface el gauge de Coulomb.
 
-Una de las conveniencias de este gauge es que \textit{la ecuación (\ref{emiap1GC}) tiene la misma forma que en el caso electrostático}\footnote{Se dice por esto que es ``\textit{coulombiano}'', de ahí uno de los nombres asociados a este gauge.}. Debido a esto, y usando la ``libertad remanente'' mencionada anteriormente, es posible elegir\footnote{!`Pruebe esta afirmación!.} el potencial escalar de la forma siguiente:
+Una de las conveniencias de este gauge es que \textit{la ecuación (\ref{emiap1GC}) tiene la misma forma que en el caso electrostático}\footnote{Se dice por esto que es ``\textit{coulombiano}'', de ahí uno de los nombres asociados a este gauge.}. Debido a esto, y usando la ``libertad remanente'' mencionada anteriormente, es posible elegir\footnote{!`Pruebe esta afirmación!} el potencial escalar de la forma siguiente:
 \begin{equation}\label{phiGC}
 \boxed{ \phi(\vec{x},t)=\frac{1}{4\pi\varepsilon}\int\frac{\rho(\vec{x}',t)}{\left|\vec{x}-\vec{x}'\right|}dV'.}
 \end{equation}
@@ -1104,7 +1104,7 @@ $\Box:= c^{-2}{\partial^2}/{\partial t^2}-\nabla^2$,
  \Box\vec{A}=\mu\,\vec{J}.
 \end{equation}
 
-Análogamente al caso del gauge de Coulomb, puede probarse que \textit{el gauge de Lorenz siempre puede ser impuesto}, considerando que inicialmente se usen potenciales ($\phi_0$ y $\vec{A}_0$) que no lo satisfacen, y mostrando que puede encontrarse una función $\chi$ que genere la transformación de gauge apropiada para que los nuevos potenciales sí la satisfagan. En este caso, la condición sobre la función $\chi$ requerida es que
+Análogamente al caso del gauge de Coulomb, puede probarse que \textit{el gauge de Lorenz siempre puede ser impuesto}, considerando que inicialmente se usen potenciales ($\phi_0$ y $\vec{A}_0$) que no lo satisfacen, y mostrando que puede encontrarse una función $\chi$ que genere la transformación de gauge apropiada para que los nuevos potenciales sí lo satisfagan. En este caso, la condición sobre la función $\chi$ requerida es que
 \begin{eqnarray}
 0&\stackrel{!}{=}&\frac{1}{c^2}\frac{\partial\phi}{\partial t}+\vec{\nabla}\cdot\vec{A} \\
 &=&\frac{1}{c^2}\frac{\partial\ }{\partial t}\left(\phi_0+\frac{\partial\chi}{\partial t}\right)+\vec{\nabla}\cdot\left(\vec{A}_0-\vec\nabla\chi\right) \\
@@ -1116,4 +1116,4 @@ es decir, que satisfaga la ecuación de onda inhomogénea:
 \end{equation}
 La existencia de soluciones de esta ecuación está garantizada. Análogamente al caso del gauge de Coulomb, la función buscada no es única, sino que existe una libertad remanente para realizar transformaciones de gauge ``dentro del gauge de Lorenz'', generadas por funciones $\tilde\chi$ que satisfagan la ecuación de onda, $\Box\tilde\chi=0$. 
 
-El gauge de Lorenz es usado comúnmente en el contexto de la teoría de Especial de la Relatividad, ya que en el vacío (cuando $\varepsilon=\varepsilon_0$ y $\mu=\mu_0$ y por lo tanto $c=c_0$) la condición (\ref{gLorenz}) así como (\ref{emiap1gL2}) y (\ref{emiap2gL2}), \textit{mantienen su forma inalterada en cualquier sistema de referencia inercial} (son \textit{covariantes} bajo transformaciones de Lorentz). Esto tiene como consecuencia que toda expresión que involucre a los potenciales electromagnéticos (que satisfagan el gauge de Lorenz) tendrá la \textit{misma forma en todo Sistema de Referencia Inercial}. Esto no ocurre, por ejemplo, si se usan potenciales que satisfagan el gauge de Coulomb.
+El gauge de Lorenz es usado comúnmente en el contexto de la teoría Especial de la Relatividad, ya que en el vacío (cuando $\varepsilon=\varepsilon_0$ y $\mu=\mu_0$ y por lo tanto $c=c_0$) la condición (\ref{gLorenz}) así como (\ref{emiap1gL2}) y (\ref{emiap2gL2}), \textit{mantienen su forma inalterada en cualquier sistema de referencia inercial} (son \textit{covariantes} bajo transformaciones de Lorentz). Esto tiene como consecuencia que toda expresión que involucre a los potenciales electromagnéticos (que satisfagan el gauge de Lorenz) tendrá la \textit{misma forma en todo Sistema de Referencia Inercial}. Esto no ocurre, por ejemplo, si se usan potenciales que satisfagan el gauge de Coulomb.

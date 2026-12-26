@@ -12,7 +12,7 @@ En general, la interacción electromagnética entre cargas puede ser bastante co
 \subsection{Ley de Coulomb}
 
 En 1785 Coulomb\footnote{Charles Augustin de Coulomb: físico e ingeniero francés (1736-1806). Ver \url{http://es.wikipedia.org/wiki/Charles-Augustin_de_Coulomb}.} \textit{establece experimentalmente} que la fuerza entre dos cargas muy pequeñas (comparadas con la distancia que las separa, ``puntuales'') es \textit{aproximadamente}  proporcional a la magnitud de las cargas, inversamente proporcional al cuadrado de la distancia entre ellas y en la dirección que las
-une. Finalmente el sentido de la fuerza es tal que dos cargas de igual signo se repelen y dos de signos opuestos se atraen. Este resultado experimental, y por consiguiente necesariamente aproximado, es la base de la teoría de la interacción electrostática. Esta teoría \textit{asume} entonces que la fuerza entre cargas muy pequeñas (``puntuales'') es \textit{exactamente} inversamente proporcional al cuadrado de la distancia que las separa y en la dirección de la línea que los une, de modo que
+une. Finalmente el sentido de la fuerza es tal que dos cargas de igual signo se repelen y dos de signos opuestos se atraen. Este resultado experimental, y por consiguiente necesariamente aproximado, es la base de la teoría de la interacción electrostática. Esta teoría \textit{asume} entonces que la fuerza entre cargas muy pequeñas (``puntuales'') es \textit{exactamente} inversamente proporcional al cuadrado de la distancia que las separa y en la dirección de la línea que las une, de modo que
 \begin{center}
 \begin{figure}[H]
 \centerline{\includegraphics[height=4cm]{fig/fig-Coulomb.pdf}}
@@ -55,7 +55,7 @@ x_i-x^{(\alpha)}_i\right) }{\left\vert  \vec x-\vec
 x^{(\alpha)}\right\vert^3}.\label{leycoulomb-discre}
 \end{equation}
 
-El suponer que esta fuerza sea la suma (vectorial) de las fuerzas individuales que actuaría sobre la carga $q$ debido a cada una de las cargas $q^{(\alpha)}$ es llamado \textbf{principio de superposición}. Note que, como su nombre lo indica, este es un \textit{principio} en el que se basa la teoría electromagnética, ya que no es \textit{necesario a priori} que la interacción electrostática respete esta propiedad. En otras palabras, podría ocurrir (o haber ocurrido) que la fuerza que dos cargas ejercen sobre una tercera no fuese \textit{exactamente} la suma vectorial de las fuerzas que cada una de ellas ejerce individualmente. Por ejemplo, hoy sabemos que esto último es lo que efectivamente ocurre con la interacción gravitacional (!`\textit{no} satisface el principio de superposición!). En la teoría electromagnética se asume que la superposición es satisfecha en forma exacta. Como veremos, una consecuencia de este principio es que las ecuaciones que relacionan los campos eléctricos (y sus respectivas fuerzas) con las distribuciones de carga que las producen están descritas por \textit{ecuaciones} (diferenciales y/o integrales) \textit{lineales}.
+El suponer que esta fuerza sea la suma (vectorial) de las fuerzas individuales que actuarían sobre la carga $q$ debido a cada una de las cargas $q^{(\alpha)}$ es llamado \textbf{principio de superposición}. Note que, como su nombre lo indica, este es un \textit{principio} en el que se basa la teoría electromagnética, ya que no es \textit{necesario a priori} que la interacción electrostática respete esta propiedad. En otras palabras, podría ocurrir (o haber ocurrido) que la fuerza que dos cargas ejercen sobre una tercera no fuese \textit{exactamente} la suma vectorial de las fuerzas que cada una de ellas ejerce individualmente. Por ejemplo, hoy sabemos que esto último es lo que efectivamente ocurre con la interacción gravitacional (!`\textit{no} satisface el principio de superposición!). En la teoría electromagnética se asume que la superposición es satisfecha en forma exacta. Como veremos, una consecuencia de este principio es que las ecuaciones que relacionan los campos eléctricos (y sus respectivas fuerzas) con las distribuciones de carga que las producen están descritas por \textit{ecuaciones} (diferenciales y/o integrales) \textit{lineales}.
 
 
 Para una \textit{distribución continua de cargas} podemos considerar un elemento de
@@ -87,7 +87,7 @@ E_i(\vec x):=\lim_{q\rightarrow0}\frac{F_i}{q}.
 
 Note que el proceso límite ${q\rightarrow0}$ es necesario puesto que el uso de una carga $q$ de forma y magnitud arbitraria en general (mediante la interacción coulombiana) \textit{modificará la distribución de cargas original}. Si la carga $q$ es cada vez más pequeña en extensión y magnitud, entonces ésta modificará cada vez menos la distribución de carga original. En el límite ${q\rightarrow0}$, que ciertamente es una abstracción ya que en la práctica no existen cargas puntuales, ni tampoco cargas de magnitud arbitrariamente pequeña, el cuociente $F_i/q$ será independiente de la carga de prueba usada, y describirá por lo tanto una cantidad dependiente sólo de la distribución de cargas considerada como ``fuente". Esto permite entonces considerar al campo eléctrico como el campo \textit{generado por la distribución de cargas}.
 
-Con estas consideraciones, tenemos entonces que el campo eléctrico generado por un una distribución volumétrica de cargas:
+Con estas consideraciones, tenemos entonces que el campo eléctrico generado por una distribución volumétrica de cargas:
 \begin{equation}\marginnote{C. eléctrico, distribución}
 \boxed{E_i(\vec x)=\frac{1}{4\pi\varepsilon_0}\int_V\rho(x')\frac{\left(
 x_i-x_i'\right)  }{\left\vert \vec x-\vec x'\right\vert
@@ -110,7 +110,7 @@ x^{(\alpha)}\right).
 \end{equation}
 
 \subsection{Líneas de campo eléctrico}
-En electrodinámica es útil introducir el concepto de \textit{líneas de campo}. En el caso electrostático, asociado a cada configuración de campo eléctrico, descrito por el campo $E_i(\vec{x})$, es posible definir \textbf{líneas de campo eléctrico}. Cada una de estas curvas, puede modelarse usando una parametrización de la forma $x_i=x_i(\lambda)$, donde $\lambda$ es un parámetro real. Las líneas de campo son definidas como aquellas tales que sus vectores tangentes en cada punto son paralelos al vector campo eléctrico. Esto es equivalente a la condición,
+En electrodinámica es útil introducir el concepto de \textit{líneas de campo}. En el caso electrostático, asociado a cada configuración de campo eléctrico, descrito por el campo $E_i(\vec{x})$, es posible definir \textbf{líneas de campo eléctrico}. Cada una de estas curvas puede modelarse usando una parametrización de la forma $x_i=x_i(\lambda)$, donde $\lambda$ es un parámetro real. Las líneas de campo son definidas como aquellas tales que sus vectores tangentes en cada punto son paralelos al vector campo eléctrico. Esto es equivalente a la condición,
 \begin{equation}\marginnote{Líneas de campo}
 \frac{dx_i}{d\lambda}(\lambda)=E_i(\vec{x}(\lambda)). \label{dlc}
 \end{equation}
@@ -123,7 +123,7 @@ Más explícitamente, la condición (\ref{dlc}) adopta, en coordenadas cartesian
 \frac{dy}{d\lambda}(\lambda) &= {E_y}(x(\lambda),y(\lambda),z(\lambda)),\\
 \frac{dz}{d\lambda}(\lambda) &= E_z(x(\lambda),y(\lambda),z(\lambda)),
 \end{align}
-de modo que define, dadas las componentes del campo $E_x(x,y,z)$, $E_y(x,y,z)$ y $E_y(x,y,z)$, un sistema de 3 ecuaciones diferenciales ordinarias acopladas, de primer orden, y en general no-lineal, para las incógnitas $x(\lambda),y(\lambda)$ y $z(\lambda)$.
+de modo que define, dadas las componentes del campo $E_x(x,y,z)$, $E_y(x,y,z)$ y $E_y(x,y,z)$, un sistema de 3 ecuaciones diferenciales ordinarias acopladas, de primer orden, y en general no-lineales, para las incógnitas $x(\lambda),y(\lambda)$ y $z(\lambda)$.
 
 Una línea de campo particular queda determinada por la solución del sistema de ecuaciones que satisface una determinada condición inicial, por ejemplo $\vec{x}(0)=\vec{x}_0$, donde $\vec{x}_0$ es un punto dado del espacio. La correspondiente solución $\vec{x}(\lambda;\vec{x}_0)$ describirá la línea de campo que pasa por el punto $\vec{x}_0$. Para algunos ejemplos, ver la figura\footnote{Figuras generadas usando VectorFieldPlot \cite{VFP}.} \ref{fig-E}.
 
@@ -164,7 +164,7 @@ donde hemos definido el \textbf{potencial eléctrico} $\phi(\vec x)$ por
 \left\vert \vec x-\vec x'\right\vert }dV' +\text{constante}.}\label{perho}
 \end{equation}
 
-Note que es posible agregar una constante arbitraria a la definición del potencial. Por otro lado, es directo verificar que, como consecuencia directa de (\ref{E=nablaphi}), todo campo eléctrostático es irrotacional, es decir, su rotor es nulo:
+Note que es posible agregar una constante arbitraria a la definición del potencial. Por otro lado, es directo verificar que, como consecuencia directa de (\ref{E=nablaphi}), todo campo electrostático es irrotacional, es decir, su rotor es nulo:
 \begin{equation}\marginnote{C. eléctrico irrotacional}
 \boxed{\vec\nabla\times\vec{E}=\vec{0}.} \label{rotE0}
 \end{equation}
@@ -212,7 +212,7 @@ Obtenemos así la \textbf{forma diferencial de la ley de Gauss}\footnote{Carl Fr
 \begin{equation}\marginnote{Ley de Gauss diferencial}
 \boxed{\partial_iE_i =\frac{1}{\varepsilon_0}\rho(x).} \label{leygauss-dif}
 \end{equation}
-Usando el teorema de la divergencia (de Gauss!) para un volumen $V$ arbitrario
+Usando el teorema de la divergencia (!`de Gauss!) para un volumen $V$ arbitrario
 con borde $S=\partial V$, obtenemos
 \begin{eqnarray}
 \int_V\partial_iE_i\,dV  &=&\frac{1}{\varepsilon_0}\int_V\rho(x)dV ,\\
@@ -365,7 +365,7 @@ una enorme cantidad de electrones ``libres'' (es decir,  no ligados a
 los átomos, y que pueden moverse a través del conductor tan pronto como
 exista un campo eléctrico que induzca su movimiento)
 aptos para conducir la electricidad. La carga de estos electrones es
-neutralizada (a escala macroscópica) por la de los protones que están en los núcleos, que pueden considerarse fijos. Como ejemplo de conductores podemos mencionar a los metales y a los electrolitos (cambién conocidos como \textbf{soluciones iónicas}).
+neutralizada (a escala macroscópica) por la de los protones que están en los núcleos, que pueden considerarse fijos. Como ejemplo de conductores podemos mencionar a los metales y a los electrolitos (también conocidos como \textbf{soluciones iónicas}).
 
 Si un conductor es cargado, o está en presencia de cargas externas, los electrones rápidamente\footnote{Como veremos más adelante el \textit{tiempo de relajación} es del orden de $\tau=\varepsilon/\sigma$ donde $\varepsilon$ es la \textit{constante dieléctrica} del material y $\sigma$ su \textit{conductividad}. Por ejemplo, para el cobre $\tau\approx 10^{-19}$s.} se desplazan hasta una situación de \textit{equilibrio}, es decir, un \textit{estado estacionario}. En este
 estado el campo eléctrico (macroscópico) en el interior del conductor debe anularse ya que de otro modo la fuerza sobre ellos sería no nula, induciendo
@@ -383,7 +383,7 @@ $\vec{E}_1=\vec{0}$, encontramos que \textit{en cada punto de la superficie (ext
 es decir, que el campo eléctrico es normal a la superficie, y proporcional a la densidad de carga en cada punto de ésta. El potencial eléctrico, por otro lado, es necesariamente constante tanto dentro del conductor como sobre su superficie.
 
 \subsection{Sobre (dis)continuidad de los campos}
- Idealmente, al menos clásica y macroscópicamente, la distribución de carga descrita por la densidad volumétrica $\rho(\vec{x})$ debiese ser una función \textit{finita y continua} en todo punto. Como consecuencia, el campo eléctrico y el potencial serían, de acuerdo a (\ref{cerho}) y (\ref{perho}), también funciones finitas y contínuas. Sin embargo, comúnmente es \textit{conveniente} idealizar la distribución de cargas, considerando que ésta está limitada a una superficie bidimensional (es decir, de sección transversal despreciable). Este caso corresponde a considerar una densidad volumétrica $\rho$ singular (discontinua y divergente)\footnote{Por ejemplo, la densidad volumétrica correspondiente a una carga distribuida en todo el plano $xy$, con densidad superficial de carga $\sigma(x,y)$ puede escribirse como $\rho(x,y,z)=\sigma(x,y)\delta(z)$.}. En este caso, el campo eléctrico poseerá, en general, \textit{discontinuidades} en la superficie donde $\rho$ es singular, tal como analizamos en la sección \ref{secCBE}, pero será \textit{finito en todo punto}. El potencial, por otro lado, será una \textit{función continua y diferenciable por tramos}. En resumen, para distribuciones de carga singulares que incluyan distribuciones superficiales de carga, el potencial puede siempre considerarse como una función continua, el campo eléctrico (proporcional a las derivadas del potencial) puede tener discontinuidades, mientras que las segundas derivadas del potencial (proporcionales a las primeras derivadas del campo eléctrico y, a través de la ecuación de Poisson (\ref{poisson}), ligadas a la densidad volumétrica de carga) pueden poseer regiones (superficies) singulares. En el caso de que la distribución de carga se modele incluyendo cargas puntuales o líneas de carga, el potencial ya no será finito en todo punto.
+ Idealmente, al menos clásica y macroscópicamente, la distribución de carga descrita por la densidad volumétrica $\rho(\vec{x})$ debiese ser una función \textit{finita y continua} en todo punto. Como consecuencia, el campo eléctrico y el potencial serían, de acuerdo a (\ref{cerho}) y (\ref{perho}), también funciones finitas y continuas. Sin embargo, comúnmente es \textit{conveniente} idealizar la distribución de cargas, considerando que ésta está limitada a una superficie bidimensional (es decir, de sección transversal despreciable). Este caso corresponde a considerar una densidad volumétrica $\rho$ singular (discontinua y divergente)\footnote{Por ejemplo, la densidad volumétrica correspondiente a una carga distribuida en todo el plano $xy$, con densidad superficial de carga $\sigma(x,y)$ puede escribirse como $\rho(x,y,z)=\sigma(x,y)\delta(z)$.}. En este caso, el campo eléctrico poseerá, en general, \textit{discontinuidades} en la superficie donde $\rho$ es singular, tal como analizamos en la sección \ref{secCBE}, pero será \textit{finito en todo punto}. El potencial, por otro lado, será una \textit{función continua y diferenciable por tramos}. En resumen, para distribuciones de carga singulares que incluyan distribuciones superficiales de carga, el potencial puede siempre considerarse como una función continua, el campo eléctrico (proporcional a las derivadas del potencial) puede tener discontinuidades, mientras que las segundas derivadas del potencial (proporcionales a las primeras derivadas del campo eléctrico y, a través de la ecuación de Poisson (\ref{poisson}), ligadas a la densidad volumétrica de carga) pueden poseer regiones (superficies) singulares. En el caso de que la distribución de carga se modele incluyendo cargas puntuales o líneas de carga, el potencial ya no será finito en todo punto.
 
 
 \section{Solución de la ecuación de Laplace}
@@ -421,9 +421,9 @@ Luego de ubicar la esfera en el campo externo, las cargas libres en ella se reac
 \phi(r,\theta)\stackrel{!}{=}0, \qquad r<R.
 \end{equation}
 
-Por otro lado, de acuerdo a (\ref{Econd}) el campo eléctrico en la superficie externa del conductor es radial, y proporcional a la densidad de carga $\sigma$. Debido que el sistema es simétrico bajo rotaciones en torno a la dirección de $\vec{E}$, tendremos que $\phi=\phi(r,\theta)$ y $\sigma=\sigma(\theta)$. Finalmente, fuera de la esfera el potencial satisface la ec. de Laplace, por lo que éste debe tener la forma general (\ref{phiaxial}). Por lo tanto, para determinar el potencial en todo punto basta determinar los coeficientes (constantes) $a_l$ y $b_l$.
+Por otro lado, de acuerdo a (\ref{Econd}) el campo eléctrico en la superficie externa del conductor es radial, y proporcional a la densidad de carga $\sigma$. Debido a que el sistema es simétrico bajo rotaciones en torno a la dirección de $\vec{E}$, tendremos que $\phi=\phi(r,\theta)$ y $\sigma=\sigma(\theta)$. Finalmente, fuera de la esfera el potencial satisface la ec. de Laplace, por lo que éste debe tener la forma general (\ref{phiaxial}). Por lo tanto, para determinar el potencial en todo punto basta determinar los coeficientes (constantes) $a_l$ y $b_l$.
 
-Una condición necesaria es que asimptóticamente, es decir, para $r\to\infty$, el campo debe tender al campo externo inicial ya que los efectos de las cargas inducidas en la esfera serán cada vez menores en puntos cada vez más alejados, es decir, $\vec{E}\to\vec{E}_0 $. Esta condición es equivalente a 
+Una condición necesaria es que asintóticamente, es decir, para $r\to\infty$, el campo debe tender al campo externo inicial ya que los efectos de las cargas inducidas en la esfera serán cada vez menores en puntos cada vez más alejados, es decir, $\vec{E}\to\vec{E}_0 $. Esta condición es equivalente a 
 \begin{equation}
 \phi\to -E_0z+\alpha=-E_0r\cos\theta+\alpha,
 \end{equation}
@@ -527,7 +527,7 @@ Por otro lado, la función de Green no es única. Si $G_1(\vec{x},\vec{x}')$ es 
 \phi(\vec{x})= -\frac{1}{\varepsilon_0}\int_VG(\vec{x},\vec{x}') \rho(\vec{x}')dV'+\oint_{\partial V}\phi(\vec{x}')\frac{\partial G}{\partial n'}(\vec{x},\vec{x}')dS',
 \end{equation}
 
- Por otro lado, si se conoce la componente normal del campo en la frontera\footnote{condición de borde tipo Neumann.} (por ejemplo, en situaciones donde se dispone de información sobre la densidad de carga superficial en $\partial V$) entonces parece conveniente usar una función de Green tal que su derivada normal sobre la frontera sea nula. Lamentablemente, esta condición \textit{no es posible de implementar} ya que necesariamente\footnote{Use el teorema de Gauss sobre la integral de volumen de \eqref{EDPG} para verificar esto!.} debe cumplirse que
+ Por otro lado, si se conoce la componente normal del campo en la frontera\footnote{condición de borde tipo Neumann.} (por ejemplo, en situaciones donde se dispone de información sobre la densidad de carga superficial en $\partial V$) entonces parece conveniente usar una función de Green tal que su derivada normal sobre la frontera sea nula. Lamentablemente, esta condición \textit{no es posible de implementar} ya que necesariamente\footnote{!`Use el teorema de Gauss sobre la integral de volumen de \eqref{EDPG} para verificar esto!} debe cumplirse que
 \begin{equation}\label{intGn}
 \oint_{\partial V}\frac{\partial G}{\partial n'}dS'=1.
 \end{equation}
@@ -572,11 +572,11 @@ Como consecuencia, la función $U$ debe ser \textit{constante}\footnote{En princ
 
 Es importante notar que este resultado implica que, en general, es inconsistente intentar encontrar una solución de la ecuación de Poisson \textit{imponiendo simultáneamente el valor del potencial y de su derivada normal en la frontera}.
 
-Note que los teoremas anteriores implican que el campo eléctrostático en una región $V$ queda totalmente determinado por la densidad de carga en el interior del volumen $V$, y por las condiciones de borde en la frontera $\partial V$. Una de las múltiples consecuencias de este hecho es que el campo al interior de un volumen de forma arbitraria, cuya frontera es mantenida a un potencial fijo (por ejemplo, por medio de un conductor puesto ``a tierra'') es \textit{independiente de la distribución de cargas en el exterior}. De esta forma, es posible aislar una región de las influencias eléctricas externas (``\href{https://es.wikipedia.org/wiki/Jaula_de_Faraday}{jaula de Faraday}'').
+Note que los teoremas anteriores implican que el campo electrostático en una región $V$ queda totalmente determinado por la densidad de carga en el interior del volumen $V$, y por las condiciones de borde en la frontera $\partial V$. Una de las múltiples consecuencias de este hecho es que el campo al interior de un volumen de forma arbitraria, cuya frontera es mantenida a un potencial fijo (por ejemplo, por medio de un conductor puesto ``a tierra'') es \textit{independiente de la distribución de cargas en el exterior}. De esta forma, es posible aislar una región de las influencias eléctricas externas (``\href{https://es.wikipedia.org/wiki/Jaula_de_Faraday}{jaula de Faraday}'').
 
 
 \section{Método de las imágenes}
-Como vimos la sección \ref{sec:uniP}, la solución de la ecuación de Poisson, que determina el potencial electrostático y por lo tanto también el campo eléctrico, es única dadas las condiciones de borde apropiadas. Debido a esto, si
+Como vimos en la sección \ref{sec:uniP}, la solución de la ecuación de Poisson, que determina el potencial electrostático y por lo tanto también el campo eléctrico, es única dadas las condiciones de borde apropiadas. Debido a esto, si
 obtenemos, \textit{por cualquier método}, una solución que respete las condiciones de
 borde dadas, ésta es \textit{la} solución del problema en ese volumen. El \textit{método de
 las imágenes} suministra un procedimiento para encontrar una solución en
@@ -589,7 +589,7 @@ posiciones apropiadas \textit{fuera de nuestro volumen $V$ de interés} tales qu
 En otras palabras, el método de las imágenes se basa en el hecho que la
 solución para el campo eléctrico en una región finita $V$ con una
 distribución de carga conocida y potenciales dados en su superficie
-$\partial V$ pueden ser los mismos (\underline{en $V$}) que los campos generados por la
+$\partial V$ puede ser la misma (\underline{en $V$}) que la de los campos generados por la
 misma distribución de carga en $V$ \textit{y por otra distribución de carga
 diferente fuera de $V$}. Por esto, para solucionar el problema ``real'', en el
 que la distribución de carga en $V$ y los potenciales en $\partial V$ son conocidos, se
@@ -677,7 +677,7 @@ En la sección anterior hemos situado el sistema coordenado de modo que la carga
 \begin{equation}
 \vec{x}'_{\rm i} = \vec{x}'-2(\vec{x}'\cdot\hat{n})\hat{n},
 \end{equation}
-donde $\hat{n}$ es el vector unitario perpendicular a la superficie del conductor. Con esto, potencial \eqref{phicpplano} puede ser escrito en la forma siguiente:
+donde $\hat{n}$ es el vector unitario perpendicular a la superficie del conductor. Con esto, el potencial \eqref{phicpplano} puede ser escrito en la forma siguiente:
 \begin{align}
 \phi(\vec{x}) &= \frac{q}{4\pi\varepsilon_0}\left[\frac{1}{\left|\vec{x}-\vec{x}'\right|}-\frac{1}{\left|\vec{x}-\vec{x}'_{\rm i}\right|}\right] \\
 &= \frac{q}{4\pi\varepsilon_0}\left[\frac{1}{\left|\vec{x}-\vec{x}'\right|}-\frac{1}{\left|\vec{x}-\vec{x}'+2(\vec{x}'\cdot\hat{n})\hat{n}\right|}\right]
@@ -803,20 +803,20 @@ Por otro lado, si $M=1$, entonces la superficie equipotencial es el plano
 definido por $x=0$, es decir, el plano $yz$.
 
 De estos resultados, vemos que las superficies equipotenciales del sistema de
-cargas analizado son cilíndros centrados sobre el eje $x$ (a ambos lados del
-plano $yz$ eje) y un plano a potencial nulo en $x=0$. Ver figura \ref{ci04}.
+cargas analizado son cilindros centrados sobre el eje $x$ (a ambos lados del
+plano $yz$) y un plano a potencial nulo en $x=0$. Ver figura \ref{ci04}.
 %
 %Usando el método de las imágenes podemos usar este resultado para encontrar el campo en el exterior de un cilindro conductor, en el caso en que fuera de éste se ubica una  línea de carga paralela a su eje. Si 
 
 Esta información puede ser usada, por ejemplo, para encontrar el campo
 electrostático entre un plano y un cilindro, a una diferencia de potencial
 dada $V$. Si el plano se encuentra en $x=0$, a potencial nulo y el cilindro, de
-radio $R$, se ubicado en $x_{\rm c}>R$, entonces el campo puede ser determinado
+radio $R$, se ubica en $x_{\rm c}>R$, entonces el campo puede ser determinado
 considerando \textit{ambas líneas de carga como ficticias}. De las relaciones
 (\ref{phi0M}), con $\phi_0=V$, y (\ref{cilim}) podemos entonces encontrar la
 constante $M$, así como la posición, $d$, y magnitud $\lambda$ de las líneas
 de cargas ficticias del problema equivalente, en función de los datos $V$,
-$x_0$ y $R$. Considerando que $V>0$, es decir, el potencial sobre el cilindro es mayor que sobre el plano y, de acuerdo a la figura \ref{ci04} el cilíndro está a la derecha del plano\footnote{Si $V<0$ la situación es similar, luego de una reflexión respecto al plano $x=0$.} ($x_{\rm x}>0$). Luego de algo de álgebra, obtenemos
+$x_0$ y $R$. Considerando que $V>0$, es decir, el potencial sobre el cilindro es mayor que sobre el plano y, de acuerdo a la figura \ref{ci04} el cilindro está a la derecha del plano\footnote{Si $V<0$ la situación es similar, luego de una reflexión respecto al plano $x=0$.} ($x_{\rm x}>0$). Luego de algo de álgebra, obtenemos
 \begin{equation}
  M=\frac{x_{\rm c}}{R}+\sqrt{\left(\frac{x_{\rm c}}{R}\right)^2-1}, \qquad
 d=\frac{R(M^2-1)}{2M}, \qquad \lambda=\frac{2\pi\varepsilon_0V}{\ln M}.
@@ -863,7 +863,7 @@ Como consecuencia, una partícula cargada de masa $m$ y carga $q$ moviéndose en
 E=\frac{1}{2}m\vec{v}^2+q\phi(x)=\text{cte.}
 \end{equation}
 
-Podemos generalizar la expresión \eqref{Uqphi} para el caso de una distribución continua de cargas \textit{de prueba}, en un campo \textit{externo}. En otras palabras, \textit{despreciamos el campo que las mismas cargas producen}. Por simple superposición encontramos que la energía potencial de una distribución de cargas descritas por la densidad $\rho(\vec{x})$ en un campo \textit{externo} $\phi(\vec{x})$ es dado por
+Podemos generalizar la expresión \eqref{Uqphi} para el caso de una distribución continua de cargas \textit{de prueba}, en un campo \textit{externo}. En otras palabras, \textit{despreciamos el campo que las mismas cargas producen}. Por simple superposición encontramos que la energía potencial de una distribución de cargas descritas por la densidad $\rho(\vec{x})$ en un campo \textit{externo} $\phi(\vec{x})$ es dada por
 \begin{equation} \label{Urhophiext}
 U=\int \rho(\vec{x})\,\phi(\vec{x})\,dV.
 \end{equation}
@@ -893,7 +893,7 @@ $\beta$-ésima es igual a la energía potencial de la $\beta$-ésima debido al c
 de la $\alpha$-ésima.
 
 Además,  $U^{(\alpha\beta)}\to 0$, cuando  $|\vec{x}^{(\alpha)}|\to\infty$
-ó $|\vec{x}^{(\beta)}|\to\infty$. Entonces, de acuerdo a \eqref{WABDU}, \textit{podemos interpretar $U^{(\alpha\beta)}$ como la energía (trabajo) que se necesita para traer la carga
+o $|\vec{x}^{(\beta)}|\to\infty$. Entonces, de acuerdo a \eqref{WABDU}, \textit{podemos interpretar $U^{(\alpha\beta)}$ como la energía (trabajo) que se necesita para traer la carga
 $q^{(\alpha)}$ desde el infinito hasta la posición $\vec{x}^{(\alpha)}$, en el campo
 eléctrico producido por la carga $q^{(\beta)}$, fija en $\vec{x}^{(\beta)}$}, o
 viceversa.
@@ -911,7 +911,7 @@ $q^{(2)}$. La energía requerida para este paso es $U^{(31)}+U^{(32)}$. Hasta
 el momento la energía total requerida para formar el sistema de 3 cargas es
 $U^{(21)}+U^{(31)}+U^{(32)}=U^{(12)}+U^{(13)}+U^{(23)}$. Continuando
 este proceso encontramos que \textit{la energía potencial eléctrica total de un
-sistema de $N$ cargas} $q^{(\alpha)}$, con posiciones $\vec{x}^{(\alpha)}$ es dado por
+sistema de $N$ cargas} $q^{(\alpha)}$, con posiciones $\vec{x}^{(\alpha)}$ es dada por
 \begin{equation} \label{eq3.1.4}
 U=\sum_{\alpha,\beta\,(\alpha>\beta)}^N U^{(\alpha\beta)}=\frac{1}{4\pi\varepsilon_0}\,
 \sum_{\alpha,\beta\,(\alpha>\beta)}^N \frac{q^{(\alpha)}\,q^{(\beta)}}{|\vec{x}^{(\alpha)}-\vec{x}^{(\beta)}|}.
@@ -922,7 +922,7 @@ $U=({1}/{2})\sum_{\alpha,\beta\,(\alpha\ne \beta)}^N U^{(\alpha\beta)}$, de modo
 \boxed{U=\frac{1}{8\pi\varepsilon_0}\,
 \sum_{\alpha,\beta\,(\alpha\ne \beta)}^N \frac{q^{(\alpha)}\,q^{(\beta)}}{|\vec{x}^{(\alpha)}-\vec{x}^{(\beta)}|}.}
 \end{equation}
-En términos del \textit{potencial eléctrostático total en el punto $\vec{x}^{(\alpha)}$
+En términos del \textit{potencial electrostático total en el punto $\vec{x}^{(\alpha)}$
 debido a todas las otras cargas} $q^{(\beta)}$ ($\beta\ne \alpha$),
 \begin{equation}
 \phi'(\vec{x}^{(\alpha)})=\frac{1}{4\pi\varepsilon_0}\,
@@ -934,20 +934,20 @@ tenemos que
 \end{equation}
 
 \subsection{Energía potencial de una distribución continua de cargas} \label{ed3_1_2}
-En el caso de una \textit{distribución continua} de carga descrita por una densidad de carga $\rho(\vec{x})$, requerimos una expresión similar a la encontrada en la sección anterior para cargas puntuales. En el límite continuo, esperamos poder reemplazar $q^{(\alpha)}\to dq=\rho(\vec{x})\,dV$. Por otro lado, podríamos esperar que el potencial $\phi'(x^{(\alpha)})$ tienda simplemente al potencial de la distribución continua de carga, evaluado en el punto $\vec{x}$, es decir, $\phi'(x^{(\alpha)})\to\phi(\vec{x})$, ya que no tiene sentido hacer distinción, en el caso de una distribución continua, entre el campo $\phi'$ (es decir, el potencial producido por las cargas del sistema localizadas en puntos $\vec{x}'\neq\vec{x}$) y el simplemente el potencial $\phi(\vec{x})$. 
+En el caso de una \textit{distribución continua} de carga descrita por una densidad de carga $\rho(\vec{x})$, requerimos una expresión similar a la encontrada en la sección anterior para cargas puntuales. En el límite continuo, esperamos poder reemplazar $q^{(\alpha)}\to dq=\rho(\vec{x})\,dV$. Por otro lado, podríamos esperar que el potencial $\phi'(x^{(\alpha)})$ tienda simplemente al potencial de la distribución continua de carga, evaluado en el punto $\vec{x}$, es decir, $\phi'(x^{(\alpha)})\to\phi(\vec{x})$, ya que no tiene sentido hacer distinción, en el caso de una distribución continua, entre el campo $\phi'$ (es decir, el potencial producido por las cargas del sistema localizadas en puntos $\vec{x}'\neq\vec{x}$) y simplemente el potencial $\phi(\vec{x})$. 
 
 De este modo, obtenemos
 \begin{equation}\marginnote{Energía de dist. continua}
 \boxed{U= \frac{1}{2}\,\int\rho(\vec{x})\,\phi(\vec{x})\,dV.} \label{Urhophi}
 \end{equation}
 
-Es importante entender la diferencia entre \eqref{Urhophiext} y \eqref{Urhophi}. La primera expresión representa la energía potencial de una distribución de cargas \textit{en un campo externo}, \textit{despreciando el campo que ellas mismas producen} (cargas ``de prueba"), mientras que la segunda representa \textit{la energía potencial total contenida en un sistema de cargas debido su propio campo}. En otras palabras, los potenciales involucrados en \eqref{Urhophiext} y \eqref{Urhophi} son de naturaleza distinta: en la primera expresión representa el potencial externo, y en la segunda el potencial generado por las propias cargas. \textit{Sólo en el segundo caso el potencial está relacionado con la densidad por medio de la ecuación de Poisson}.
+Es importante entender la diferencia entre \eqref{Urhophiext} y \eqref{Urhophi}. La primera expresión representa la energía potencial de una distribución de cargas \textit{en un campo externo}, \textit{despreciando el campo que ellas mismas producen} (cargas ``de prueba"), mientras que la segunda representa \textit{la energía potencial total contenida en un sistema de cargas debido a su propio campo}. En otras palabras, los potenciales involucrados en \eqref{Urhophiext} y \eqref{Urhophi} son de naturaleza distinta: en la primera expresión representa el potencial externo, y en la segunda el potencial generado por las propias cargas. \textit{Sólo en el segundo caso el potencial está relacionado con la densidad por medio de la ecuación de Poisson}.
 
 Además, si bien al aplicar la integral \eqref{Urhophi} al caso de distribuciones continuas y finitas de carga se obtienen resultados finitos, al intentar aplicarla al caso de una carga \textit{puntual} (o conjuntos de cargas puntuales) se encuentra un resultado \textit{divergente}. Esto, sin embargo, es usualmente interpretado asumiendo que  una carga puntual es una \textit{idealización}: el límite en que el tamaño de la carga es nulo.
 En la práctica, consideraremos a \eqref{Urhophi} como la expresión general para la energía de una distribución general de cargas, mientras que para un conjunto de cargas puntuales usaremos (\ref{eq3.1.5}) o, alternativamente, (\ref{Wqphi}).
 
 \subsubsection{Derivación alternativa}
-Podemos derivar la expresión \eqref{Urhophi} considerando el proceso de ``construcción'' del sistema en que la densidad es aumentada paulatinamente desde 0 hasta $\rho(\vec{x})$. Si en un instante dado la densidad es, en cada punto, una fracción $\lambda$ ($0\le\lambda\le 1$) de la densidad total, es decir, si la densidad es $\lambda\rho(\vec{x})$, entonces el potencial generado por esta densidad es $\phi_\lambda(\vec{x})=\lambda\phi(\vec{x})$, ya que las la ecuación que determina el potencial a partir de la densidad de carga (la ec. de Poisson (\ref{poisson})) es lineal. Entonces el trabajo necesario para aumentar la fracción de carga desde $\lambda$ hasta $\lambda+d\lambda$ es el trabajo necesario para transportar las cargas $dq=d\lambda\,\rho(\vec{x})dV$ desde el infinito hasta sus posiciones finales, en el campo $\phi_\lambda(\vec{x})$. Por lo tanto, el trabajo total requerido para aumentar la densidad de carga en una fracción $d\lambda$ es dado por:
+Podemos derivar la expresión \eqref{Urhophi} considerando el proceso de ``construcción'' del sistema en que la densidad es aumentada paulatinamente desde 0 hasta $\rho(\vec{x})$. Si en un instante dado la densidad es, en cada punto, una fracción $\lambda$ ($0\le\lambda\le 1$) de la densidad total, es decir, si la densidad es $\lambda\rho(\vec{x})$, entonces el potencial generado por esta densidad es $\phi_\lambda(\vec{x})=\lambda\phi(\vec{x})$, ya que la ecuación que determina el potencial a partir de la densidad de carga (la ec. de Poisson (\ref{poisson})) es lineal. Entonces el trabajo necesario para aumentar la fracción de carga desde $\lambda$ hasta $\lambda+d\lambda$ es el trabajo necesario para transportar las cargas $dq=d\lambda\,\rho(\vec{x})dV$ desde el infinito hasta sus posiciones finales, en el campo $\phi_\lambda(\vec{x})$. Por lo tanto, el trabajo total requerido para aumentar la densidad de carga en una fracción $d\lambda$ es dado por:
 \begin{align}
 dW &= \int_V dq\,\phi_\lambda(\vec{x}) \\
 &= \int_V \left[d\lambda\,\rho(\vec{x})\,dV\right]\left[\lambda\phi(\vec{x})\right] \\
@@ -964,7 +964,7 @@ Si tenemos un sistema de cargas que pueda ser separado en dos subsistemas, el pr
 \begin{equation}
 \rho(x)=\rho_1(x)+\rho_2(x),
 \end{equation}
-ya suponemos que las regiones donde $\rho_2(x)$ y $\rho_2(x)$ son no nulas son disjuntas. Además, en un punto cualquiera el potencial es dado por
+ya que suponemos que las regiones donde $\rho_1(x)$ y $\rho_2(x)$ son no nulas son disjuntas. Además, en un punto cualquiera el potencial es dado por
 \begin{equation}
 \phi(x)=\phi_1(x)+\phi_2(x).
 \end{equation}
@@ -1016,7 +1016,7 @@ cargas, a través de la densidad de energía $u_E(\vec{x})$.
 \caption{Energía almacenada en un condensador de placas paralelas.}
 \label{fig:cpp}
 \end{figure}
-Considere un condensador de placas paralelas, como se muestra en la figura \ref{fig:cpp}. Despreciando efectos de borde, es decir, considerando que dentro de la región limitada por las placas en campo eléctrico es homogéneo y fuera de ella es nulo, y además despreciando el espesor de las placas, podemos modelar la densidad de carga como
+Considere un condensador de placas paralelas, como se muestra en la figura \ref{fig:cpp}. Despreciando efectos de borde, es decir, considerando que dentro de la región limitada por las placas el campo eléctrico es homogéneo y fuera de ella es nulo, y además despreciando el espesor de las placas, podemos modelar la densidad de carga como
 \begin{equation}
 \rho(\vec{x})=\sigma\delta(x)-\sigma\delta(x-d), 
 \end{equation}
@@ -1026,7 +1026,7 @@ El campo eléctrico entre las placas (que puede obtenerse fácilmente usando la 
 \begin{equation}
 \vec{E}=\frac{\sigma}{\varepsilon_0}\hat{x}=E\hat{x}, \qquad 0<x<d,
 \end{equation}
-donde $\sigma$ es la densidad total de carga por unidad de superficie (en cada placa ubicada en $x=0$). Con esto, podemos evaluar la energía \eqref{UuE} (el campo eléctrico sólo es no nulo entre las placas, que encerrar un volumen $V=Ad$):
+donde $\sigma$ es la densidad total de carga por unidad de superficie (en cada placa ubicada en $x=0$). Con esto, podemos evaluar la energía \eqref{UuE} (el campo eléctrico sólo es no nulo entre las placas, que encierran un volumen $V=Ad$):
 \begin{equation} 
 U=\int u_E(\vec{x})\,dV=\frac{\varepsilon_0}{2}\,
 \vec{E}^2 V=\frac{\varepsilon_0}{2}\,
@@ -1121,7 +1121,7 @@ por
 \begin{equation}
 \boxed{Q_{i_1\cdots i_n}:=\int_V \rho(\vec x)\,x_{i_1}\dots x_{i_n}\,dV,}
 \end{equation}
-podemos expresar un campo eléctrostático general por medio de la
+podemos expresar un campo electrostático general por medio de la
 \textit{expansión multipolar}
 \begin{equation}
  \boxed{\phi(\vec
@@ -1208,7 +1208,7 @@ etc.
 \subsubsection{Momento cuadrupolar sin traza}\label{MCSM}
 El momento cuadrupolar (\ref{mom4}) es un tensor \textit{simétrico}, por lo
 que tiene ${3\cdot (3+1)}/{2}=6$ componentes linealmente independientes (que
-hay que calcular!). Sin embargo, debido a que este tensor siempre está
+hay que calcular). Sin embargo, debido a que este tensor siempre está
 multiplicado en la expansión multipolar del potencial por
 $\left({3\,x_i\,x_j}/{r^5}-{\delta_{ij}}/{r^3}\right)$, puede
 verificarse que no todas las componentes de $Q_{ij}$ contribuyen a la
@@ -1240,7 +1240,7 @@ $\tilde{Q}_{23}$, ya que $\tilde{Q}_{21}=\tilde{Q}_{12}$,
 $\tilde{Q}_{31}=\tilde{Q}_{13}$, $\tilde{Q}_{32}=\tilde{Q}_{23}$ y
 $\tilde{Q}_{33}=-\tilde{Q}_{11}-\tilde{Q}_{22}$) (pero, por otro lado, la integral que se necesita calcular es algo más complicada).
 
-Además, el momento cuadrupolar (con o sin traza), por ser un tensor \textit{simétrico} de segundo rango, puede ser diagonalizado, es decir, es posible encontrar sus vectores (y valores) propios, que definen direcciones ``principales'', ortogonales entre si. En el sistema coordenado definido por estas tres direcciones principales el momento cuadrupolar adopta una forma diagonal.
+Además, el momento cuadrupolar (con o sin traza), por ser un tensor \textit{simétrico} de segundo rango, puede ser diagonalizado, es decir, es posible encontrar sus vectores (y valores) propios, que definen direcciones ``principales'', ortogonales entre sí. En el sistema coordenado definido por estas tres direcciones principales el momento cuadrupolar adopta una forma diagonal.
 
 
 \subsubsection{Monopolo ideal}
@@ -1372,7 +1372,7 @@ Q_{ij}(\partial_iE_j)(\vec{x}) \nonumber \\
 \end{eqnarray}
 Por lo tanto, obtenemos que la energía potencial de una distribución de
 carga, caracterizada por sus momentos multipolares, en un \textit{campo externo}
-es dado por
+es dada por
 \begin{equation} \label{eq3.3.4}
 \boxed{U=Q\,\phi(\vec{x})-\vec{p}\cdot\vec{E}(\vec{x})-\frac{1}{2}\,Q_{ij}
 \,\partial_iE_j(\vec{x})+\cdots .}
@@ -1389,10 +1389,10 @@ en esta expresión también es posible usar un momento cuadrupolar redefinido
 como se discutió en la sección (\ref{MCSM}). En particular puede usarse el
 momento cuadrupolar sin traza. La energía potencial calculada usando distintos
 momentos cuadrupolares equivalentes es la misma puesto que un término
-proporcional a $\delta_{ij}$ contribuira con un término proporcional a
+proporcional a $\delta_{ij}$ contribuirá con un término proporcional a
 $\delta_{ij}(\partial_iE_j)=\partial_iE_i$, que es cero en virtud de la ley de
 Gauss y el hecho que $\vec{E}$ describe un \textit{campo eléctrico externo},
-es decir, un campo generados por fuentes fuera de la región bajo
+es decir, un campo generado por fuentes fuera de la región bajo
 consideración.
 
 
@@ -1428,7 +1428,7 @@ Q\,E_i(\vec{x})+p_j(\partial_jE_i)(\vec{x})+\cdots+\frac{1}{n!}Q_{i_1\cdots i_n}
 El primer término, $Q\vec{E}(\vec{x})$, es nuevamente la contribución monopolar correspondiente a la fuerza sobre una carga puntual. La contribución
 dipolar es ahora proporcional al gradiente del campo eléctrico. Usando el hecho que el campo electrostático satisface
 $\partial_iE_j=\partial_jE_i$ podemos expresar el término dipolar como $\partial_i(p_jE_j)$,
-es decir.
+es decir,
 \begin{equation} \label{eq3.3.12}
 \boxed{\vec{F}(\vec{x}) =
 Q\vec{E}(\vec{x})-\vec{\nabla}\left(-\vec{p}\cdot\vec{E}(\vec{x})\right)+\cdots.
@@ -1485,8 +1485,8 @@ externo. La magnitud del torque es dada por
 
 \section{Electrostática macroscópica}
 Hasta ahora hemos estudiado las propiedades de los campos
-electrostáticos \textit{en el vacío} y en el interior de \textit{condutores ideales}.
-Estamos ahora interesados en las propiedades el campo eléctrico \textit{macroscópico} en el interior de un material \textit{aislante}. El término macroscópico se refiere al campo promedio en una pequeña región que, sin embargo, es grande comparada con el tamaño de las moléculas que constituyen el material.
+electrostáticos \textit{en el vacío} y en el interior de \textit{conductores ideales}.
+Estamos ahora interesados en las propiedades del campo eléctrico \textit{macroscópico} en el interior de un material \textit{aislante}. El término macroscópico se refiere al campo promedio en una pequeña región que, sin embargo, es grande comparada con el tamaño de las moléculas que constituyen el material.
 
 Consideraremos entonces materiales aislantes, también llamados \textit{dieléctricos}, en los que las cargas internas no tienen la
 libertad de desplazarse distancias macroscópicas (conducir) en presencia de un
@@ -1494,7 +1494,7 @@ campo eléctrico aplicado, sino que están confinadas por la estructura
 atómica/molecular del material. La mayoría de los materiales son, en buena
 aproximación, dieléctricos.
 
-En presencia de un campo eléctrico los dieléctricos \textit{redistribuyen sus cargas} constituyentes. éstas no pueden desplazarse distancias macroscópicas,
+En presencia de un campo eléctrico los dieléctricos \textit{redistribuyen sus cargas} constituyentes. Éstas no pueden desplazarse distancias macroscópicas,
 como ocurre en los conductores, sino sólo distancias del orden de magnitud determinado por su estructura molecular.
 Estos pequeños desplazamientos de carga tienen, sin embargo, consecuencias
 que se acumulan hasta ser perceptibles a escalas macroscópicas.
@@ -1528,7 +1528,7 @@ total de las cargas contenidas en un volumen finito $V$ es dado por
 \begin{equation}\label{pintPdV}
  \vec{p}_V=\int_V \vec{P}(x)\,dV.
 \end{equation}
-Por otro lado, sabemos que el potencial generado por un dipolo ideal de momento dipolar $\vec{p}$ ubicado en un punto con coordenadas $\vec{x}'$ es de la forma \eqref{phip}. Luego, el potencial generado por una pequeña región de un medio polarizado con elemento de volumen $dV'$ y polarización $\vec{P}$ es dada por
+Por otro lado, sabemos que el potencial generado por un dipolo ideal de momento dipolar $\vec{p}$ ubicado en un punto con coordenadas $\vec{x}'$ es de la forma \eqref{phip}. Luego, el potencial generado por una pequeña región de un medio polarizado con elemento de volumen $dV'$ y polarización $\vec{P}$ es dado por
 \begin{equation}
 d\phi(x)=\frac{1}{4\pi\varepsilon_0}\frac{(x_j-x_j')P_j(x')\,dV'}{|\vec{x}-\vec{
 x}'|^3}.
@@ -1551,7 +1551,7 @@ Usando la identidad (\ref{id01}) podemos escribir
 &=\partial_i'\left(\frac{P_i(x')}{|\vec{x}-\vec{x}'|}\right)-\frac{
 (\partial_i'P'_i)(x')} {|\vec{x}-\vec{ x}'|}.
 \end{align}
-De esta forma, considerando que la integral sobre los términos que dependen de la polarización están confinados al volumen $V$ del material (lo que no necesariamente es así para el término conteniendo las cargas libres), podemos escribir
+De esta forma, considerando que la integral sobre los términos que dependen de la polarización está confinada al volumen $V$ del material (lo que no necesariamente es así para el término conteniendo las cargas libres), podemos escribir
 \begin{align}
 \phi(x)& =\frac{1}{4\pi\varepsilon_0}\int\frac{\rho_{\rm ext}(x')}{|x_i-x_i'|}dV'-\frac{1}{4\pi\varepsilon_0}\int_V\frac{1}
 {|\vec{x}-\vec{x}'|}\partial_i'P_idV'+\frac{1}{4\pi\varepsilon_0}\int_{
@@ -1568,7 +1568,7 @@ donde
 \begin{equation}
 \boxed{\rho_P:=-\vec{\nabla}\cdot\vec{P},}
 \end{equation}
-es la \textit{densidad (volumétrica) de carga de polarización}, (definida en cada punto del material), más una
+es la \textit{densidad (volumétrica) de carga de polarización} (definida en cada punto del material), más una
 \textit{densidad de carga de polarización de superficie},
 \begin{equation}
 \boxed{\sigma_P:=\vec{P}\cdot\hat{n},}
@@ -1618,7 +1618,7 @@ La utilidad de usar $\vec{D}$ en lugar de $\vec{E}$ en esta ``ley de Gauss"
 \label{diel02}
 \end{figure}
 Consideremos una carga (externa) $Q$ situada en el centro de una
-esfera dieléctrica \textit{isótropa}, ver figura \ref{diel02}, podemos encontrar el vector de desplazamiento aplicando (\ref{GaussD}). Debido a la simetría del sistema (ya que asumimos que el dieléctrico es \textit{isótropo}, ver secciones \ref{sec:aniso} y \ref{sec:iso}), tendremos que $\vec{D}(\vec{x})=D(r)\hat{r}$. Eligiendo una superficie Gaussiana esférica de radio $r$ centrada en la carga $Q$, encontramos entonces que
+esfera dieléctrica \textit{isótropa}, ver figura \ref{diel02}. Podemos encontrar el vector de desplazamiento aplicando (\ref{GaussD}). Debido a la simetría del sistema (ya que asumimos que el dieléctrico es \textit{isótropo}, ver secciones \ref{sec:aniso} y \ref{sec:iso}), tendremos que $\vec{D}(\vec{x})=D(r)\hat{r}$. Eligiendo una superficie Gaussiana esférica de radio $r$ centrada en la carga $Q$, encontramos entonces que
 \begin{equation}
  D(r)\oint_S dS=D(r)4\pi r^2=Q,
 \end{equation}
@@ -1634,12 +1634,12 @@ Cada medio se caracteriza por la polarización $\vec{P}(\vec{x})$ que presenta,
 dados los campos/cargas externas. Esta polarización $\vec{P}(\vec{x})$ depende
 entonces de los campos/cargas externas y de la constitución atómica/molecular
 del material (y en principio de otras propiedades, como la temperatura,
-presión, etc). 
+presión, etc.). 
 %Equivalentemente, esta información acerca de las propiedades
 %del material puede expresarse en la relación entre el campo eléctrico
 %$\vec{E}(\vec{x})$ y el vector desplazamiento eléctrico $\vec{D}(\vec{x})$.
 
-En un elemento de volumen dado del medio éste modificará su distribución microscópica de cargas como respuesta al campo eléctrico ``total"\,que actúa sobre este elemento, hasta finalmente adoptar un cierta polarización. Podemos, por tanto, considerar que $\vec{P}=\vec{P}(\vec{E})$ o, equivalentemente
+En un elemento de volumen dado del medio éste modificará su distribución microscópica de cargas como respuesta al campo eléctrico ``total"\,que actúa sobre este elemento, hasta finalmente adoptar una cierta polarización. Podemos, por tanto, considerar que $\vec{P}=\vec{P}(\vec{E})$ o, equivalentemente
 $\vec{D}=\vec{D}(\vec{E})$. Esta última relación es llamada
 \textit{relación constitutiva} del medio. El problema es que el campo
 $\vec{E}(\vec{x})$ en un punto dado (con vector de polarización $\vec{P}(\vec{x})$ y
@@ -1654,7 +1654,7 @@ En otras palabras, en general la polarización que se presentará en un medio es
 
 Existe una gran variedad de medios materiales con propiedades eléctricas
 diferentes e interesantes. Existen por ejemplo medios que tienen \textit{polarización
-no nula aún en ausencia de campos/cargas externas}. Estos medios son conocidos
+no nula aun en ausencia de campos/cargas externas}. Estos medios son conocidos
 como \textit{electretos} (análogos eléctricos de los imanes permanentes), y 
 \textit{ferroeléctricos} (que presentan polarización no nula bajo una cierta
 temperatura crítica, de Curie, análogamente a los ferromagnetos). Un ejemplo
@@ -1676,7 +1676,7 @@ f_{ij}(\vec{x},\vec{x}',t,t')\,{E}_j(\vec{x}',t')\,dV' dt',
 \end{equation}
 donde $f_{ij}(\vec{x},\vec{x}',t,t')$ es un cierto tensor que describe las
 propiedades del medio. Como la polarización y por tanto el vector
-desplazamiento en un punto $\vec{x}$ del medio están influenciadas en forma
+desplazamiento en un punto $\vec{x}$ del medio están influenciados en forma
 más determinante por lo que le ocurre al material en la inmediata vecindad de
 $\vec{x}$ es de esperar que la función $f_{ij}(\vec{x},\vec{x}',t,t')$ sea
 concentrada en torno a $\vec{x}$, es decir, que decaiga rápidamente para
@@ -1700,7 +1700,7 @@ E_jE_k(\partial_j\partial_k P_i)_{\vec{E}=\vec{0}}+\cdots,
 \end{equation}
 que esperamos sea útil para campos eléctricos suficientemente débiles (en el
 presente contexto sólo podemos saber \textit{a posteriori} qué tan débil
-requiere ser el campo). Note que en el lado derecho de (\ref{expP}) las derivadas $\partial_i$ denotan derivadas respecto a la componente $i$-ésima del campo eléctrico, es decir $\partial_iP_j={\partial P_j}/{\partial E_i}$, etc.. Las cantidades $(P_i)_{\vec{E}=\vec{0}}$,
+requiere ser el campo). Note que en el lado derecho de (\ref{expP}) las derivadas $\partial_i$ denotan derivadas respecto a la componente $i$-ésima del campo eléctrico, es decir $\partial_iP_j={\partial P_j}/{\partial E_i}$, etc. Las cantidades $(P_i)_{\vec{E}=\vec{0}}$,
 $(\partial_jP_i)_{\vec{E}=\vec{0}}$,
 $(\partial_j\partial_k P_i)_{\vec{E}=\vec{0}}$, etc. son
 tensores (cartesianos) que asumen diferentes valores para cada material y pueden ser
@@ -1753,11 +1753,11 @@ polarización no será en general paralela al campo eléctrico (excepto para las
 direcciones preferentes dadas por las direcciones principales. Ver sección
 \ref{secDP}.), esto como
 resultado de la estructura microscópica del material (típicamente, cristales),
-que tienen como consecuencia que el material se polarize en algunas direcciones
+que tienen como consecuencia que el material se polarice en algunas direcciones
 más fácilmente que en otras.
 
 
-Note que en el caso más general en que se consideran campos eléctricos dependientes del tiempo (esto es necesario, por ejemplo, en el caso de propagación de ondas electromagnéticas), aún cuando un medio pueda considerarse lineal y local respecto a su dependencia con la posición, la relación constitutiva es de la forma
+Note que en el caso más general en que se consideran campos eléctricos dependientes del tiempo (esto es necesario, por ejemplo, en el caso de propagación de ondas electromagnéticas), aun cuando un medio pueda considerarse lineal y local respecto a su dependencia con la posición, la relación constitutiva es de la forma
 \begin{equation}
 D_i(x,t)=\int f_{ij}(t,t')E_j(x,t')\,dt'.
 \end{equation}
@@ -1826,7 +1826,7 @@ Para un material homogéneo e isótropo, esta ecuación se reduce a
  \boxed{\nabla^2\phi=-\frac{1}{\varepsilon}\rho_{\rm ext},}
 \end{equation}
 que tiene la misma forma (matemáticamente, es la \textit{misma} ecuación) que
-en caso del campo en el vacío ($\varepsilon=\varepsilon_0$). Finalmente, en
+en el caso del campo en el vacío ($\varepsilon=\varepsilon_0$). Finalmente, en
 regiones fuera de cargas externas (!`\,pero \textit{no} de cargas de
 polarización!), el potencial satisface la ecuación de Laplace. Como
 consecuencia, es posible usar las técnicas conocidas para solucionar esta ecuación, por ejemplo, expansión en funciones especiales, o funciones de Green, en el caso de los dieléctricos.
@@ -1857,11 +1857,11 @@ correspondiendo a si los valores propios son todos diferentes o iguales. Si
 todos los valores propios son iguales, el material es isótropo, puesto que en
 ese caso $\kappa_{ij}=\lambda\,\delta_{ij}$. Si dos valores propios son iguales
 y uno diferente, se dice que el material es \textit{uniaxial} (puesto que
-tienen una dirección distintiva, aquella descrita por el vector propio del
+tiene una dirección distintiva, aquella descrita por el vector propio del
 valor propio distinto a los otros dos. Esta dirección es llamada \textit{eje
 óptico}). Un ejemplo de material uniaxial natural es la Calcita ($CaCO_3$). En
 materiales uniaxiales la propagación de la luz presenta el fenómeno llamado
-\textit{birefringencia}, en los que la luz en su interior se propaga, en
+\textit{birefringencia}, en el que la luz en su interior se propaga, en
 general, por dos trayectorias diferentes (rayo ``ordinario''\, y
 ``extraordinario'') correspondientes a dos índices de refracción diferentes.
 Además, es posible inducir anisotropía (y por tanto, en general,
@@ -1901,7 +1901,7 @@ Niobiato de litio 	&	LiNbO$_3$	&	2.272	& 	2.187
 Fluoruro de magnesio 	&	MgF$_2$		&	1.380	& 	1.385	
 %& 	+0.006	
 \\
-Quarzo 			&	SiO$_2$		&	1.544	& 	1.553	
+Cuarzo 			&	SiO$_2$		&	1.544	& 	1.553	
 %& 	+0.009	
 \\
 Rubí 			& Al$_2$O$_3$:Cr	&	1.770 	&	1.762	
@@ -1938,7 +1938,7 @@ Bórax 	 		&Na$_2$B$_4$O$_7$·10H$_2$O& 	1.447	& 	1.469	& 	1.472	\\
 Sulfato de magnesio		&  MgSO$_4$·7(H$_2$O)	& 	1.433	& 	1.455	& 	1.461	\\
 %Biotita		&			&  	1.595	& 	1.640	& 	1.640	\\
 %Moscovita		&			&  	1.563	& 	1.596	& 	1.601	\\
-Olivina			& 	(Mg,Fe)2SiO	& 	1.640	& 	1.660	& 	1.680	\\
+Olivina			& 	(Mg,Fe)$_2$SiO$_4$	& 	1.640	& 	1.660	& 	1.680	\\
 Perovskita		& 	CaTiO$_3$	& 	2.300	& 	2.340	& 	2.380	%\\
 %Topacio			&			&  	1.618	& 	1.620	& 	1.627	\\
 %Ulexita			&			&  	1.490	& 	1.510	& 	1.520	
@@ -1954,7 +1954,7 @@ que en (\ref{divD}) el factor $\varepsilon_0$ está ausente y que la densidad de
 \begin{figure}[!h]
 \centerline{\includegraphics[height=5cm]{fig/fig-dielectrico-condicion-borde-01.pdf}}
 \caption{La componente normal del vector desplazamiento puede ser discontinua
-si existen cargas externas en el la interfase entre dos dieléctrico.}
+si existen cargas externas en la interfase entre dos dieléctricos.}
 \label{CF1}
 \end{figure}
 \begin{equation}\label{saltoDn}
@@ -1996,10 +1996,10 @@ Dividiendo (\ref{Etid}) por (\ref{Enid}) (asumiendo naturalmente que $E_1$ y $E_
  \frac{\tan\alpha_1}{\kappa_1}=\frac{\tan\alpha_2}{\kappa_2}.
 \end{equation}
 
-\subsubsection{Ejemplo: Esféra dieléctrica en un campo eléctrico externo uniforme}
+\subsubsection{Ejemplo: Esfera dieléctrica en un campo eléctrico externo uniforme}
 Aquí consideraremos el ejemplo de una esfera dieléctrica (lineal e isótropa) de radio $R$ y constante dieléctrica $\kappa_1$ sumergida en un medio de constante dieléctrica $\kappa_2$ y en presencia de un campo externo constante $\vec{E}_0$.
 
-En este caso no existen cargas externas en el dominio considerado (las únicas cargas externas del problema serían aquellas que generan el campo externo, que consideraremos están ubicadas muy lejos de la esfera). Entonces el potencial eléctrico, de acuerdo a (\ref{Poissond}), satisface la ecuación de Laplace tando dentro ($r\le R$) como fuera ($r\ge R$) de la esfera. Resolveremos el problema en coordenadas esféricas orientando el eje $z$ en la dirección de $\vec{E}_0$. Entonces, debido a la simetría del problema (recuerde que los medios son isótropos) los campos tendrán simetría axial. En particular $\phi=\phi(r,\theta)$. Por esto, la forma general del campo en cada región es
+En este caso no existen cargas externas en el dominio considerado (las únicas cargas externas del problema serían aquellas que generan el campo externo, que consideraremos están ubicadas muy lejos de la esfera). Entonces el potencial eléctrico, de acuerdo a (\ref{Poissond}), satisface la ecuación de Laplace tanto dentro ($r\le R$) como fuera ($r\ge R$) de la esfera. Resolveremos el problema en coordenadas esféricas orientando el eje $z$ en la dirección de $\vec{E}_0$. Entonces, debido a la simetría del problema (recuerde que los medios son isótropos) los campos tendrán simetría axial. En particular $\phi=\phi(r,\theta)$. Por esto, la forma general del campo en cada región es
  \begin{equation}
  \phi(r,\theta)=\sum_{l=0}^{\infty}\left[  A_lr^{l}+B_lr^{-(l+1)}\right]
  P_l(\cos\theta).
@@ -2039,7 +2039,7 @@ Por otro lado, la condición (\ref{saltoDn}) se reduce, ya que $\sigma_{\rm ext}
 \kappa_1\left.\frac{\partial\phi}{\partial r}\right|_{r=R^-}
 =\kappa_2\left.\frac{\partial\phi}{\partial r}\right|_{r=R^+}.
 \end{equation}
-Reemplazano nuevamente (\ref{phiint}) y (\ref{phiext}) en esta condición obtenemos
+Reemplazando nuevamente (\ref{phiint}) y (\ref{phiext}) en esta condición obtenemos
 \begin{equation}\label{condD}
  k\sum_{l=1}^{\infty}A_l^{(1)}lR^{l-1}P_l(\cos\theta) =-E_0P_1(\cos\theta)  -\sum_{l=0}^{\infty}(l+1)B_l^{(2)}R^{-(l+2)}P_l(\cos\theta),
 \end{equation}
@@ -2063,7 +2063,7 @@ Finalmente, las ecuaciones (\ref{eclla}) y (\ref{ecllb}) determinan $A_l^{(1)}$ 
 \begin{equation}
 A_l^{(1)}=0, \qquad B_l^{(2)}=0, \qquad l\ge 2.
 \end{equation}
-Con esto, la solución para el potencial queda totalmente determinado tanto dentro como fuera de la esfera:
+Con esto, la solución para el potencial queda totalmente determinada tanto dentro como fuera de la esfera:
 \begin{equation}
 \phi(r,\theta)=\frac{-3\kappa_2}{\kappa_1+2\kappa_2}E_0\,r\cos\theta, \qquad r\le R
 \end{equation}
@@ -2098,11 +2098,11 @@ Por otro lado, fuera de la esfera, el potencial consta de dos términos: uno que
  \begin{equation}
  \phi_{\rm dip}=\frac{p}{4\pi\varepsilon_0}\frac{\cos\theta}{r^2}.
  \end{equation}
-Por lo tanto, el campo en el exterior de la esfera dieléctrica es dado por la suma del campo externo$\vec{E}_0$ y el campo de un dipolo con momento dipolar
+Por lo tanto, el campo en el exterior de la esfera dieléctrica es dado por la suma del campo externo $\vec{E}_0$ y el campo de un dipolo con momento dipolar
  \begin{equation}
 \vec{p}=4\pi\varepsilon_0\frac{\kappa_1-1}{\kappa_1+2}R^3\,\vec{E}_0.
  \end{equation}
-Puede verficarse que esta identificación es correcta recordando que el vector de polarización es definido como la densidad de momento dipolar del medio. Como consecuencia, la relación (\ref{pintPdV}) permite calcular el momento dipolar total de la esfera como una integral de volumen de su vector de polarización. En el caso estudiado, el vector de polarización es proporcional al campo eléctrico y por lo tanto también homogéneo al interior de la esfera:
+Puede verificarse que esta identificación es correcta recordando que el vector de polarización es definido como la densidad de momento dipolar del medio. Como consecuencia, la relación (\ref{pintPdV}) permite calcular el momento dipolar total de la esfera como una integral de volumen de su vector de polarización. En el caso estudiado, el vector de polarización es proporcional al campo eléctrico y por lo tanto también homogéneo al interior de la esfera:
 \begin{align}
 \vec{P} &= \varepsilon_0(\kappa_1-1)\vec{E} \\
 &= \frac{3\varepsilon_0(\kappa_1-1)}{\kappa_1+2}\,\vec{E}_0.
@@ -2122,13 +2122,13 @@ Finalmente, podemos calcular las densidades de carga de polarización en la esfe
 Finalmente, es interesante notar que el caso de un \textit{conductor} esférico de carga total nula, en un campo externo homogéneo, ver sección \ref{sec:esfcond}, puede ser recobrado en el límite $\kappa_1\to\infty$.
 
 \subsection{Modelos microscópicos simples de polarización}
-\subsubsection{Polarizalibidad}
+\subsubsection{Polarizabilidad}
 En muchos casos, los átomos que constituyen un dieléctrico no están polarizados...
 
 \subsection{Energía electrostática en un dieléctrico}
 
 En la sección \ref{ed3_1_2} vimos una expresión para la energía almacenada
-en un campo dado o, equivalentemente la energía necesaria para formar el
+en un campo dado o, equivalentemente, la energía necesaria para formar el
 sistema de cargas correspondientes a un campo. Ahora calcularemos algo
 análogo, pero diferente: la energía almacenada en una configuración de campo
 en un sistema que consta de cargas externas y un dieléctrico \underline{dado}.
@@ -2196,12 +2196,12 @@ U=\frac{1}{2}\int_{R^3}\phi(x)\rho_{\rm ext}(x)\,dV.
 
 \subsection{Fuerzas y torques}
 El conocimiento de la energía electrostática de sistemas que constan de
-cargas, conductores y dieléctricos puede ser usada para calcular
-(generalmente en forma simple) fuerzas y torques actuándo sobre una parte del
+cargas, conductores y dieléctricos puede ser usado para calcular
+(generalmente en forma simple) fuerzas y torques actuando sobre una parte del
 sistema. Para esto, deben considerarse dos subcasos: a) aquellos sistemas que
 están aislados y, por lo tanto, la carga y la energía total del sistema son
-constantes, y b) sistemas que no están aislados, pero en los que, fuentes
-(baterías) externas mantienen constante las diferencias de potencial entre los conductores
+constantes, y b) sistemas que no están aislados, pero en los que fuentes
+(baterías) externas mantienen constantes las diferencias de potencial entre los conductores
 presentes.
 
 \subsubsection{Sistema aislado}
@@ -2251,7 +2251,7 @@ potenciales fijos es dada, ver \eqref{Wdiel1}, por
  \delta U=\frac{1}{2}\sum_{(\alpha)}\phi^{(\alpha)}\delta Q^{(\alpha)},
 \end{equation}
 donde $\delta Q^{(\alpha)}$ es el cambio de las cargas en el conductor $\alpha$-ésimo,
-necesaria para mantener su potencial $\phi^{(\alpha)}$ constante. Por otro lado, 
+necesario para mantener su potencial $\phi^{(\alpha)}$ constante. Por otro lado, 
 la energía suministrada por las baterías es igual al trabajo necesario para
 transportar las cargas $\delta Q^{(\alpha)}$ hasta cada conductor, es decir,
 \begin{equation}

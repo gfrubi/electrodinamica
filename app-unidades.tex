@@ -98,10 +98,10 @@ W:=\vec V_1-\vec V_2$ encontramos
  \vec\nabla\cdot\vec W=0, \qquad \vec\nabla\times\vec W=\vec 0. \label{drW}
 \end{equation}
 La condición (\ref{drW}b) implica que es posible escribir $\vec
-W=-\vec\nabla\psi$ con una campo escalar $\psi$. Con esto, (\ref{drW}a) implica
+W=-\vec\nabla\psi$ con un campo escalar $\psi$. Con esto, (\ref{drW}a) implica
 que $\psi$ debe satisfacer la ecuación de Laplace $\nabla^2\psi=0$.
 
-Usando la identidad \textit{primera identidad de Green}:
+Usando la \textit{primera identidad de Green}:
 \begin{equation}
  \oint_{\partial V}\psi \vec\nabla\psi\cdot d\vec S\equiv \int_V
 \left[\psi\nabla^2\psi+(\vec\nabla\psi)^2\right]\,dV ,
@@ -210,7 +210,7 @@ Para esta discusión, es conveniente considerar las cantidades puramente mecáni
 \begin{equation}
  F_{\rm e}\propto\frac{q q'}{r^2}.
 \end{equation} 
-Las unidades en que se miden las cargas depende del valor de la constante de proporcionalidad,
+Las unidades en que se miden las cargas dependen del valor de la constante de proporcionalidad,
 \begin{equation}
  \vec{F}_{\rm e}=\alpha_1\,\frac{q q'}{r^2}\hat{r}.
 \end{equation} 
@@ -221,7 +221,7 @@ Esto determina además las unidades del campo eléctrico que es dado, \textit{po
 \begin{equation}
  [E]=[\alpha_1]^{1/2}[F]^{1/2}L^{-1}=[\alpha_1]^{1/2}M^{1/2}L^{-1/2}T^{-1}.
 \end{equation}
-Por otro lado, la fuerza magnética entre cargas en movimiento (corrientes) están dadas, por ejemplo, por la ley de Biot-Savart:
+Por otro lado, la fuerza magnética entre cargas en movimiento (corrientes) está dada, por ejemplo, por la ley de Biot-Savart:
 \begin{equation}
  dF_{\rm m}\propto II' dx \times dx' \frac{1}{r^2}.
 \end{equation}
@@ -229,7 +229,7 @@ Aquí debemos introducir nuevamente una constante, tal que,
 \begin{equation}
  dF_{\rm m}=\alpha_2\, II'dx \times dx' \frac{1}{r^2}. \label{dfe}
 \end{equation}
-El campo magnético, es \textit{definido} tal que
+El campo magnético es \textit{definido} tal que
 \begin{equation}
  d\vec{F}_{\rm m}\propto I'd\vec{x}' \times d\vec{B}.
 \end{equation}
@@ -245,7 +245,7 @@ Esto implica que
 \begin{equation}
 [B]=[\alpha_1]^{-1/2}[\alpha_2][\alpha_3]^{-1}M^{1/2}L^{1/2}T^{-2}.
 \end{equation}
-De la expresión (\ref{dFa3}) encontramos, equivalentemente, que la fuerza que ejerce un campo magnético sobre cargas puntuales es dado por
+De la expresión (\ref{dFa3}) encontramos, equivalentemente, que la fuerza que ejerce un campo magnético sobre cargas puntuales es dada por
 \begin{equation}
 \vec{F}_{\rm m}=\alpha_3\, q\,\vec{v}\times\vec{B},
 \end{equation} 
@@ -283,7 +283,7 @@ de donde encontramos que la velocidad de la luz es dada por la relación
 Ya que $c$ es una cantidad mecánica, su valor no debe depender del sistema de unidades usado para las cantidades electromagnéticas. Esto significa que sólo 2 de las 3 constantes pueden elegirse arbitrariamente, por ejemplo, $\alpha_2$ y $\alpha_3$, mientras que $\alpha_1=\alpha_2c^2$. A continuación resumiremos los dos sistemas de unidades más comúnmente usados.
 
 \section{Sistema Internacional de unidades (S.I.)}
-En este sistema de unidades se define\footnote{Ver, por ejemplo, la página correspondiente del Instituto Nacional de Estándars y Tecnología de Estados Unidos (NIST): \url{http://physics.nist.gov/cuu/Units/ampere.html}.} un Ampere como ``la intensidad de una corriente constante que manteniéndose en dos conductores paralelos, rectilíneos, de longitud infinita, de sección circular despreciable y situados a una distancia de un metro uno de otro en el vacío, produce una fuerza igual a $2\times 10^{-7}$N por metro de longitud". Esto implica que
+En este sistema de unidades se define\footnote{Ver, por ejemplo, la página correspondiente del Instituto Nacional de Estándares y Tecnología de Estados Unidos (NIST): \url{http://physics.nist.gov/cuu/Units/ampere.html}.} un Ampère como ``la intensidad de una corriente constante que manteniéndose en dos conductores paralelos, rectilíneos, de longitud infinita, de sección circular despreciable y situados a una distancia de un metro uno de otro en el vacío, produce una fuerza igual a $2\times 10^{-7}$N por metro de longitud". Esto implica que
 \begin{equation}
 \alpha_2\stackrel{!}{=} 10^{-7}NA^{-2}=:\frac{\mu_0}{4\pi},
 \end{equation}
@@ -298,7 +298,7 @@ Por lo tanto, la velocidad de la luz es dada por
 \begin{equation}
 c=\frac{1}{\sqrt{\varepsilon_0\mu_0}}.
 \end{equation}
-La tabla \ref{TUSI} resume las ecuaciones de Maxwell en este sistema de unidades y las unidades en que son medidas cada cantidad. 
+La tabla \ref{TUSI} resume las ecuaciones de Maxwell en este sistema de unidades y las unidades en que es medida cada cantidad. 
 \begin{table}
 \begin{center}
 \begin{tabular}{|l|l|}\hline
@@ -416,8 +416,8 @@ Longitud de Compton del protón   &$\lambda_{\rm Cp}=h/m_{\rm p}c$&$1.3214\cdot1
 %Constante de Boltzmann         &$k=R/N_{\rm A}$&$1.380658\cdot10^{-23}$&J/K\\
 %\hline
 Masa del electrón     &$m_{\rm e}$&$9.1093897\cdot10^{-31}$&kg\rule{0pt}{13pt}\\
-Masa de protón        &$m_{\rm p}$&$1.6726231\cdot10^{-27}$&kg\\
-Masa de neutrón      &$m_{\rm n}$&$1.674954\cdot10^{-27}$&kg\\
+Masa del protón        &$m_{\rm p}$&$1.6726231\cdot10^{-27}$&kg\\
+Masa del neutrón      &$m_{\rm n}$&$1.674954\cdot10^{-27}$&kg\\
 % Unidad elemental de masa     & $m_{\rm u}=\frac{1}{12}m(^{12}_{~6}$C)&$1.6605656\cdot10^{-27}$&kg\\
 % Magnetón nuclear         &$\mu_{\rm N}$&$5.0508\cdot10^{-27}$&J/T\\
 \hline
@@ -426,7 +426,7 @@ Masa del Sol             &$M_\odot$&$1.989\cdot10^{30}$&kg\\
 Periodo de rotación del Sol &$T_\odot$&25.38&días\\
 Radio de la Tierra     &$R_{\rm A}$&$6.378\cdot10^6$&m\\
 Masa de la Tierra     &$M_{\rm A}$&$5.976\cdot10^{24}$&kg\\
-Periodo de rotación de la Tierra   &$T_{\rm A}$&23.96&hours\\
+Periodo de rotación de la Tierra   &$T_{\rm A}$&23.96&horas\\
 Periodo orbital Terrestre        &Año tropical&365.24219879&días\\
 Unidad Astronómica            &AU&$1.4959787066\cdot10^{11}$&m\\
 Año Luz                   &ly&$9.4605\cdot10^{15}$&m\\
