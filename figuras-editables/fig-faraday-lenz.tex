@@ -1,0 +1,66 @@
+% Ley de Faraday y ley de Lenz: flujo creciente y decreciente
+% Compilar con: pdflatex fig-faraday-lenz.tex
+\documentclass[border=3pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning,decorations.markings}
+
+\definecolor{colB}{RGB}{0,90,170}    % campo magnetico
+\definecolor{colE}{RGB}{190,30,45}   % campo electrico y fuerza
+\definecolor{colI}{RGB}{190,95,0}    % corriente y carga
+\definecolor{colS}{RGB}{120,150,185} % superficies
+\tikzset{
+  >={Stealth[length=2.2mm]},
+  espira/.style={line width=1.1pt},
+  campoB/.style={colB,->,line width=0.8pt},
+  campoE/.style={colE,->,line width=1.1pt},
+  corriente/.style={colI,->,line width=1.3pt},
+  vel/.style={->,line width=1.1pt},
+}
+\begin{document}
+\sffamily
+\begin{tikzpicture}
+% Vista oblicua: (x,y,z) -> (x, k*y+z). Antihorario en la figura = antihorario visto desde arriba.
+\def\R{1.9}\def\k{0.36}
+% #1 desplazamiento, #2 largo de B, #3 signo de la corriente, #4 signo de Bind, #5 titulo, #6 pie
+\newcommand{\panel}[6]{%
+\begin{scope}[xshift=#1 cm]
+  \node at (0,2.75) {#5};
+  % B bajo la superficie: punteado donde esta oculto
+  \foreach \x/\y in {-1.35/0.15,1.0/0.6,1.5/-0.15}{
+    \pgfmathsetmacro{\yb}{-\k*sqrt(\R*\R-\x*\x)}
+    \draw[colB,line width=0.8pt] (\x,-1.35) -- (\x,\yb);
+  }
+  \fill[colS!30] (0,0) ellipse [x radius=\R,y radius=\k*\R];
+  \foreach \x/\y in {-1.35/0.15,1.0/0.6,1.5/-0.15}{
+    \pgfmathsetmacro{\yb}{-\k*sqrt(\R*\R-\x*\x)}
+    \draw[colB,densely dotted,line width=0.8pt] (\x,\yb) -- (\x,\k*\y);
+  }
+  \draw[espira] (0,0) ellipse [x radius=\R,y radius=\k*\R];
+  \foreach \x/\y in {-1.35/0.15,1.0/0.6,1.5/-0.15}
+    \draw[campoB] (\x,\k*\y) -- (\x,#2);
+  \node[colB,right] at (1.53,#2-0.15) {$\vec{B}$};
+  % elemento de superficie y normal
+  \filldraw[fill=colS!75,draw=black!70] (-0.85,-0.13) -- (-0.45,-0.13) -- (-0.35,0.09) -- (-0.75,0.09) -- cycle;
+  \draw[vel] (-0.6,-0.02) -- (-0.6,1.0) node[above] {$\hat{n}$};
+  \node[font=\small] at (-0.62,-0.33) {$dS$};
+  % campo producido por la corriente inducida
+  \draw[colI,->,dashed,line width=1.1pt] (0.15,0) -- (0.15,#4*1.15);
+  % corriente inducida
+  \draw[corriente] ({\R*cos(270-#3*24)},{\k*\R*sin(270-#3*24)}) arc[start angle=270-#3*24,end angle=270+#3*16,x radius=\R,y radius=\k*\R];
+  \node[colI] at (0.15,-0.98) {\ifnum#3>0 $I_{\rm ind}$\else\hphantom{$I_{\rm ind}$}\fi};
+  \node[align=center] at (0,-1.9) {#6};
+  % orientacion de la curva
+  \draw[->,line width=0.9pt] ({(\R+0.17)*cos(-22)},{(\k*\R+0.13)*sin(-22)}) arc[start angle=-22,end angle=14,x radius=\R+0.17,y radius=\k*\R+0.13];
+  \node[right] at (\R+0.2,0) {$d\vec{\ell}$};
+\end{scope}}
+\panel{0}{2.1}{-1}{-1}{Flujo creciente}{$\dfrac{d\Phi}{dt}>0,\quad \varepsilon_{\rm ind}<0$}
+\panel{6.6}{1.2}{1}{1}{Flujo decreciente}{$\dfrac{d\Phi}{dt}<0,\quad \varepsilon_{\rm ind}>0$}
+\node[colI] at (-0.45,-0.98) {$I_{\rm ind}$};
+\node[colI,right] at (0.15,-1.1) {$\vec{B}_{\rm ind}$};
+\node[colI,above] at (6.75,1.1) {$\vec{B}_{\rm ind}$};
+\end{tikzpicture}
+\end{document}

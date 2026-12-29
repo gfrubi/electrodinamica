@@ -1,0 +1,56 @@
+% Trabajo del campo inducido sobre un elemento de la espira
+% Compilar con: pdflatex fig-trabajo-espira.tex
+\documentclass[border=3pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning,decorations.markings}
+
+\definecolor{colB}{RGB}{0,90,170}    % campo magnetico
+\definecolor{colE}{RGB}{190,30,45}   % campo electrico y fuerza
+\definecolor{colI}{RGB}{190,95,0}    % corriente y carga
+\definecolor{colS}{RGB}{120,150,185} % superficies
+\tikzset{
+  >={Stealth[length=2.2mm]},
+  espira/.style={line width=1.1pt},
+  campoB/.style={colB,->,line width=0.8pt},
+  campoE/.style={colE,->,line width=1.1pt},
+  corriente/.style={colI,->,line width=1.3pt},
+  vel/.style={->,line width=1.1pt},
+}
+\begin{document}
+\sffamily
+\begin{tikzpicture}
+% espira C
+\filldraw[fill=colS!30,espira] (0,0) ellipse [x radius=2,y radius=0.8];
+\node at (-0.95,0.1) {$S$};
+\draw[vel] (-0.2,0) -- (-0.2,1.5) node[above] {$\hat{n}$};
+\draw[corriente] (235:2 and 0.8) arc[start angle=235,end angle=265,x radius=2,y radius=0.8];
+\node[colI] at (-0.75,-1.05) {$I$};
+\node[left] at (-1.95,0.25) {$\cal C$};
+% elemento destacado y zoom
+\draw[colI,line width=3pt] (-48:2 and 0.8) arc[start angle=-48,end angle=-32,x radius=2,y radius=0.8];
+\coordinate (z) at (-40:2 and 0.8);
+\draw[black!55] (z) circle (0.36);
+\coordinate (Z) at (6.1,0);
+\draw[black!55] ($(z)+(100:0.36)$) -- ($(Z)+(118:2.15)$);
+\draw[black!55] ($(z)+(-85:0.36)$) -- ($(Z)+(-118:2.15)$);
+\filldraw[fill=white,draw=black!55] (Z) circle (2.15);
+\begin{scope}[shift={(Z)},rotate=20]
+  \fill[black!12] (-2.05,-0.3) rectangle (2.05,0.3);
+  \draw (-2.05,-0.3) -- (2.05,-0.3) (-2.05,0.3) -- (2.05,0.3);
+  \filldraw[fill=colI!45,draw=colI] (-0.75,-0.3) rectangle (0.75,0.3);
+  \draw[|<->|,line width=0.7pt] (-0.75,-0.55) -- (0.75,-0.55);
+  \node at (0.2,-1.08) {$d\vec{\ell}=d\ell\,\hat{t}$};
+  \draw[vel] (0.75,0) -- (1.75,0);
+  \node at (1.0,0.82) {$\vec{v}=v\,\hat{t}$};
+  \draw[campoE] (-0.75,0) -- (-1.65,0.62);
+  \node[colE] at (-1.2,0.88) {$\vec{E}$};
+  \node at (0,0) {$dq$};
+\end{scope}
+\node[right,align=left] at (8.5,0.45) {$dq=\lambda\,d\ell$};
+\node[right,align=left] at (8.5,-0.15) {$I=\lambda v$};
+\end{tikzpicture}
+\end{document}

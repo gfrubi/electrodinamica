@@ -1,0 +1,66 @@
+% Cambio de flujo por una espira que se mueve rigidamente
+% Compilar con: pdflatex fig-flujo-espira-movil.tex
+\documentclass[border=3pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning,decorations.markings}
+
+\definecolor{colB}{RGB}{0,90,170}    % campo magnetico
+\definecolor{colE}{RGB}{190,30,45}   % campo electrico y fuerza
+\definecolor{colI}{RGB}{190,95,0}    % corriente y carga
+\definecolor{colS}{RGB}{120,150,185} % superficies
+\tikzset{
+  >={Stealth[length=2.2mm]},
+  espira/.style={line width=1.1pt},
+  campoB/.style={colB,->,line width=0.8pt},
+  campoE/.style={colE,->,line width=1.1pt},
+  corriente/.style={colI,->,line width=1.3pt},
+  vel/.style={->,line width=1.1pt},
+}
+\begin{document}
+\sffamily
+\begin{tikzpicture}
+\def\a{2.0}\def\b{0.72}   % semiejes de la espira en la vista oblicua
+\def\sx{1.5}\def\sy{2.2}  % desplazamiento v dt
+\coordinate (d) at (\sx,\sy);
+% puntos donde la espira es tangente al desplazamiento (contorno de la superficie lateral)
+\pgfmathsetmacro{\ti}{atan2(-\b*\sx,\a*\sy)}   % contorno derecho
+\pgfmathsetmacro{\tii}{\ti-180}                % contorno izquierdo
+% campo B de fondo
+\foreach \x/\y in {-3.2/0.0,-2.3/1.3,3.7/0.1}
+  \draw[campoB] (\x,\y) -- ++(0.35,1.35);
+\node[colB,left] at (-2.1,2.4) {$\vec{B}$};
+% superficie inferior
+\fill[colS!45] (0,0) ellipse [x radius=\a,y radius=\b];
+\draw[espira,densely dashed] ({\a*cos(\ti)},{\b*sin(\ti)}) arc[start angle=\ti,end angle=\ti+180,x radius=\a,y radius=\b];
+% superficie lateral (parte frontal)
+\fill[colS!25,opacity=0.75] ({\a*cos(\tii)},{\b*sin(\tii)}) arc[start angle=\tii,end angle=\ti,x radius=\a,y radius=\b]
+  -- ++(d) arc[start angle=\ti,end angle=\tii,x radius=\a,y radius=\b] -- cycle;
+\draw[black!60] ({\a*cos(\ti)},{\b*sin(\ti)}) -- ++(d);
+\draw[black!60] ({\a*cos(\tii)},{\b*sin(\tii)}) -- ++(d);
+\draw[espira] ({\a*cos(\tii)},{\b*sin(\tii)}) arc[start angle=\tii,end angle=\ti,x radius=\a,y radius=\b];
+% superficie superior
+\filldraw[fill=colS!45,espira] (d) ellipse [x radius=\a,y radius=\b];
+% elemento lateral d\ell x v dt
+\def\ta{-82}\def\tb{-60}
+\filldraw[fill=colI!45,draw=colI,line width=0.7pt] ({\a*cos(\ta)},{\b*sin(\ta)}) arc[start angle=\ta,end angle=\tb,x radius=\a,y radius=\b]
+  -- ++(d) arc[start angle=\tb,end angle=\ta,x radius=\a,y radius=\b] -- cycle;
+\draw[corriente] ({\a*cos(\ta)},{\b*sin(\ta)}) arc[start angle=\ta,end angle=\tb,x radius=\a,y radius=\b];
+\node[colI] at (0.75,-1.0) {$d\vec{\ell}$};
+\draw[vel] ({\a*cos(\tb)},{\b*sin(\tb)}) -- ++(d);
+\node[right] at (1.88,0.62) {$\vec{v}\,dt$};
+\coordinate (L) at ($({\a*cos(-71)},{\b*sin(-71)})+0.45*(d)$);
+\draw[colI,->,line width=1pt] (L) -- ++(0.12,-1.2) node[below right,inner sep=1pt] {$d\vec{\ell}\times\vec{v}\,dt$};
+% elementos de superficie iguales
+\foreach \o in {(0,0),(d)}{
+  \begin{scope}[shift/.expanded={\o}]
+    \filldraw[fill=white,draw=black] (-1.05,0.0) -- (-0.7,0.0) -- (-0.58,0.22) -- (-0.93,0.22) -- cycle;
+  \end{scope}}
+\draw[vel] ($(-0.82,0.11)+(d)$) -- ++(0,0.95) node[above] {$d\vec{S}$};
+\node[left] at (-2.0,-0.35) {$S(t)$};
+\node[right] at (3.5,2.4) {$S(t+dt)$};
+\end{tikzpicture}
+\end{document}

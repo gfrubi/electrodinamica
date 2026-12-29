@@ -1,0 +1,58 @@
+% Energia magnetica como area entre la curva B(H) y el eje B
+% Compilar con: pdflatex fig-energia-area-HB.tex
+\documentclass[border=3pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning,decorations.markings}
+
+\definecolor{colB}{RGB}{0,90,170}    % campo magnetico
+\definecolor{colE}{RGB}{190,30,45}   % campo electrico y fuerza
+\definecolor{colI}{RGB}{190,95,0}    % corriente y carga
+\definecolor{colS}{RGB}{120,150,185} % superficies
+\tikzset{
+  >={Stealth[length=2.2mm]},
+  espira/.style={line width=1.1pt},
+  campoB/.style={colB,->,line width=0.8pt},
+  campoE/.style={colE,->,line width=1.1pt},
+  corriente/.style={colI,->,line width=1.3pt},
+  vel/.style={->,line width=1.1pt},
+}
+\begin{document}
+\sffamily
+\begin{tikzpicture}[>={Stealth[length=2.2mm]}]
+% curva no lineal: B = Bs (1-exp(-H/h)),   H = -h ln(1-B/Bs)
+\def\Bs{3.0}\def\h{1.5}\def\Hf{3.2}
+\pgfmathsetmacro{\Bf}{\Bs*(1-exp(-\Hf/\h))}
+\newcommand{\ejes}{%
+  \draw[->,line width=0.8pt] (0,0) -- (4.1,0) node[right] {$H_\lambda$};
+  \draw[->,line width=0.8pt] (0,0) -- (0,3.5) node[above] {$B_\lambda$};}
+%%% caso general
+\begin{scope}
+  \node at (2,4.35) {Medio no lineal};
+  \fill[colB!20] plot[domain=0:\Hf,samples=80] (\x,{\Bs*(1-exp(-\x/\h))}) -- (0,\Bf) -- cycle;
+  \pgfmathsetmacro{\Ba}{1.62}\pgfmathsetmacro{\Bb}{1.80}
+  \pgfmathsetmacro{\Hm}{-\h*ln(1-0.5*(\Ba+\Bb)/\Bs)}
+  \filldraw[fill=colI!55,draw=colI] (0,\Ba) rectangle (\Hm,\Bb);
+  \draw[colB,line width=1.2pt] plot[domain=0:3.7,samples=80] (\x,{\Bs*(1-exp(-\x/\h))});
+  \draw[dashed] (0,\Bf) node[left] {$B$} -- (\Hf,\Bf) -- (\Hf,0) node[below] {$H$};
+  \fill (\Hf,\Bf) circle (1.6pt);
+  \node[left] at (0,1.71) {$\delta B_\lambda$};
+  \draw[colI] (0.9,1.71) -- (1.6,0.72) node[below,inner sep=3pt,xshift=2.5mm] {$\delta u_B=H_\lambda\,\delta B_\lambda$};
+  \node[colB!80!black] at (0.75,2.25) {$u_B$};
+\end{scope}
+%%% caso lineal
+\begin{scope}[xshift=6.6cm]
+  \node at (2,4.35) {Medio lineal, $B=\mu H$};
+  \fill[colB!20] (0,0) -- (\Hf,\Bf) -- (0,\Bf) -- cycle;
+  \draw[colB,line width=1.2pt] (0,0) -- ({3.7},{3.7*\Bf/\Hf});
+  \draw[dashed] (0,\Bf) node[left] {$B$} -- (\Hf,\Bf) -- (\Hf,0) node[below] {$H$};
+  \fill (\Hf,\Bf) circle (1.6pt);
+  \node[colB!80!black] at (1.05,1.95) {$u_B=\frac{1}{2}HB$};
+  \ejes
+\end{scope}
+\ejes
+\end{tikzpicture}
+\end{document}

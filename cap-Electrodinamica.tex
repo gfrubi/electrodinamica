@@ -8,6 +8,12 @@ Faraday\footnote{Michael Faraday (1791-1867): físico y químico británico. Ver
 \end{equation}
 donde $\varepsilon_{\rm ind}$ es la fuerza electromotriz (f.e.m.) \textit{inducida} en la espira. El signo menos describe la dirección de la corriente inducida, dada por la \textbf{ley de Lenz}. Aquí $K$ es una constante que depende del sistema de unidades usado. En el Sistema Internacional es una cantidad adimensional, que determinaremos más adelante.
 
+\begin{figure}[H]
+\centerline{\includegraphics[scale=0.92]{fig/fig-faraday-lenz.pdf}}
+\caption{Ley de Lenz. La orientación de $d\vec{\ell}$ y la normal $\hat{n}$ están relacionadas por la regla de la mano derecha. La corriente inducida $I_{\rm ind}$ produce un campo $\vec{B}_{\rm ind}$ que se opone al cambio del flujo: si $\Phi$ aumenta, $\varepsilon_{\rm ind}<0$ e $I_{\rm ind}$ circula en sentido opuesto a $d\vec{\ell}$; si $\Phi$ disminuye, circula en el mismo sentido.}
+\label{fig:faraday-lenz}
+\end{figure}
+
 En términos de campos, se genera un campo eléctrico $\vec{E}$ que es el que hace mover las cargas en la espira, es decir,
 \begin{equation}
 \oint_{\cal\partial S}\vec{E}\cdot d\vec{\ell}=\varepsilon_{\rm ind}.
@@ -58,12 +64,24 @@ o, en notación vectorial,
 t}\cdot d\vec{S}-\oint_{\partial
 S}\left(\vec{v}\times\vec{B}\right)\cdot d\vec{\ell}.
 \end{equation}
+\begin{figure}[H]
+\centerline{\includegraphics[scale=0.95]{fig/fig-flujo-espira-movil.pdf}}
+\caption{Espira que se mueve rígidamente entre $t$ y $t+dt$. Los elementos $d\vec{S}$ de $S(t)$ y $S(t+dt)$ son iguales. El último término de (\ref{dFlujodt}) corresponde al flujo por la superficie lateral, cuyo elemento, con normal hacia afuera, es $d\vec{\ell}\times\vec{v}\,dt$: como $\vec\nabla\cdot\vec{B}=0$, el flujo total por la superficie cerrada es nulo y $\vec{B}\cdot(d\vec{\ell}\times\vec{v})=(\vec{v}\times\vec{B})\cdot d\vec{\ell}$.}
+\label{fig:flujo-espira-movil}
+\end{figure}
+
 Apliquemos estos resultados para comparar la descripción, respecto a dos sistemas de referencia inerciales (SRI's), del fenómeno de inducción de corriente en una espira debido a la variación de flujo magnético. Primero, en el SRI $K$ en el que la espira está en reposo y el magneto se mueve tenemos que en cada punto del espacio el campo magnético $\vec{B}$ dependerá del tiempo, por lo que se inducirá un campo eléctrico de acuerdo a (\ref{ley-faraday0}). Este campo eléctrico ejercerá una fuerza $\vec{F}_q=q\vec{E}$ sobre una carga $q$ en la espira, que consideraremos inicialmente en reposo. 
 
 Por otro lado, en un SRI $K'$ con velocidad relativa $\vec{v}$ respecto a $K$ (de modo que en $K'$ el magneto está en reposo) la corriente inducida es debido al movimiento de la espira. Si en este SRI el campo magnético es $\vec{B}'(x)$, no existe campo eléctrico inducido puesto que $\partial\vec{B}'/\partial t=\vec{0}$. En este SRI la corriente inducida se describe íntegramente debido a la fuerza de Lorentz ejercida por el campo magnético sobre las cargas en la espira, que ahora se mueven con velocidad $-\vec{v}$. La fuerza que actúa sobre la carga es ahora $\vec{F}'_q=-q\vec{v}\times\vec{B'}$. Además, la f.e.m. está dada, usando el resultado (\ref{dFlujodt}) aplicado a este caso, así como la ley de Faraday (\ref{ley-faraday0}), por 
 \begin{equation}
 \varepsilon'_{\rm ind}=-K\oint_{\partial S}\left(\vec{v}\times\vec{B}'\right)\cdot d\vec{\ell}.
 \end{equation}
+
+\begin{figure}[H]
+\centerline{\includegraphics[scale=0.82]{fig/fig-induccion-dos-sri.pdf}}
+\caption{Inducción descrita desde dos SRI's, donde $K'$ se mueve con velocidad $\vec{v}$ respecto a $K$. En $K$ la espira está en reposo y la carga $q$ es acelerada por el campo eléctrico inducido por el magneto en movimiento. En $K'$ el magneto está en reposo, no hay campo eléctrico, y la fuerza sobre $q$ es de origen magnético.}
+\label{fig:induccion-dos-sri}
+\end{figure}
 
  Ya que $K$ y $K'$ son SRI's, la aceleración, y por tanto la fuerza que actúa sobre la carga (inicialmente en reposo en $K$), son necesariamente iguales. De lo anterior, es decir $\vec{F}_q=\vec{F}'_q$, vemos que esto sólo es posible si el campo inducido es dado por
  \begin{equation}\label{EvBp}
@@ -104,6 +122,12 @@ o, en forma diferencial:
 
 Consideremos ahora una espira por la que circula una corriente $I$ y el campo magnético \textit{que ella misma produce}. Si $I$ no varía en el tiempo, no existe fem inducida ya que el flujo magnético por la espira permanece constante (suponemos una espira fija, en reposo). Calcularemos la energía necesaria para cambiar la corriente $I$ y el correspondiente campo magnético $\vec{B}$ en una pequeña cantidad. Durante el intervalo de tiempo $dt$ en que la corriente cambia en $dI$ y el campo magnético en $d\vec{B}$, se genera un campo eléctrico inducido y su correspondiente fem $\varepsilon$ (que en general se superponen al campo y fem que mantenían la corriente $I$ fluyendo originalmente). Este campo inducido ``intenta reducir'' el cambio de la corriente (ley de Lenz) y el campo realiza trabajo sobre las cargas en movimiento en la espira. 
 %Calcularemos la energía transferida a las cargas que se ponen en movimiento para formar la corriente inducida en una espira, debido a la inducción de Faraday. Para esto, consideraremos una espira que forma una curva cerrada $\cal C$ por la que circula una corriente inducida $I$. 
+
+\begin{figure}[H]
+\centerline{\includegraphics{fig/fig-trabajo-espira.pdf}}
+\caption{Elemento $d\vec{\ell}=d\ell\,\hat{t}$ de la espira, con carga $dq=\lambda\,d\ell$ que se mueve con velocidad $\vec{v}=v\,\hat{t}$. Se ilustra el caso en que $I$ aumenta: el campo inducido $\vec{E}$ se opone al movimiento de las cargas y $\vec{E}\cdot d\vec{\ell}<0$.}
+\label{fig:trabajo-espira}
+\end{figure}
 
 Dividiremos la curva en elementos de longitud $d\vec{\ell}=d\ell \,\hat{t}$, en los que existe una carga $dq=\lambda d\ell$. El vector unitario $\hat{t}$ está definido de modo que $d\vec{\ell}$ tiene la orientación estándar respecto al vector normal $\hat{n}$ a la superficie que encierra la espira. El campo eléctrico $\vec{E}$ ejerce trabajo sobre las cargas $dq$. En un intervalo de tiempo $dt$ el trabajo realizado sobre las cargas $dq$ es entonces 
 \begin{align}
@@ -148,13 +172,19 @@ Aquí hemos extendido el dominio de integración a un volumen $V'\to R_3$, es de
 \end{equation}
 Note la similitud entre las expresiones (\ref{WdAJ}) y (\ref{dUB}) con los resultados (\ref{Wdiel1}) y (\ref{dUE}) para la energía almacenada por un campo eléctrico, respectivamente.
 
-*** Agregar comentario energía y área bajo la curva de gráfico $H$ v/s $B$ ***
-
 Similarmente a lo discutido en el caso eléctrico, la \textit{energía total requerida para aumentar el campo magnético de un sistema desde cero hasta un valor final $\vec{B}$} es 
 \begin{equation}
  U=\int_0^1\int_{R^3} \lambda \, \vec{H}(x)\cdot \delta\vec{B}_\lambda(x)\,dV,
 \end{equation}
 donde $\vec{B}_\lambda(x)$ es el valor de la inducción magnética correspondiente al caso en que la excitación magnética tiene un valor $\vec{H}_\lambda(x)$ igual a una fracción $\lambda$ de la excitación magnética final, es decir, $\vec{H}_\lambda (x)=\lambda\vec{H}(x)$ .
+
+En el caso en que $\vec{H}$ y $\vec{B}$ son paralelos, la expresión (\ref{dUB}) tiene una interpretación gráfica simple: la energía por unidad de volumen necesaria para llevar el campo desde cero hasta $B$ es $u_B=\int_0^B H_\lambda\,dB_\lambda$, es decir, el área comprendida entre la curva $B_\lambda(H_\lambda)$ y el eje $B_\lambda$ (ver figura \ref{fig:energia-area-HB}). En un medio lineal esta área es la de un triángulo, de donde proviene el factor $1/2$ en (\ref{UHB}).
+
+\begin{figure}[H]
+\centerline{\includegraphics{fig/fig-energia-area-HB.pdf}}
+\caption{Energía magnética por unidad de volumen como área entre la curva $B_\lambda(H_\lambda)$ y el eje $B_\lambda$, para $\vec{H}$ y $\vec{B}$ paralelos. Izquierda: medio no lineal (curva esquemática, sin histéresis). Derecha: medio lineal.}
+\label{fig:energia-area-HB}
+\end{figure}
 
 En el caso de un \textit{medio magnético lineal}, tendremos que $\vec{B}_\lambda (x)=\lambda\, \vec{B}(x)$ y por lo tanto $\delta\vec{B}_\lambda (x)=d\lambda\,
 \vec{B}(x)$, y entonces

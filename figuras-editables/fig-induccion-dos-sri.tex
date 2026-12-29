@@ -1,0 +1,71 @@
+% Induccion descrita desde dos SRI: K (espira en reposo) y K' (magneto en reposo)
+% Compilar con: pdflatex fig-induccion-dos-sri.tex
+\documentclass[border=3pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning,decorations.markings}
+
+\definecolor{colB}{RGB}{0,90,170}    % campo magnetico
+\definecolor{colE}{RGB}{190,30,45}   % campo electrico y fuerza
+\definecolor{colI}{RGB}{190,95,0}    % corriente y carga
+\definecolor{colS}{RGB}{120,150,185} % superficies
+\tikzset{
+  >={Stealth[length=2.2mm]},
+  espira/.style={line width=1.1pt},
+  campoB/.style={colB,->,line width=0.8pt},
+  campoE/.style={colE,->,line width=1.1pt},
+  corriente/.style={colI,->,line width=1.3pt},
+  vel/.style={->,line width=1.1pt},
+}
+\begin{document}
+\sffamily
+\begin{tikzpicture}
+\def\R{1.7}\def\k{0.36}\def\q{-40}
+% magneto, con polo norte arriba, cara superior en z=0 del scope
+\newcommand{\magneto}{%
+  \filldraw[fill=colE!35] (-0.4,-0.65) rectangle (0.4,0);
+  \filldraw[fill=colB!30] (-0.4,-1.3) rectangle (0.4,-0.65);
+  \node at (0,-0.33) {N};\node at (0,-0.98) {S};}
+% lineas de campo que salen del polo norte
+\newcommand{\lineas}{%
+  \draw[campoB] (0,0) -- (0,3.0);
+  \foreach \s in {-1,1}{
+    \draw[campoB] (\s*0.15,0) .. controls (\s*0.2,0.9) and (\s*0.45,1.9) .. (\s*0.85,2.9);
+    \draw[campoB] (\s*0.3,0) .. controls (\s*0.45,0.7) and (\s*1.1,1.6) .. (\s*2.0,2.3);}}
+\newcommand{\ejes}[1]{%
+  \draw[->] (0,0) -- (0.6,0);\draw[->] (0,0) -- (0,0.6);
+  \node[left] at (0,0.35) {#1};}
+%%%% K
+\begin{scope}
+  \node at (0,2.0) {SRI $K$: espira en reposo};
+  \begin{scope}[yshift=-1.6cm]\lineas\magneto
+    \draw[vel] (0.75,-1.1) -- (0.75,-0.2) node[midway,right] {$\vec{v}$};\end{scope}
+  \draw[espira] (0,0) ellipse [x radius=\R,y radius=\k*\R];
+  \coordinate (Q) at ({\R*cos(\q)},{\k*\R*sin(\q)});
+  \draw[campoE] (Q) -- ++({1.35*sin(\q)},{-1.35*\k*cos(\q)});
+  \fill[colI] (Q) circle (2pt) node[below right] {$q$};
+  \node[colE,align=left,right] at (1.15,-1.05) {$\vec{F}_q=q\vec{E}$};
+  \node[colB,right] at (1.95,0.75) {$\vec{B}(\vec{x},t)$};
+  \begin{scope}[shift={(-2.3,-2.8)}]\ejes{$K$}\end{scope}
+  \node at (0.1,-3.5) {$\partial\vec{B}/\partial t\neq\vec{0}$};
+\end{scope}
+%%%% K'
+\begin{scope}[xshift=7.3cm]
+  \node at (0,2.0) {SRI $K'$: magneto en reposo};
+  \begin{scope}[yshift=-1.6cm]\lineas\magneto\end{scope}
+  \draw[espira] (0,0) ellipse [x radius=\R,y radius=\k*\R];
+  \draw[vel] (-\R,0) -- ++(0,-0.95) node[left] {$-\vec{v}$};
+  \coordinate (Q) at ({\R*cos(\q)},{\k*\R*sin(\q)});
+  \draw[campoE] (Q) -- ++({1.35*sin(\q)},{-1.35*\k*cos(\q)});
+  \fill[colI] (Q) circle (2pt) node[below right] {$q$};
+  \node[colE,right] at (1.15,-1.05) {$\vec{F}'_q=-q\vec{v}\times\vec{B}'$};
+  \node[colB,right] at (1.95,0.75) {$\vec{B}'(\vec{x})$};
+  \begin{scope}[shift={(-2.3,-2.8)}]\ejes{$K'$}
+    \draw[vel] (0.75,0.05) -- ++(0,0.6) node[midway,right] {$\vec{v}$};\end{scope}
+  \node at (0.1,-3.5) {$\partial\vec{B}'/\partial t=\vec{0}$};
+\end{scope}
+\end{tikzpicture}
+\end{document}
