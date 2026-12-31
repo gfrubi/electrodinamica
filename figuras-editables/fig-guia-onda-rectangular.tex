@@ -1,0 +1,48 @@
+% Guia de onda rectangular, con x en [0,a], y en [0,b], a>b
+% Compilar con: pdflatex fig-guia-onda-rectangular.tex
+\documentclass[border=1pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows}
+
+\tikzset{
+  arista/.style={line width=0.6pt,line join=round},
+  eje/.style={->,line width=0.6pt},
+}
+\begin{document}
+% Vista oblicua: x hacia arriba, y hacia el lector, z hacia la derecha
+\begin{tikzpicture}[>=stealth',x={(0cm,1cm)},y={(0.5cm,-0.295cm)},z={(1cm,0cm)}]
+\def\a{1.53}   % ancho interior en x
+\def\b{1.06}   % ancho interior en y
+\def\tx{0.19}  % espesor de las paredes, en x y en y
+\def\ty{0.22}
+\def\l{3.28}   % largo dibujado
+
+%%%% extremo abierto: borde exterior e interior
+\draw[arista] (-\tx,-\ty,0) -- (\a+\tx,-\ty,0) -- (\a+\tx,\b+\ty,0) -- (-\tx,\b+\ty,0) -- cycle;
+\draw[arista] (0,0,0) -- (\a,0,0) -- (\a,\b,0) -- (0,\b,0) -- cycle;
+%%%% aristas longitudinales
+\draw[arista] (\a+\tx,-\ty,0) -- (\a+\tx,-\ty,3.11);
+\draw[arista] (\a+\tx,\b+\ty,0) -- (\a+\tx,\b+\ty,\l);
+\draw[arista] (-\tx,\b+\ty,0) -- (-\tx,\b+\ty,\l);
+%%%% corte irregular en el otro extremo
+\draw[arista] plot[smooth] coordinates {(\a+\tx,-\ty,3.11) (\a+\tx,0.11,3.07)
+  (\a+\tx,0.44,2.99) (\a+\tx,0.63,3.13) (\a+\tx,0.96,3.13) (\a+\tx,\b+\ty,\l)};
+\draw[arista] plot[smooth] coordinates {(\a+\tx,\b+\ty,\l) (1.27,\b+\ty,3.21)
+  (0.83,\b+\ty,3.31) (0.35,\b+\ty,3.23) (-0.04,\b+\ty,3.31) (-\tx,\b+\ty,\l)};
+
+%%%% ejes (el eje z queda oculto tras la pared lateral)
+\draw[eje] (0,0,0) -- (2.38,0,0) node[below right,inner sep=2pt] {$x$};
+\draw[eje] (0,0,0) -- (0,4.05,0) node[below left,inner sep=2pt] {$y$};
+\draw[arista] (0,0,0) -- (0,0,{0.5*\b});
+\draw[arista,dashed,dash phase=3pt] (0,0,{0.5*\b}) -- (0,0,3.87);
+\draw[eje] (0,0,3.87) -- (0,0,4.97) node[below left,inner sep=3pt] {$z$};
+
+%%%% dimensiones interiores
+\node[left] at (\a,-\ty,0) {$a$};
+\node[below left,inner sep=1pt] at (-\tx,\b,0) {$b$};
+\end{tikzpicture}
+\end{document}

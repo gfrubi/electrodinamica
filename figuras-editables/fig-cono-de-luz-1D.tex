@@ -1,0 +1,45 @@
+% Cono de luz en 1+1 dimensiones: futuro absoluto, pasado absoluto y "limbo"
+% Compilar con: pdflatex fig-cono-de-luz-1D.tex
+\documentclass[border=1pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows}
+
+\definecolor{colEv}{RGB}{0,175,250}  % eventos
+\tikzset{
+  cono/.style={red,dash pattern=on 6pt off 5pt,line width=0.6pt},
+  evento/.style={circle,draw=black,fill=colEv,line width=0.4pt,inner sep=0pt,minimum size=3.6pt},
+}
+\begin{document}
+\sffamily\small
+\begin{tikzpicture}[>=stealth']
+\def\L{2.3}
+\coordinate (O) at (0,0);
+\coordinate (F) at (0.44,2);
+\coordinate (E) at (1.27,1.27);   % sobre el cono de luz
+\coordinate (G) at (1.6,0.5);     % fuera del cono de luz
+
+%%%% cono de luz
+\foreach \q in {45,135,225,315}
+  \draw[cono] (O) -- (\q:{\L*sqrt(2)});
+%%%% linea de mundo tipo tiempo por O y F
+\draw[line width=1pt] (O) -- (0.583,2.65);
+
+%%%% eventos
+\node[evento,label={[label distance=2pt]below:$O$}] at (O) {};
+\node[evento,label={[label distance=1pt]right:$F$}] at (F) {};
+\node[evento,label={[label distance=1pt]right:$E$}] at (E) {};
+\node[evento,label={[label distance=1pt]right:$G$}] at (G) {};
+
+%%%% regiones
+\node[align=center] at (-0.4,1.83) {Futuro\\Absoluto};
+\node[align=center] at (0,-1.48) {Pasado\\Absoluto};
+\node at (-1.25,0) {``limbo''};
+\node at (1.25,0) {``limbo''};
+\node[right] (cl) at (2.5,-1.27) {cono de luz};
+\draw[->,line width=0.6pt] (cl.west) to[bend right=25] (1.72,-1.64);
+\end{tikzpicture}
+\end{document}

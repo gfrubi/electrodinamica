@@ -866,7 +866,7 @@ Si $E_z=0$ (campo eléctrico transversal a la dirección de propagación), pero 
 Supondremos que el ancho de la guía rectangular a lo largo de los ejes $x$ e $y$ son $a$ y $b$, respectivamente. Elegiremos el origen de las coordenadas de modo que $x\in [0,a]$, $y\in [0,b]$. Sin perder generalidad, consideraremos que $a>b$.
 
 \begin{center}
-\includegraphics[scale=0.4]{fig/fig-guia-onda-rectangular.png}
+\includegraphics{fig/fig-guia-onda-rectangular.pdf}
 \end{center}
 
 \subsubsection{Modos TE:} Analizaremos primero la propagación de modos TE. Entonces debemos encontrar soluciones no-triviales de la ecuación \eqref{EOBzGO} que satisfagan la condición de borde (\ref{CdBGO}b). Usando el método de separación de variables, buscamos soluciones separables de la forma
@@ -888,7 +888,7 @@ X(x) \propto \cos(k_x x), \qquad k_x = \frac{m\pi}{a}, \quad m=0,1,2,\dots.
 \end{equation}
 Similarmente, las condiciones en los bordes $y=0$ e $y=b$ implican que $(\partial_yB_z)=0$, por lo que las funciones $Y$ deben satisfacer $Y'(0)=Y'(b)=0$. Por lo tanto
 \begin{equation}
-Y(y) \propto \cos(k_y y), \qquad k_y = \frac{n\pi}{a}, \quad n=0,1,2,\dots.
+Y(y) \propto \cos(k_y y), \qquad k_y = \frac{n\pi}{b}, \quad n=0,1,2,\dots.
 \end{equation}
 Con esto, obtenemos que
 \begin{equation}
@@ -922,7 +922,7 @@ La solución correspondiente a $m=n=0$ no es un modo propagante, puesto que en e
 que corresponde a una longitud de onda $\lambda_{10}=2\pi c/\omega_{10}=2a$.
 Si expresamos \eqref{kGOR} como
 \begin{equation}
-k = \sqrt{\omega^2 - \omega_{mn}^2},
+k = \frac{1}{c}\sqrt{\omega^2 - \omega_{mn}^2},
 \end{equation}
 entonces podemos escribir las velocidades de fase y grupo de las ondas propagadas como
 \begin{equation}
