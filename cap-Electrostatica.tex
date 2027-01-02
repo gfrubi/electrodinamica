@@ -33,10 +33,12 @@ El valor de la constante $k$ depende del sistema de unidades usado para medir la
 k:=\frac{1}{4\pi\varepsilon_0},
 \end{equation}
 y donde $\varepsilon_0$ se conoce como la \textit{permitividad del vacío}, y entonces
-\begin{equation}\marginnote{Ley de Coulomb}
-\boxed{F_i=\frac{qq'}{4\pi\varepsilon_0}\frac{\left(  x_i-x_i^{\prime
-}\right)  }{\left\vert \vec x-\vec x'\right\vert ^3}.}\label{leycoulomb}%
+\begin{ley}{Ley de Coulomb}
+\begin{equation}
+F_i=\frac{qq'}{4\pi\varepsilon_0}\frac{\left(  x_i-x_i^{\prime
+}\right)  }{\left\vert \vec x-\vec x'\right\vert ^3}.\label{leycoulomb}%
 \end{equation}
+\end{ley}
 En el sistema SI, la constante
 $k$ tiene el valor
 \begin{equation}
@@ -69,11 +71,13 @@ F_i  &= \int_V dF_i \\
 }\right)  }{\left\vert \vec x-\vec x'\right\vert ^3}dq^{\prime},
 \end{align}
 es decir,
-\begin{equation}\marginnote{Fza. sobre carga puntual}
+\begin{resultado}[fuerza sobre una carga puntual]
+\begin{equation}
 F_i  =\frac{q}{4\pi\varepsilon_0}\int_V\rho(x')\frac{\left(x_i-x_i'\right)
 }{\left\vert \vec x-\vec x'\right\vert
 ^3}dV' .\label{leycoulomb-conti}
 \end{equation}
+\end{resultado}
 Análogamente, podemos describir cargas distribuidas en (regiones que puedan
 aproximarse por) una superficie y/o curva usando la \textit{densidad superficial de
 carga} $\sigma(x')$ (carga por unidad de área) y/o la \textit{densidad lineal de carga} $\lambda(x')$ (carga por unidad de longitud), de modo que $dq'=\sigma(x')dS$
@@ -88,18 +92,22 @@ E_i(\vec x):=\lim_{q\rightarrow0}\frac{F_i}{q}.
 Note que el proceso límite ${q\rightarrow0}$ es necesario puesto que el uso de una carga $q$ de forma y magnitud arbitraria en general (mediante la interacción coulombiana) \textit{modificará la distribución de cargas original}. Si la carga $q$ es cada vez más pequeña en extensión y magnitud, entonces ésta modificará cada vez menos la distribución de carga original. En el límite ${q\rightarrow0}$, que ciertamente es una abstracción ya que en la práctica no existen cargas puntuales, ni tampoco cargas de magnitud arbitrariamente pequeña, el cuociente $F_i/q$ será independiente de la carga de prueba usada, y describirá por lo tanto una cantidad dependiente sólo de la distribución de cargas considerada como ``fuente". Esto permite entonces considerar al campo eléctrico como el campo \textit{generado por la distribución de cargas}.
 
 Con estas consideraciones, tenemos entonces que el campo eléctrico generado por una distribución volumétrica de cargas:
-\begin{equation}\marginnote{C. eléctrico, distribución}
-\boxed{E_i(\vec x)=\frac{1}{4\pi\varepsilon_0}\int_V\rho(x')\frac{\left(
+\begin{resultado}[campo eléctrico de una distribución de carga]
+\begin{equation}
+E_i(\vec x)=\frac{1}{4\pi\varepsilon_0}\int_V\rho(x')\frac{\left(
 x_i-x_i'\right)  }{\left\vert \vec x-\vec x'\right\vert
-^3}dV'.} \label{cerho}
+^3}dV'. \label{cerho}
 \end{equation}
+\end{resultado}
 
 En el caso idealizado de un conjunto de cargas puntuales $q^{(\alpha)}$, tendremos
-\begin{equation}\marginnote{C. eléctrico, cargas puntuales}
+\begin{resultado}[campo eléctrico de cargas puntuales]
+\begin{equation}
 E_i(\vec x)=\frac{1}{4\pi\varepsilon_0}\sum_{\alpha=1
 }^{N}q^{(\alpha)}\frac{\left(  x_i-x^{(\alpha)}_i\right)  }{\left\vert
 \vec x-\vec x^{(\alpha)}\right\vert ^3}.\label{campelectr}
 \end{equation}
+\end{resultado}
 
 En general, preferiremos la descripción de la distribución de cargas en términos de la densidad volumétrica $\rho(\vec{x})$, ya que a partir de ella podemos recobrar rápidamente los otros casos de interés. Por ejemplo, podemos recobrar el resultado para el conjunto de cargas puntuales \eqref{campelectr} a partir de 
 \eqref{cerho} si consideramos
@@ -111,9 +119,11 @@ x^{(\alpha)}\right).
 
 \subsection{Líneas de campo eléctrico}
 En electrodinámica es útil introducir el concepto de \textit{líneas de campo}. En el caso electrostático, asociado a cada configuración de campo eléctrico, descrito por el campo $E_i(\vec{x})$, es posible definir \textbf{líneas de campo eléctrico}. Cada una de estas curvas puede modelarse usando una parametrización de la forma $x_i=x_i(\lambda)$, donde $\lambda$ es un parámetro real. Las líneas de campo son definidas como aquellas tales que sus vectores tangentes en cada punto son paralelos al vector campo eléctrico. Esto es equivalente a la condición,
-\begin{equation}\marginnote{Líneas de campo}
+\begin{definicion}[líneas de campo]
+\begin{equation}
 \frac{dx_i}{d\lambda}(\lambda)=E_i(\vec{x}(\lambda)). \label{dlc}
 \end{equation}
+\end{definicion}
 
 Note que, en general, es posible considerar un factor adicional al lado derecho de esta expresión (por ejemplo, $\alpha(\lambda)E_i(\vec{x}(\lambda))$ en lugar de $E_i(\vec{x}(\lambda))$), sin embargo la función $\alpha(\lambda)$ puede siempre ser ``normalizada'' al valor $1$ redefiniendo convenientemente el parámetro para describir la curva.
 
@@ -155,30 +165,40 @@ E_i  & =\frac{1}{4\pi\varepsilon_0}\int_V\rho(x')\frac{\left(x_i-x_i'\right)
 & =-\partial_i\phi ,
 \end{align}
 es decir,
-\begin{equation}\marginnote{Campo a partir de potencial}
-\boxed{\vec{E}(x)=-\vec\nabla\phi (x),} \label{E=nablaphi}
+\begin{resultado}[campo a partir del potencial]
+\begin{equation}
+\vec{E}(x)=-\vec\nabla\phi (x), \label{E=nablaphi}
 \end{equation}
+\end{resultado}
 donde hemos definido el \textbf{potencial eléctrico} $\phi(\vec x)$ por
-\begin{equation}\marginnote{Potencial electrostático}
-\boxed{\phi(\vec x):=\frac{1}{4\pi\varepsilon_0}\int_V\frac{\rho(\vec x')}{
-\left\vert \vec x-\vec x'\right\vert }dV' +\text{constante}.}\label{perho}
+\begin{definicion}[potencial electrostático]
+\begin{equation}
+\phi(\vec x):=\frac{1}{4\pi\varepsilon_0}\int_V\frac{\rho(\vec x')}{
+\left\vert \vec x-\vec x'\right\vert }dV' +\text{constante}.\label{perho}
 \end{equation}
+\end{definicion}
 
 Note que es posible agregar una constante arbitraria a la definición del potencial. Por otro lado, es directo verificar que, como consecuencia directa de (\ref{E=nablaphi}), todo campo electrostático es irrotacional, es decir, su rotor es nulo:
-\begin{equation}\marginnote{C. eléctrico irrotacional}
-\boxed{\vec\nabla\times\vec{E}=\vec{0}.} \label{rotE0}
+\begin{resultado}[campo eléctrico irrotacional]
+\begin{equation}
+\vec\nabla\times\vec{E}=\vec{0}. \label{rotE0}
 \end{equation}
+\end{resultado}
 
 Usando (\ref{E=nablaphi}), podemos expresar el potencial electrostático como una integral de línea del campo eléctrico:
-\begin{equation}\marginnote{Potencial a partir de campo}
- \boxed{\phi(\vec{x})=\phi(\vec{x}_0)-\int_{\vec{x}_0}^{\vec{x}} \vec{E}\cdot
-d\vec{x}.} \label{phiintE}
+\begin{resultado}[potencial a partir del campo]
+\begin{equation}
+ \phi(\vec{x})=\phi(\vec{x}_0)-\int_{\vec{x}_0}^{\vec{x}} \vec{E}\cdot
+d\vec{x}. \label{phiintE}
 \end{equation}
+\end{resultado}
 
 Debido a (\ref{rotE0}) la integral (\ref{phiintE}) es independiente de la trayectoria que une los puntos $\vec{x}_0$ y $\vec{x}$, o equivalentemente,
-\begin{equation}\marginnote{C. eléctrico sin circulación}
- \boxed{\oint_{\cal C}\vec{E}\cdot d\vec{x}=0,} \label{ointE0}
+\begin{resultado}[campo eléctrico sin circulación]
+\begin{equation}
+ \oint_{\cal C}\vec{E}\cdot d\vec{x}=0, \label{ointE0}
 \end{equation}
+\end{resultado}
 para toda curva cerrada $\cal C$. Note además que de esta propiedad se desprende que las líneas de campo electrostático no pueden ser cerradas. En efecto, si existiese una línea de campo eléctrico cerrada ${\cal C}$, entonces podemos evaluar $\oint_{\cal C}\vec{E}\cdot d\vec{x}$ (la ``circulación del campo $\vec{E}$") sobre esta curva. Pero sobre una línea de campo se satisface (\ref{dlc}), de modo que
 \begin{align}
 \oint_{\cal C}\vec{E}\cdot d\vec{x} &= \oint_{\cal C}\frac{d\vec{x}}{d\lambda}\cdot d\vec{x} \\
@@ -209,9 +229,11 @@ dV' \\
 &=& \frac{1}{\varepsilon_0}\rho(x).
 \end{eqnarray}
 Obtenemos así la \textbf{forma diferencial de la ley de Gauss}\footnote{Carl Friedrich Gauss, (1777-1855): matemático, astrónomo y físico alemán, ver \url{http://es.wikipedia.org/wiki/Carl_Friedrich_Gauss}.}:
-\begin{equation}\marginnote{Ley de Gauss diferencial}
-\boxed{\partial_iE_i =\frac{1}{\varepsilon_0}\rho(x).} \label{leygauss-dif}
+\begin{ley}{Ley de Gauss \textmd{(forma diferencial)}}
+\begin{equation}
+\partial_iE_i =\frac{1}{\varepsilon_0}\rho(x). \label{leygauss-dif}
 \end{equation}
+\end{ley}
 Usando el teorema de la divergencia (!`de Gauss!) para un volumen $V$ arbitrario
 con borde $S=\partial V$, obtenemos
 \begin{eqnarray}
@@ -219,9 +241,11 @@ con borde $S=\partial V$, obtenemos
 \oint_S E_idS_i &=&\frac{1}{\varepsilon_0}q_V,
 \end{eqnarray}
 donde $q_V$ es la carga neta en el volumen $V$. En notación vectorial:
-\begin{equation}\marginnote{Ley de Gauss integral}
-\boxed{\oint_S \vec{E}\cdot d\vec{S} =\frac{1}{\varepsilon_0}q_V .}
+\begin{ley}{Ley de Gauss \textmd{(forma integral)}}
+\begin{equation}
+\oint_S \vec{E}\cdot d\vec{S} =\frac{1}{\varepsilon_0}q_V .
 \end{equation}
+\end{ley}
 
 Esta es la \textbf{forma integral de la ley de Gauss}. Es importante recordar que la ley de Gauss en su forma integral es válida \textit{para todo volumen} $V$ y su correspondiente superficie ``gaussiana"\, $\partial V$. Debido a esta propiedad, la forma integral de la ley de Gauss resulta particularmente eficiente para determinar campos eléctricos en situaciones altamente simétricas, donde es posible elegir el volumen de modo que $\vec{E}$ sea \textit{constante} sobre $\partial V$ (o al menos, sobre partes de $\partial V$).
 
@@ -287,15 +311,19 @@ Usando (\ref{E=nablaphi}) y (\ref{leygauss-dif}) obtenemos
 \end{equation}
 es decir, el potencial eléctrico satisface la \textbf{ecuación de
 Poisson}\footnote{Siméon Denis Poisson (1781-1840): matemático francés, ver \url{http://es.wikipedia.org/wiki/Sim\%C3\%A9on_Denis_Poisson}.}:
-\begin{equation}\marginnote{Ec. de Poisson}
-\boxed{\nabla^2\phi=-\frac{\rho}{\varepsilon_0}.}\label{poisson}
+\begin{resultado}[ecuación de Poisson]
+\begin{equation}
+\nabla^2\phi=-\frac{\rho}{\varepsilon_0}.\label{poisson}
 \end{equation}
+\end{resultado}
 
 Como consecuencia, el potencial electrostático en una región libre de cargas
 satisface la \textbf{ecuación de Laplace}\footnote{Pierre Simon Laplace (1749-1827): matemático, físico y astrónomo francés, \url{http://es.wikipedia.org/wiki/Laplace} .}:
-\begin{equation}\marginnote{Ec. de Laplace}
-\boxed{\nabla^2\phi=0.}\label{ecLap}
+\begin{resultado}[ecuación de Laplace]
+\begin{equation}
+\nabla^2\phi=0.\label{ecLap}
 \end{equation}
+\end{resultado}
 
 
 
@@ -330,10 +358,12 @@ $\sigma(\vec{x})$ $\left[ C/m^2\right]  $, y los campos eléctricos a
 cada lado de la superficie son como se indica en la figura.
 
 Por tanto, obtenemos
-\begin{equation}\marginnote{Discontinuidad comp. normal}
-\boxed{\vec{E}_2\cdot\hat{n}-\vec{E}_1\cdot\hat{n}=\frac{\sigma}
-{\varepsilon_0}.}\label{saltoEn}
+\begin{resultado}[discontinuidad de la componente normal]
+\begin{equation}
+\vec{E}_2\cdot\hat{n}-\vec{E}_1\cdot\hat{n}=\frac{\sigma}
+{\varepsilon_0}.\label{saltoEn}
 \end{equation}
+\end{resultado}
 
 Por otro lado, aplicando (\ref{ointE0}) a la curva de la figura \ref{DSCE3} obtenemos:
 \begin{figure}[!h]
@@ -349,9 +379,11 @@ d\vec{x}+\int_{{\cal C}_2} \vec{E}\cdot d\vec{x}+\int_{{\cal C}_3}
 &=& 0.
 \end{eqnarray}
 De aquí encontramos que
-\begin{equation}\marginnote{Continuidad comp. tangencial}
- \boxed{\vec{E}_2\cdot\hat{t}=\vec{E}_1\cdot\hat{t}.} \label{Etconst}
+\begin{resultado}[continuidad de la componente tangencial]
+\begin{equation}
+ \vec{E}_2\cdot\hat{t}=\vec{E}_1\cdot\hat{t}. \label{Etconst}
 \end{equation}
+\end{resultado}
 Ya que la dirección del vector $\hat{t}$ es arbitraria (pero siempre
 tangencial a la superficie $S$), la condición (\ref{Etconst}) implica que
  \textit{las componentes tangenciales (2 componentes linealmente independientes) del campo eléctrico permanecen inalteradas
@@ -377,9 +409,11 @@ alcanza su estado estacionario. En otras palabras, \textit{un conductor en estad
 Aplicando las condiciones de borde (\ref{saltoEn}) y (\ref{Etconst}) a la
 interfase del conductor, y tomando en cuenta que en este caso
 $\vec{E}_1=\vec{0}$, encontramos que \textit{en cada punto de la superficie (exterior) del conductor}
-\begin{equation}\marginnote{Campo fuera de conductor}
+\begin{resultado}[campo fuera de un conductor]
+\begin{equation}
  \vec{E}_2(x)=\frac{\sigma(x)}{\varepsilon_0}\hat{n}(x), \label{Econd}
 \end{equation}
+\end{resultado}
 es decir, que el campo eléctrico es normal a la superficie, y proporcional a la densidad de carga en cada punto de ésta. El potencial eléctrico, por otro lado, es necesariamente constante tanto dentro del conductor como sobre su superficie.
 
 \subsection{Sobre (dis)continuidad de los campos}
@@ -825,7 +859,7 @@ d=\frac{R(M^2-1)}{2M}, \qquad \lambda=\frac{2\pi\varepsilon_0V}{\ln M}.
 \centerline{\includegraphics[height=6cm]{fig/fig-metodo-imágenes-cilindros-02.pdf}
 \hspace{1cm}
 \includegraphics[height=6cm]{fig/fig-metodo-imágenes-cilindros-03.pdf}}
-\caption{Superficies equipotenciales y líneas de campo. Código Python de la figura de la derecha disponible \href{https://github.com/gfrubi/electrodinamica/blob/master/figuras-editables/fig-metodo-imágenes-cilindros-03.py}{aquí}.}
+\caption{Superficies equipotenciales y líneas de campo. Código Python de la figura de la derecha disponible \href{https://github.com/gfrubi/electrodinamica/blob/master/figuras-editables/fig-metodo-imagenes-cilindros-03.py}{aquí}.}
 \label{ci04}
 \end{figure}
 
@@ -918,10 +952,12 @@ U=\sum_{\alpha,\beta\,(\alpha>\beta)}^N U^{(\alpha\beta)}=\frac{1}{4\pi\varepsil
 \end{equation}
 Alternativamente, ya que $U^{(\alpha\beta)}=U^{(\beta\alpha)}$, podemos escribir
 $U=({1}/{2})\sum_{\alpha,\beta\,(\alpha\ne \beta)}^N U^{(\alpha\beta)}$, de modo que
-\begin{equation} \label{eq3.1.5}\marginnote{Energía sist. cargas puntuales}
-\boxed{U=\frac{1}{8\pi\varepsilon_0}\,
-\sum_{\alpha,\beta\,(\alpha\ne \beta)}^N \frac{q^{(\alpha)}\,q^{(\beta)}}{|\vec{x}^{(\alpha)}-\vec{x}^{(\beta)}|}.}
+\begin{resultado}[energía de un sistema de cargas puntuales]
+\begin{equation} \label{eq3.1.5}
+U=\frac{1}{8\pi\varepsilon_0}\,
+\sum_{\alpha,\beta\,(\alpha\ne \beta)}^N \frac{q^{(\alpha)}\,q^{(\beta)}}{|\vec{x}^{(\alpha)}-\vec{x}^{(\beta)}|}.
 \end{equation}
+\end{resultado}
 En términos del \textit{potencial electrostático total en el punto $\vec{x}^{(\alpha)}$
 debido a todas las otras cargas} $q^{(\beta)}$ ($\beta\ne \alpha$),
 \begin{equation}
@@ -937,9 +973,11 @@ tenemos que
 En el caso de una \textit{distribución continua} de carga descrita por una densidad de carga $\rho(\vec{x})$, requerimos una expresión similar a la encontrada en la sección anterior para cargas puntuales. En el límite continuo, esperamos poder reemplazar $q^{(\alpha)}\to dq=\rho(\vec{x})\,dV$. Por otro lado, podríamos esperar que el potencial $\phi'(x^{(\alpha)})$ tienda simplemente al potencial de la distribución continua de carga, evaluado en el punto $\vec{x}$, es decir, $\phi'(x^{(\alpha)})\to\phi(\vec{x})$, ya que no tiene sentido hacer distinción, en el caso de una distribución continua, entre el campo $\phi'$ (es decir, el potencial producido por las cargas del sistema localizadas en puntos $\vec{x}'\neq\vec{x}$) y simplemente el potencial $\phi(\vec{x})$. 
 
 De este modo, obtenemos
-\begin{equation}\marginnote{Energía de dist. continua}
-\boxed{U= \frac{1}{2}\,\int\rho(\vec{x})\,\phi(\vec{x})\,dV.} \label{Urhophi}
+\begin{resultado}[energía de una distribución continua]
+\begin{equation}
+U= \frac{1}{2}\,\int\rho(\vec{x})\,\phi(\vec{x})\,dV. \label{Urhophi}
 \end{equation}
+\end{resultado}
 
 Es importante entender la diferencia entre \eqref{Urhophiext} y \eqref{Urhophi}. La primera expresión representa la energía potencial de una distribución de cargas \textit{en un campo externo}, \textit{despreciando el campo que ellas mismas producen} (cargas ``de prueba"), mientras que la segunda representa \textit{la energía potencial total contenida en un sistema de cargas debido a su propio campo}. En otras palabras, los potenciales involucrados en \eqref{Urhophiext} y \eqref{Urhophi} son de naturaleza distinta: en la primera expresión representa el potencial externo, y en la segunda el potencial generado por las propias cargas. \textit{Sólo en el segundo caso el potencial está relacionado con la densidad por medio de la ecuación de Poisson}.
 
@@ -1594,9 +1632,11 @@ Luego,
 \end{equation}
 Definimos el \textit{vector de desplazamiento eléctrico} (también llamado
 \textit{excitación eléctrica} o \textit{inducción eléctrica}) como
-\begin{equation}\marginnote{Vector Desplazamiento}
- \boxed{\vec{D}(\vec{x}):=\varepsilon_0\vec{E}(\vec{x})+\vec{P}(\vec{x}),} \label{defD}
+\begin{definicion}[vector desplazamiento]
+\begin{equation}
+ \vec{D}(\vec{x}):=\varepsilon_0\vec{E}(\vec{x})+\vec{P}(\vec{x}), \label{defD}
 \end{equation}
+\end{definicion}
 de modo que
 \begin{equation}
 \boxed{\vec{\nabla}\cdot\vec{D}=\rho_{\rm ext}.} \label{divD}
@@ -2173,9 +2213,11 @@ Esta expresión es válida en general, para cualquier tipo de dieléctrico.
 
 Para \textit{medios lineales} las componentes del vector desplazamiento son directamente proporcionales a las componentes del campo eléctrico, luego $\vec{E}_\lambda(x)=\lambda\vec{E}(x)$.
 En este caso, la energía necesaria para obtener, en un medio dieléctrico lineal preexistente, una cierta configuración de campos y cargas es 
-\begin{equation}\marginnote{Energía medios lineales}
-\boxed{U=\frac{1}{2}\int_{R^3}\vec{E}\cdot\vec{D}\,dV.} \label{UED}
+\begin{resultado}[energía en medios lineales]
+\begin{equation}
+U=\frac{1}{2}\int_{R^3}\vec{E}\cdot\vec{D}\,dV. \label{UED}
 \end{equation}
+\end{resultado}
 La respectiva \textit{densidad de energía} electrostática asociada es, entonces,
 \begin{equation}
 \boxed{u(x)=\frac{1}{2}\,\vec{E}(x)\cdot\vec{D}(x).}
@@ -2185,9 +2227,11 @@ En general, para un medio anisótropo tendremos
 u(x)=\frac{\varepsilon_0}{2}\,\kappa_{ij}(x)E_i(x)E_j(x).
 \end{equation}
 Finalmente, para un medio isótropo
-\begin{equation}\marginnote{Energía medios isótropos}
-\boxed{u=\frac{\varepsilon_0}{2}\,\kappa\,\vec{E}^2.}
+\begin{resultado}[densidad de energía en medios isótropos]
+\begin{equation}
+u=\frac{\varepsilon_0}{2}\,\kappa\,\vec{E}^2.
 \end{equation}
+\end{resultado}
 
 Note además que, en términos del potencial y la densidad de carga externa, la energía (\ref{UED}) puede escribirse como:
 \begin{equation}
@@ -2218,9 +2262,11 @@ partir de su posición inicial $x_i$, y la fuerza sobre ella es $F_i$ entonces
  \delta W=F_i\,\delta x_i. \label{trab}
 \end{equation}
 Usando (\ref{dW+dU=0}) y (\ref{trab}) podemos entonces escribir
-\begin{equation}\marginnote{Fuerza Sistema Aislado}
-\boxed{F_i=-\left(\frac{\partial U}{\partial x_i}\right)_Q ,} \label{FQ}
+\begin{resultado}[fuerza en un sistema aislado]
+\begin{equation}
+F_i=-\left(\frac{\partial U}{\partial x_i}\right)_Q , \label{FQ}
 \end{equation}
+\end{resultado}
 donde el subíndice $Q$ indica que al efectuar las derivadas parciales debe
 tenerse en cuenta que la carga del sistema se mantiene constante, y la energía
 electrostática debe ser escrita en función de la posición de la parte
@@ -2228,10 +2274,12 @@ móvil, $U=U(x_i)$.
 
 En el caso que la parte móvil \textit{rota en un ángulo $\delta\theta$ respecto a un eje determinado por el vector $\hat{n}$}, tenemos que $\delta W=\hat{\tau}\cdot\hat{n}\delta\theta$, de modo que \textit{el torque
 sobre la parte móvil} puede ser calculado usando
-\begin{equation}\label{torqueU}\marginnote{Torque Sistema Aislado}
- \boxed{\vec{\tau}\cdot\hat{n}=-\left(\frac{\partial U}{\partial\theta}\right)_Q
-.}
+\begin{resultado}[torque en un sistema aislado]
+\begin{equation}\label{torqueU}
+ \vec{\tau}\cdot\hat{n}=-\left(\frac{\partial U}{\partial\theta}\right)_Q
+.
 \end{equation}
+\end{resultado}
 Análogamente al caso ``traslacional'' de la fuerza, la expresión \eqref{torqueU} asume que se ha determinado la dependencia de la energía electrostática del sistema en función de la posición angular de la parte móvil, es decir, que se conoce la función $U(\theta)$.
 
 

@@ -285,9 +285,11 @@ t}+\vec{H}\cdot\frac{\partial\vec{B}}{\partial t}+
 +\vec{E}\cdot\vec{J}=0.} \label{cEem0}
 \end{equation}
 Es útil definir el \textit{vector de Poynting}\footnote{John Henry Poynting (1852-1914): físico inglés. Ver \url{http://es.wikipedia.org/wiki/John_Henry_Poynting} $\leftarrow$ \textbf{!`Esta página podría ser mejorada considerablemente, traduciendo la correspondiente en inglés! ?`voluntari@s?}} como
-\begin{equation}\label{defPoy}\marginnote{Vector de Poynting}
-\boxed{\vec{S}:=\vec{E}\times\vec{H}.}
+\begin{definicion}[vector de Poynting]
+\begin{equation}\label{defPoy}
+\vec{S}:=\vec{E}\times\vec{H}.
 \end{equation}
+\end{definicion}
 En un pequeño intervalo de tiempo $dt$ los campos cambian (en cada punto fijo del espacio) en las pequeñas cantidades dadas por $d\vec{D}=dt\,({\partial \vec{D}}/{\partial t})$ y
 $d\vec{B}=dt\,({\partial \vec{B}}/{\partial t})$. Entonces podemos escribir
 \begin{equation}
@@ -423,9 +425,11 @@ encontramos
 V}T_{ij}\,dS_j =0,} 
 \end{equation}
 donde $F^{\rm em}_i$ es la fuerza electromagnética total actuando sobre las cargas en $V$, y
-\begin{equation}\marginnote{mom. lineal del campo}
- \boxed{P_i^{\rm em}:=\int_V \pi_i\,dV.} \label{defpem}
+\begin{definicion}[momentum lineal del campo]
+\begin{equation}
+ P_i^{\rm em}:=\int_V \pi_i\,dV. \label{defpem}
 \end{equation}
+\end{definicion}
 
 Si $\vec{F}_{\rm em}$ coincide con la \textit{fuerza total} sobre las cargas (por ejemplo, si las únicas fuerzas involucradas son electromagnéticas, o si la fuerza neta de origen no electromagnético se anula) entonces, usando la \textit{segunda ley de Newton}, tenemos que $\vec{F}_{\rm em}=d\vec{P}_{\rm mec}/dt$, donde $\vec{P}_{\rm mec}$ es el \textbf{momentum lineal total de las cargas} en $V$ (mecánico). Bajo estas condiciones, podemos escribir
 \begin{equation}
@@ -1022,10 +1026,12 @@ $\vec{A}$ y de un potencial escalar $\phi$. Sin embargo, estas funciones
 que el campo electromagnético (y consecuentemente todas las predicciones de la
 teoría electromagnética) permanece invariante (es decir, con igual valor) bajo las
 siguientes transformaciones de los potenciales,
-\begin{equation}\marginnote{Transformaciones de gauge}\label{tgg}
-\boxed{{\vec{A}}' = \vec{A} - \vec{\nabla}{\chi}, \qquad \phi' =\phi +
-\frac{\partial \chi}{\partial t},}
+\begin{resultado}[transformaciones de gauge]
+\begin{equation}\label{tgg}
+{\vec{A}}' = \vec{A} - \vec{\nabla}{\chi}, \qquad \phi' =\phi +
+\frac{\partial \chi}{\partial t},
 \end{equation}
+\end{resultado}
 conocidas como \textbf{transformaciones de gauge} y donde $\chi=\chi(\vec{x},t)$
 es una función escalar \textit{arbitraria} del espaciotiempo\footnote{La invariancia
 de la teoría electromagnética bajo transformaciones de gauge
@@ -1049,9 +1055,11 @@ Es posible explotar la ``\textbf{libertad de gauge}'' de la electrodinámica (es
 
 \subsubsection{Gauge de Coulomb}
 Si el potencial vectorial satisface
-\begin{equation}\marginnote{Gauge de Coulomb}\label{gaugeC}
-\boxed{ \vec{\nabla}\cdot\vec{A}\stackrel{!}{=}0,}
+\begin{definicion}[gauge de Coulomb]
+\begin{equation}\label{gaugeC}
+ \vec{\nabla}\cdot\vec{A}\stackrel{!}{=}0,
 \end{equation}
+\end{definicion}
 se dice que se satisface el \textbf{gauge de Coulomb}, \textbf{gauge de radiación} o \textbf{gauge transversal}. En este caso (\ref{emiap1}) y (\ref{emiap2}) se reducen a
 \begin{equation}\label{emiap1GC}
  \nabla^2\phi=-\frac{\rho}{\varepsilon},
@@ -1114,9 +1122,11 @@ El gauge de Coulomb es a menudo usado en regiones donde no hay fuentes presentes
 
 \subsubsection{Gauge de Lorenz}
 Otro gauge común es el \textbf{gauge de Lorenz}\footnote{Nombrado en recuerdo de Ludvig Valentin Lorenz (1829-1891): Matemático y Físico Danés. Ver \url{http://es.wikipedia.org/wiki/Ludvig_Lorenz}, quien consideró esta elección en 1867.}, que usualmente es escrito como
-\begin{equation}\marginnote{Gauge de Lorenz}\label{gLorenz}
-\boxed{\frac{1}{c^2}\frac{\partial\phi}{\partial t}+\vec{\nabla}\cdot\vec{A}\stackrel{!}{=}0,}
+\begin{definicion}[gauge de Lorenz]
+\begin{equation}\label{gLorenz}
+\frac{1}{c^2}\frac{\partial\phi}{\partial t}+\vec{\nabla}\cdot\vec{A}\stackrel{!}{=}0,
 \end{equation}
+\end{definicion}
 y que \textit{permite desacoplar las ecuaciones} (\ref{emiap1}) y (\ref{emiap2}).
 En efecto, si (\ref{gLorenz}) es satisfecha entonces (\ref{emiap1}) y (\ref{emiap2}) se reducen a
 \begin{equation}\label{emiap1gL}

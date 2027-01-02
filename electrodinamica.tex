@@ -1,47 +1,120 @@
 \documentclass[letterpaper,11pt]{report}
-\usepackage{float,captdef,multicol}
-\usepackage{amssymb,amsmath,amsfonts,fancybox}
+
+\usepackage{graphicx}
+\usepackage{float,amssymb,amsmath,amsfonts}
 \usepackage[spanish,es-tabla]{babel}
 \usepackage[utf8]{inputenc}
 \usepackage[colorlinks]{hyperref}
-\usepackage{graphicx}
 \usepackage{cancel}
-\usepackage{marginnote}
-
-\renewcommand*{\marginnotevadjust}{-0.1cm}
-\renewcommand*{\marginfont}{\footnotesize}
-\usepackage[right=4.5cm,left=2cm,top=3cm,bottom=3.0cm]{geometry}
-
-%\usepackage[notref]{showkeys} % muestra los labels de las referencias.
 
 \spanishdecimal{.}
 
+% --- Colores y recuadros (definidos igual en electrodinamica.tex y electrodinamica-slides.tex) ---
+%   \begin{definicion}[nombre] ... \end{definicion}   (igual: teorema, resultado)
+%   \begin{ley}{título} ... \end{ley}                 leyes y principios físicos
+%   \begin{demostracion} ... \end{demostracion}       agrega el cuadrado final
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+
+\definecolor{fmazul}{HTML}{1F4E79}   % títulos y definiciones
+\definecolor{fmteal}{HTML}{0F766E}   % leyes y teoremas
+\definecolor{fmambar}{HTML}{B45309}  % resultados
+\definecolor{fmgris}{HTML}{5B6470}   % textos secundarios
+\definecolor{fmoro}{HTML}{F2A541}    % detalle de la portada
+
+% --- Recuadros y demostraciones ---
+% Los recuadros no se parten entre páginas; las demostraciones sí.
+\tcbset{
+  fmcaja/.style={enhanced, colback=#1!5, colframe=#1,
+    boxrule=0pt, leftrule=3pt, arc=0pt, outer arc=0pt,
+    left=10pt, right=10pt, top=6pt, bottom=6pt,
+    before skip=1em, after skip=1em,
+    fontupper=\setlength{\parskip}{0.4em},
+    coltitle=#1, fonttitle=\sffamily\bfseries, attach title to upper=\par\smallskip}}
+
+\newcommand{\fmnombre}[1]{\ifx\relax#1\relax\else\ \textmd{(#1)}\fi}
+\newtcolorbox{definicion}[1][]{fmcaja=fmazul, title={Definición\fmnombre{#1}}}
+\newtcolorbox{teorema}[1][]{fmcaja=fmteal, title={Teorema\fmnombre{#1}}}
+\newtcolorbox{ley}[1]{fmcaja=fmteal, title={#1}}
+\newtcolorbox{resultado}[1][]{fmcaja=fmambar, title={Resultado\fmnombre{#1}}}
+
+\newtcolorbox{demostracion}{blanker, breakable, left=10pt,
+  borderline west={1.2pt}{0pt}{black!22},
+  before skip=1em, after skip=1em,
+  before upper={\textsf{\textbf{\color{fmgris}Demostración.}}\ },
+  after upper={\hfill$\square$}}
+
+% --- Tipografía ---
+\usepackage[T1]{fontenc}
+\usepackage[default,scaled=0.96]{sourcesanspro}
+\usepackage{microtype}
+\linespread{1.06}
+\setlength{\emergencystretch}{2em}
+
+% --- Leyendas ---
+\usepackage[font={small,sf},labelfont={bf,color=fmazul},labelsep=period]{caption}
+
+% --- Página y párrafos ---
+\usepackage[letterpaper,textwidth=15.8cm,top=2.4cm,bottom=2.6cm,headsep=0.8cm,
+  footskip=1.1cm,headheight=14pt,hcentering]{geometry}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em plus 0.15em minus 0.1em}
+
+% --- Enlaces ---
+\hypersetup{colorlinks,linkcolor=fmazul,citecolor=fmteal,urlcolor=fmteal,filecolor=fmteal,
+  pdftitle={Electrodinámica},pdfauthor={Guillermo Rubilar}}
+
+% --- Títulos ---
+\usepackage{titlesec}
+\titleformat{\chapter}[display]
+  {\sffamily\bfseries\color{fmazul}}
+  {\large\color{fmgris}\MakeUppercase{\chaptertitlename}\ \thechapter}
+  {0.4em}{\Huge\raggedright}
+  [\vspace{0.5em}{\color{fmazul}\titlerule[1.2pt]}]
+\titlespacing*{\chapter}{0pt}{0pt}{1.8em}
+\titleformat{\section}{\sffamily\bfseries\Large\color{fmazul}}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\sffamily\bfseries\large\color{black!85}}{\thesubsection}{0.7em}{}
+\titleformat{\subsubsection}{\sffamily\bfseries\normalsize\color{fmgris}}{\thesubsubsection}{0.7em}{}
+
+% --- Índice: espacio para números de sección largos (1.10.12) ---
+\makeatletter
+\renewcommand*{\l@subsection}{\@dottedtocline{2}{3.8em}{3.7em}}
+\renewcommand*{\@tocrmarg}{3em plus 1fil}
+\makeatother
+
+% --- Encabezado ---
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{fmgris}\nouppercase{\leftmark}}
+\fancyhead[R]{\sffamily\small\color{fmgris}\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+
+%\usepackage[notref]{showkeys} % muestra los labels de las referencias.
+
 \begin{document}
 
-\sffamily
-
-\thispagestyle{empty}
-\begin{center}
-
-\
-
-\vspace{6.5cm}
-
-\rule{15cm}{0.1cm}
-
-\vspace{1.5cm}
-
-{\huge \textsc{\textbf{ELECTRODINÁMICA}}}
-
-\vspace{1.5cm}
-
-\rule{15cm}{0.1cm}
-
-\vspace{1.5cm}
-
-Versión del \today
-
-\end{center}
+% --- Portada ---
+% Fondo: fig/portada-dipolo.pdf (fuente en figuras-editables/portada-dipolo.py)
+\begin{titlepage}
+\begin{tikzpicture}[remember picture,overlay,x=1cm,y=1cm,
+    texto/.style={anchor=base west,inner sep=0pt,text=white!75!fmazul}]
+  \node[inner sep=0pt] at (current page.center) {\includegraphics{fig/portada-dipolo.pdf}};
+  \begin{scope}[shift={(current page.south west)}]
+    \node[texto,font=\fontsize{15}{18}\selectfont] at (2.3,24.9) {Apuntes de};
+    \node[texto,text=white,font=\bfseries\fontsize{50}{54}\selectfont] at (2.3,22.7) {Electrodinámica};
+    \fill[fmoro] (2.3,21.75) rectangle ++(2.6,0.09);
+    \node[texto,font=\fontsize{12}{15}\selectfont] at (2.3,20.85)
+      {Electrostática \enspace$\cdot$\enspace Magnetostática \enspace$\cdot$\enspace Maxwell \enspace$\cdot$\enspace
+       Radiación \enspace$\cdot$\enspace Relatividad};
+    \node[texto,text=white,font=\bfseries\fontsize{13}{16}\selectfont] at (2.3,2.35) {Guillermo Rubilar};
+    \node[texto,font=\fontsize{11}{14}\selectfont] at (2.3,1.75) {Departamento de Física, UdeC};
+    \node[texto,anchor=base east,font=\fontsize{11}{14}\selectfont] at (19.29,1.75) {Versión del \today};
+  \end{scope}
+\end{tikzpicture}
+\end{titlepage}
 
 \newpage
 \thispagestyle{empty}
@@ -50,7 +123,6 @@ Versión del \today
 \setcounter{page}{1}
 \pagenumbering{roman}
 
-\pagestyle{plain}
 \chapter*{Prefacio}
 \addcontentsline{toc}{chapter}{Prefacio}
 \bigskip

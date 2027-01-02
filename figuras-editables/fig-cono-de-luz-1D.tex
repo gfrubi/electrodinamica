@@ -3,14 +3,15 @@
 \documentclass[border=1pt]{standalone}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern}
+\usepackage[default,scaled=0.96]{sourcesanspro}
 \usepackage{amsmath,amssymb}
 \usepackage{tikz}
 \usetikzlibrary{arrows}
 
-\definecolor{colEv}{RGB}{0,175,250}  % eventos
+\definecolor{colEv}{HTML}{1F4E79}  % eventos
+\definecolor{colCono}{HTML}{B45309}  % cono de luz
 \tikzset{
-  cono/.style={red,dash pattern=on 6pt off 5pt,line width=0.6pt},
+  cono/.style={colCono,dash pattern=on 6pt off 5pt,line width=0.6pt},
   evento/.style={circle,draw=black,fill=colEv,line width=0.4pt,inner sep=0pt,minimum size=3.6pt},
 }
 \begin{document}

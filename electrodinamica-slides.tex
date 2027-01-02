@@ -1,50 +1,115 @@
 \documentclass[letterpaper,11pt]{report}
-\usepackage{float,captdef,multicol}
-\usepackage{amssymb,amsmath,amsfonts,fancybox}
+
+\usepackage{graphicx}
+\usepackage{float,amssymb,amsmath,amsfonts}
 \usepackage[spanish,es-tabla]{babel}
 \usepackage[utf8]{inputenc}
-%\usepackage[colorlinks]{hyperref}
-\usepackage{graphicx}
 \usepackage{cancel}
-\usepackage{marginnote}
 
-\usepackage[screen,nopanel,sectionbreak]{pdfscreen}
+\usepackage[screen,nopanel,sectionbreak]{pdfscreen} % carga hyperref
 \hypersetup{pdftoolbar=true}
 \margins{0.25in}{0.25in}{0.25in}{0.25in}
 \screensize{3.5in}{6.2in} %16:9
 %\screensize{3in}{4in} %3:4
-%\backgroundcolor{blue}
-%\color{white}
-%\overlay{aaCWS.jpg}
-%\emblema{logo_cir.jpg}
-%\urlid{http://online.redwoods.cc.ca.us/instruct/darnold}
+\backgroundcolor{white}
 
 \spanishdecimal{.}
 
+% --- Colores y recuadros (definidos igual en electrodinamica.tex y electrodinamica-slides.tex) ---
+%   \begin{definicion}[nombre] ... \end{definicion}   (igual: teorema, resultado)
+%   \begin{ley}{título} ... \end{ley}                 leyes y principios físicos
+%   \begin{demostracion} ... \end{demostracion}       agrega el cuadrado final
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+
+\definecolor{fmazul}{HTML}{1F4E79}   % títulos y definiciones
+\definecolor{fmteal}{HTML}{0F766E}   % leyes y teoremas
+\definecolor{fmambar}{HTML}{B45309}  % resultados
+\definecolor{fmgris}{HTML}{5B6470}   % textos secundarios
+\definecolor{fmoro}{HTML}{F2A541}    % detalle de la portada
+
+% --- Recuadros y demostraciones ---
+% Los recuadros no se parten entre páginas; las demostraciones sí.
+\tcbset{
+  fmcaja/.style={enhanced, colback=#1!5, colframe=#1,
+    boxrule=0pt, leftrule=3pt, arc=0pt, outer arc=0pt,
+    left=10pt, right=10pt, top=6pt, bottom=6pt,
+    before skip=1em, after skip=1em,
+    fontupper=\setlength{\parskip}{0.4em},
+    coltitle=#1, fonttitle=\sffamily\bfseries, attach title to upper=\par\smallskip}}
+
+\newcommand{\fmnombre}[1]{\ifx\relax#1\relax\else\ \textmd{(#1)}\fi}
+\newtcolorbox{definicion}[1][]{fmcaja=fmazul, title={Definición\fmnombre{#1}}}
+\newtcolorbox{teorema}[1][]{fmcaja=fmteal, title={Teorema\fmnombre{#1}}}
+\newtcolorbox{ley}[1]{fmcaja=fmteal, title={#1}}
+\newtcolorbox{resultado}[1][]{fmcaja=fmambar, title={Resultado\fmnombre{#1}}}
+
+\newtcolorbox{demostracion}{blanker, breakable, left=10pt,
+  borderline west={1.2pt}{0pt}{black!22},
+  before skip=1em, after skip=1em,
+  before upper={\textsf{\textbf{\color{fmgris}Demostración.}}\ },
+  after upper={\hfill$\square$}}
+
+% --- Tipografía ---
+\usepackage[T1]{fontenc}
+\usepackage[default,scaled=0.96]{sourcesanspro}
+\usepackage{microtype}
+\linespread{1.06}
+\setlength{\emergencystretch}{2em}
+
+% --- Leyendas ---
+\usepackage[font={small,sf},labelfont={bf,color=fmazul},labelsep=period]{caption}
+
+% --- Párrafos y enlaces ---
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.45em plus 0.15em minus 0.1em}
+\hypersetup{colorlinks,linkcolor=fmazul,citecolor=fmteal,urlcolor=fmteal,filecolor=fmteal}
+
+% --- Títulos ---
+\usepackage{titlesec}
+\titleformat{\chapter}[display]
+  {\sffamily\bfseries\color{fmazul}}
+  {\large\color{fmgris}\MakeUppercase{\chaptertitlename}\ \thechapter}
+  {0.4em}{\Huge\raggedright}
+  [\vspace{0.5em}{\color{fmazul}\titlerule[1.2pt]}]
+\titlespacing*{\chapter}{0pt}{0pt}{1.4em}
+\titleformat{\section}{\sffamily\bfseries\Large\color{fmazul}}{\thesection}{0.7em}{}
+\titleformat{\subsection}{\sffamily\bfseries\large\color{black!85}}{\thesubsection}{0.7em}{}
+\titleformat{\subsubsection}{\sffamily\bfseries\normalsize\color{fmgris}}{\thesubsubsection}{0.7em}{}
+\usetikzlibrary{fadings}
+\newcommand{\sectionbreak}{\clearpage} % cada sección comienza en una página nueva
+
+% --- Índice: espacio para números de sección largos (1.10.12) ---
+\makeatletter
+\renewcommand*{\l@subsection}{\@dottedtocline{2}{3.8em}{3.7em}}
+\renewcommand*{\@tocrmarg}{3em plus 1fil}
+\renewcommand*{\l@subsubsection}{\@dottedtocline{3}{7.5em}{4.7em}}
+\makeatother
+
 \begin{document}
 
-\sffamily
-
+% --- Portada ---
+\definecolor{fmnoche}{HTML}{0B1B2D}
 \thispagestyle{empty}
-\begin{center}
-
-\
-
-\rule{14cm}{0.1cm}
-
-\vspace{1.5cm}
-
-{\huge \textsc{\textbf{ELECTRODINÁMICA}}}
-
-\vspace{1.5cm}
-
-\rule{14cm}{0.1cm}
-
-\vspace{1.0cm}
-
-Versión del \today
-
-\end{center}
+\begin{tikzpicture}[remember picture,overlay,x=1cm,y=1cm,
+    texto/.style={anchor=base west,inner sep=0pt,text=white!75!fmazul}]
+  \fill[fmnoche] ([xshift=-1cm,yshift=-1cm]current page.south west) rectangle ([xshift=1cm,yshift=1cm]current page.north east);
+  \begin{scope}[shift={(current page.south west)}]
+    \clip ([xshift=-1cm,yshift=-1cm]current page.south west) rectangle ([xshift=1cm,yshift=1cm]current page.north east);
+    \node[inner sep=0pt] at ([xshift=3.2cm,yshift=1.3cm]current page.center)
+      {\includegraphics[width=18cm]{fig/portada-dipolo.pdf}};
+    \shade[left color=fmnoche,right color=fmnoche,middle color=fmnoche] (-1,-1) rectangle (4,10);
+    \path[left color=fmnoche,right color=fmnoche,path fading=east] (4,-1) rectangle (12,10);
+    \node[texto,font=\fontsize{11}{14}\selectfont] at (1,7.5) {Apuntes de};
+    \node[texto,text=white,font=\bfseries\fontsize{30}{34}\selectfont] at (1,6.2) {Electrodinámica};
+    \fill[fmoro] (1,5.65) rectangle ++(1.8,0.07);
+    \node[texto,text=white,font=\bfseries\fontsize{11}{14}\selectfont] at (1,1.5) {Guillermo Rubilar};
+    \node[texto,font=\fontsize{9}{12}\selectfont] at (1,1) {Departamento de Física, UdeC \enspace$\cdot$\enspace Versión del \today};
+  \end{scope}
+\end{tikzpicture}
+\newpage
 
 \tableofcontents
 \pagenumbering{arabic}

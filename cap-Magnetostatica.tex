@@ -5,9 +5,11 @@
 
 Cuando existen cargas en movimiento, se define la \textit{corriente eléctrica} $I$ como
 la cantidad de \textit{carga neta} que pasa por unidad de tiempo a través de una superficie $S$ \textit{en una dirección determinada}, 
-\begin{equation}\marginnote{Corriente eléctrica}
+\begin{definicion}[corriente eléctrica]
+\begin{equation}
 I(t) :=\lim_{\Delta t\to 0}\frac{\Delta Q}{\Delta t}=\frac{dQ}{dt},
 \end{equation}
+\end{definicion}
 de modo que la carga neta que atraviesa entre los tiempos $t_1$ y $t_2$ una superficie por donde circula una corriente $I(t)$ es
 \begin{equation}
 Q=\int_{t_1}^{t_2}I(t)\,dt.
@@ -33,9 +35,11 @@ Esto permite escribir:
 dQ=\rho\, dV=\rho\, dS\,(v\,dt)\cos\theta=\rho\,\vec{v}\cdot d\vec{S}\,dt.
 \end{equation}
 Definimos la \textbf{densidad de corriente}
-\begin{equation}\marginnote{Densidad de Corriente}
-\boxed{\vec{J}(x):=\rho(x)\vec{v}(x),}
+\begin{definicion}[densidad de corriente]
+\begin{equation}
+\vec{J}(x):=\rho(x)\vec{v}(x),
 \end{equation}
+\end{definicion}
 de modo que
 \begin{equation}
  dQ=\vec{J}\cdot d\vec{S}\,dt .
@@ -83,10 +87,12 @@ que expresa el hecho que todo cambio en la carga neta contenida en un volumen $V
  =0.
 \end{equation}
 Como esta relación debe ser válida para todo volumen $V$, es decir, de tamaño y forma arbitraria, es necesario que
-\begin{equation}\marginnote{Conservación local carga}
-\boxed{\frac{\partial\rho}{\partial t}
-+\vec{\nabla}\cdot\vec{J}=0.}\label{eccont}
+\begin{ley}{Conservación local de la carga}
+\begin{equation}
+\frac{\partial\rho}{\partial t}
++\vec{\nabla}\cdot\vec{J}=0.\label{eccont}
 \end{equation}
+\end{ley}
 Esta relación es conocida como la \textit{ecuación de continuidad}.
 
 \subsection{Corrientes Estacionarias}
@@ -94,9 +100,11 @@ Esta relación es conocida como la \textit{ecuación de continuidad}.
 Un caso de particular interés es aquel en que las corrientes son
 \textit{estacionarias}, es decir, en las que tanto $\rho$ como $\vec{J}$ \textit{no dependen del tiempo}. Bajo estas condiciones, la ecuación de continuidad requiere que la
 divergencia de la densidad de corriente sea nula:
-\begin{equation}\marginnote{Caso estacionario}
+\begin{resultado}[caso estacionario]
+\begin{equation}
  \vec{\nabla}\cdot\vec{J}=0. \label{divJ0}
 \end{equation}
+\end{resultado}
 
 
 % \subsection{Modelo de Conductividad}
@@ -160,9 +168,11 @@ Se ha encontrado \textit{experimentalmente} que la fuerza que actúa sobre una p
  \vec{F}_{\rm m}=q\,\vec{v}\times\vec{B}.
 \end{equation}
 Por lo tanto, la fuerza total que actúa sobre una carga $q$ en un punto del espacio con campo eléctrico $\vec{E}$ y magnético $\vec{B}$ es dada por la \textit{fuerza de Lorentz}\footnote{En honor a Hendrik Antoon Lorentz (1853-1928): físico y matemático holandés. Ganador del Premio Nobel de Física en 1902. Ver \url{http://es.wikipedia.org/wiki/Hendrik_Lorentz}.}
-\begin{equation}\marginnote{Fuerza de Lorentz}
-\boxed{ \vec{F}=q\left(\vec{E}+\vec{v}\times\vec{B}\right).}
+\begin{ley}{Fuerza de Lorentz}
+\begin{equation}
+ \vec{F}=q\left(\vec{E}+\vec{v}\times\vec{B}\right).
 \end{equation}
+\end{ley}
 La unidad de medida de la intensidad de campo magnético $\vec{B}$ es entonces  $[B]=Ns/Cm=Vs/m^2$ , que se define como un \textit{Tesla}: $1T:=Vs/m^2$. Alternativamente se define un
 \textit{Gauss} como $1G:=10^{-4}T$. \footnote{Por ejemplo, la magnitud del campo
 magnético interestelar oscila entre $0.1$ y $10$ $nT$, el campo magnético
@@ -176,10 +186,12 @@ Esto tiene como consecuencia que el campo magnético sólo puede cambiar la
 dirección de la velocidad de una carga y no su módulo (energía cinética).
 
 Si las cargas están distribuidas continuamente, entonces la fuerza magnética total sobre una región $V$ con densidad $\rho$ y velocidad $\vec{v}$ será
-\begin{equation}\marginnote{Fuerza magnética}
+\begin{resultado}[fuerza magnética]
+\begin{equation}
  \vec{F}_{\rm m}=\int_V
 \rho\vec{v}\times\vec{B}\,dV=\int_V\vec{J}\times\vec{B}\,dV. \label{fm1}
 \end{equation}
+\end{resultado}
 Podemos describir esta situación usando la \textbf{densidad de fuerza
 magnética} $\vec{f}_{\rm m}$, definida como la fuerza por unidad de volumen,
 dada por
@@ -234,9 +246,8 @@ d\vec{B}  \perp\left(  d\vec{x}', \vec{x}-\vec{x}' \right) ,
 y que, finalmente, el sentido del campo magnético es dado por la regla de la mano derecha a partir de los vectores $d\vec{x}'$ y $\vec{x}-\vec{x}'$. Ver figura \ref{fBS1}. 
 \begin{figure}[!h]
 \centerline{\includegraphics[height=6cm]{fig/fig-Biot-Savart-01.pdf}}
-\label{Esquema para la ley de Biot-Savart.}
-\label{fBS1}
 \caption{Ley de Biot-Savart.}
+\label{fBS1}
 \end{figure}
 En resumen,
 \begin{equation}
@@ -272,11 +283,13 @@ I\, d\vec{x}=(J dS)(\hat{n}d\ell)=(J\hat{n})(d\ell dS)=\vec{J}\,dV.
 \label{fig:tc}
 \end{figure}
 Con esto podemos encontrar la forma general que usaremos para la ley de Biot-Savart:
-\begin{equation}\marginnote{Ley de Biot-Savart}
- \boxed{B_i(x)=\frac{\mu_0}{4\pi}\int_V\varepsilon_{ijk}\,J_j(x')
-\frac{\left(x_k-x'_k\right)}{\left\vert\vec{x}-\vec{x}'\right\vert^3}dV'. }
+\begin{ley}{Ley de Biot-Savart}
+\begin{equation}
+ B_i(x)=\frac{\mu_0}{4\pi}\int_V\varepsilon_{ijk}\,J_j(x')
+\frac{\left(x_k-x'_k\right)}{\left\vert\vec{x}-\vec{x}'\right\vert^3}dV'. 
 \label{BS2}
 \end{equation}
+\end{ley}
 También podemos considerar una \textit{distribución superficial de corriente}, es decir una situación donde puede \textit{aproximarse} que la corriente está confinada sobre una superficie (de ancho nulo). Para describir esta distribución usamos la \textbf{densidad superficial de corriente}, que denotaremos como $\vec{j}$. Esta densidad superficial es definida tal que
 \begin{equation}
 \vec{J}\,dV=\vec{j}\,dS,
@@ -315,15 +328,19 @@ Reemplazándola en (\ref{BS2}) encontramos
 \left\vert\vec{x} -\vec{x}'\right\vert }dV'\right).
 \end{eqnarray}
 Por lo tanto, siempre es posible escribir el campo magnetostático como el rotor de un campo vectorial,
-\begin{equation}\marginnote{Potencial Vectorial}
-\boxed{B_i(x)=\varepsilon_{ijk}\,\partial_jA_k(x),}\label{rot-A}
+\begin{resultado}[potencial vectorial]
+\begin{equation}
+B_i(x)=\varepsilon_{ijk}\,\partial_jA_k(x),\label{rot-A}
 \end{equation}
+\end{resultado}
 donde hemos introducido el \textbf{potencial vectorial},
-\begin{equation}\marginnote{Pot. Vectorial particular}
-\boxed{A_k(x):=\frac{\mu_0}{4\pi}\int_V\frac{J_k(x')}{\left\vert\vec{x}-\vec{x}
-'\right\vert }\,dV'.}
+\begin{resultado}[potencial vectorial particular]
+\begin{equation}
+A_k(x):=\frac{\mu_0}{4\pi}\int_V\frac{J_k(x')}{\left\vert\vec{x}-\vec{x}
+'\right\vert }\,dV'.
 \label{defA}
 \end{equation}
+\end{resultado}
 Análogamente al caso electrostático, el \textit{potencial vectorial no es único}. En el caso magnético, sin embargo, la situación es algo menos trivial ya que es posible considerar un nuevo potencial vectorial
 \begin{equation}
 A'_i:=A_i+\partial_i\Psi(x), \label{gauge01}
@@ -417,15 +434,19 @@ Reemplazando (\ref{divA0}) y (\ref{lapAj}) en (\ref{rotB1}) encontramos la
 \boxed{\varepsilon_{ijk}\partial_jB_k=\mu_0J_i,}
 \end{equation}
 o, en notación vectorial,
-\begin{equation}\marginnote{Ley Ampère (diferencial)}
- \boxed{\vec\nabla\times\vec{B}=\mu_0\vec{J}.}\label{ley-Ampere}
+\begin{ley}{Ley de Ampère \textmd{(forma diferencial)}}
+\begin{equation}
+ \vec\nabla\times\vec{B}=\mu_0\vec{J}.\label{ley-Ampere}
 \end{equation}
+\end{ley}
 La versión integral de la ley de Ampère (obtenida integrando
 (\ref{ley-Ampere}) en una superficie $S$ con borde $\partial S$, y usando el
 teorema de Stokes) es
-\begin{equation}\marginnote{Ley Ampère (integral)}
- \boxed{\oint_{\partial S}\vec{B}\cdot d\vec{x}=\mu_0 I_S,}
+\begin{ley}{Ley de Ampère \textmd{(forma integral)}}
+\begin{equation}
+ \oint_{\partial S}\vec{B}\cdot d\vec{x}=\mu_0 I_S,
 \end{equation}
+\end{ley}
 donde $I_S=\int_S\vec{J}\cdot d\vec{S}$ es la corriente neta que fluye por $S$.
 
 \subsection{Ejemplo: Campo magnético producido por una línea infinita de
@@ -458,9 +479,11 @@ donde $\rho_0$ es una constante (positiva y con unidades de distancia). Sin emba
 En regiones en las que no existen corrientes, $\vec{J}=\vec{0}$, el
 rotor del campo magnético es nulo, $\vec{\nabla}\times\vec{B}=\vec{0}$. En
 este caso es \textit{posible escribir $\vec{B}$ como el gradiente de un campo escalar},
-\begin{equation}\marginnote{Potencial Escalar Magnético}
+\begin{definicion}[potencial escalar magnético]
+\begin{equation}
  \vec{B}=-\mu_0\vec\nabla\phi^*, \label{Bgradphi}
 \end{equation}
+\end{definicion}
 donde $\phi^*$ es llamado \textbf{potencial escalar magnético}. Ya que además
 el campo magnético es (siempre) libre de divergencias, tenemos que
 \begin{equation}
@@ -611,9 +634,11 @@ vector normal a la espira con dirección dada por la regla de la mano
 derecha aplicada a la curva orientada de acuerdo al sentido de circulación de
 la corriente\footnote{Equivalentemente, puede obtener este resultado a partir de \eqref{muintC} usando el teorema de Stokes.}. Con esto obtenemos que el momento magnético de una espira plana
 de área $A$ es siempre de la forma
-\begin{equation}\marginnote{Momento magnético espira plana}
- \boxed{\vec{\mu}=IA\,\hat{n}.}
+\begin{resultado}[momento magnético de una espira plana]
+\begin{equation}
+ \vec{\mu}=IA\,\hat{n}.
 \end{equation}
+\end{resultado}
 
 \subsection{Relación entre momento magnético y momento angular}
 En algunos sistemas se tiene que la densidad de carga eléctrica (en cada
@@ -739,9 +764,11 @@ definiendo el \textbf{(pseudo-)vector de magnetización} como la densidad de mom
 magnético, es decir, como el momento magnético por unidad de volumen en una
 pequeña región ($\Delta V\to 0$, desde el punto de vista macroscópico) del
 material:
-\begin{equation}\marginnote{Definición Magnetización}
+\begin{definicion}[magnetización]
+\begin{equation}
 \vec{M}(x):= \lim_{\Delta V\to 0} \frac{\Delta \vec{\mu}}{\Delta V}.
 \end{equation}
+\end{definicion}
 Como consecuencia, la magnetización tiene unidades de corriente por unidad de
 longitud: $[\vec{M}]={[\vec{\mu}]}/{L^3}={IL^2}/{L^3}={I}/{L}$.
 Con esta definición, tenemos que el momento magnético $d\vec{\mu}(x)$
@@ -793,10 +820,12 @@ V}\frac{\vec{j}^{\rm M}(x')}{\left\vert\vec{x}-\vec{x}'\right\vert}dS',}
 donde hemos definido la \textbf{densidad de corriente de magnetización}
 $\vec{J}^{\rm M}$ y la \textbf{densidad de corriente superficial de
 magnetización} $\vec{j}^{\rm M}$ por
-\begin{equation}\marginnote{corrientes de magnetización}
-\boxed{\vec{J}^{\rm M}(x):=\vec\nabla\times\vec{M}(x), \qquad \vec{j}^{\rm
-M}(x):=\vec{M}(x)\times\hat{n}(x).}
+\begin{definicion}[corrientes de magnetización]
+\begin{equation}
+\vec{J}^{\rm M}(x):=\vec\nabla\times\vec{M}(x), \qquad \vec{j}^{\rm
+M}(x):=\vec{M}(x)\times\hat{n}(x).
 \end{equation}
+\end{definicion}
 Estas definiciones de densidades de corriente, que pueden ser reales o
 ficticias dependiendo del origen de la magnetización $\vec{M}$, son de utilidad
 puesto que, de acuerdo a (\ref{AM01}), el campo producido por la magnetización
@@ -836,12 +865,14 @@ de donde obtenemos:
 \label{BM}
 \end{equation}
 donde hemos definido el \textbf{potencial escalar de magnetización}\footnote{Note que éste es un campo \textit{distinto} al potencial escalar magnético definido en la sección \ref{secpem}.}
-\begin{equation}\marginnote{Potencial escalar de magnetización}
- \boxed{\phi^*_{\rm M}(x):=\frac{1}{4\pi}\int_VM_j(x')\partial'_j\frac{1}{
+\begin{definicion}[potencial escalar de magnetización]
+\begin{equation}
+ \phi^*_{\rm M}(x):=\frac{1}{4\pi}\int_VM_j(x')\partial'_j\frac{1}{
 \left\vert\vec{x}-\vec{x}'\right\vert}dV'=\frac{1}{4\pi}
 \int_V\frac{\vec{M}(x')\cdot (\vec{x}-\vec{x}')}{\left\vert\vec{x}-\vec{x}
-'\right\vert^3} dV'. }
+'\right\vert^3} dV'. 
 \end{equation}
+\end{definicion}
 En un sistema general existirán, además de la magnetización, corrientes
 \textit{externas} (también llamadas \textit{libres} o \textit{de transporte}),
 por lo que la inducción magnética total es dada por:
@@ -851,12 +882,14 @@ por lo que la inducción magnética total es dada por:
 Usando (\ref{BS2}) y (\ref{BM}) encontramos finalmente una expresión para 
 la inducción magnética macroscópica total en un medio magnetizado y con
 corrientes externas:
-\begin{equation}\marginnote{$\vec{B}$: corrientes externas + magnetización}
-\boxed{ \vec{B}(x)=\frac{\mu_0}{4\pi}\int_V\frac{\vec{J}_{\rm ext}
+\begin{resultado}[$\vec{B}$ debido a corrientes externas y magnetización]
+\begin{equation}
+ \vec{B}(x)=\frac{\mu_0}{4\pi}\int_V\frac{\vec{J}_{\rm ext}
 (x')\times\left(\vec{x}-\vec{x}'\right)}{\left\vert\vec{x}-\vec{x}'\right\vert^3
-} dV' +\mu_0\vec{M}(x)-\mu_0\vec\nabla\phi^*_{\rm M}(x).}
+} dV' +\mu_0\vec{M}(x)-\mu_0\vec\nabla\phi^*_{\rm M}(x).
 \label{BMG}
 \end{equation}
+\end{resultado}
 
 \subsection{Excitación magnética}\label{sec:defH}
 Al calcular el rotor del campo definido en (\ref{BMG}), vea (\ref{ley-Ampere}),
@@ -872,9 +905,11 @@ De aquí, podemos escribir
 \end{equation}
 Esto motiva definir la \textbf{excitación magnética} (también llamada
 \textbf{intensidad de campo magnético}):
-\begin{equation}\marginnote{Excitación magnética}\label{defH}
-\boxed{\vec{H}(x):=\frac{1}{\mu_0}\vec{B}(x)-\vec{M}(x),}
+\begin{definicion}[excitación magnética]
+\begin{equation}\label{defH}
+\vec{H}(x):=\frac{1}{\mu_0}\vec{B}(x)-\vec{M}(x),
 \end{equation}
+\end{definicion}
 es decir,
 \begin{equation}\label{HJM}
 \vec{H}(x):=\frac{1}{4\pi}\int_V\frac{\vec{J}_{\rm ext}
@@ -882,9 +917,11 @@ es decir,
 } dV' -\vec\nabla\phi^*_{\rm M}(x) ,
 \end{equation}
 que satisface entonces la ``ley de Ampère'',
-\begin{equation}\marginnote{L. de Ampère para $\vec{H}$}
- \boxed{\vec\nabla\times\vec{H}=\vec{J}_{\rm ext}} \label{rotHj}
+\begin{ley}{Ley de Ampère para $\vec{H}$}
+\begin{equation}
+ \vec\nabla\times\vec{H}=\vec{J}_{\rm ext} \label{rotHj}
 \end{equation}
+\end{ley}
 o, en su versión integral,
 \begin{equation}
  \boxed{\oint_{\cal C}\vec{H}\cdot d\vec\ell=I_{\rm ext} .} \label{intHI}
@@ -896,9 +933,11 @@ externas del sistema, que son las corrientes que (en principio) pueden ser
 manipuladas.
 
 A partir de (\ref{HJM}) vemos que \textit{en regiones sin corrientes externas}, la excitación magnética puede derivarse íntegramente del potencial escalar de magnetización\footnote{Compare con \eqref{Bgradphi}.},
-\begin{equation}\marginnote{Si $\vec{J}_{\rm ext}=\vec{0}$}\label{HpM}
+\begin{resultado}[caso $\vec{J}_{\rm ext}=\vec{0}$]
+\begin{equation}\label{HpM}
 \vec{H}(x)= -\vec\nabla\phi^*_{\rm M}(x).
 \end{equation}
+\end{resultado}
 
 \subsection{Condiciones de continuidad en interfases}
 \begin{figure}[!h]

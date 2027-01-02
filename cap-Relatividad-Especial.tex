@@ -134,18 +134,18 @@ Ilustraremos los eventos en un \textbf{diagrama de espaciotiempo}. Por ejemplo, 
 \end{figure}
 
 \subsection{Principio de Relatividad}
-\begin{quotation}
-\ovalbox{Todos los sistemas de referencia inerciales (SRI's) son equivalentes.}
-\end{quotation}
+\begin{ley}{Principio de Relatividad}
+Todos los sistemas de referencia inerciales (SRI's) son equivalentes.
+\end{ley}
 
 Recuérdese que un SRI es aquel con respecto al cual un cuerpo \textit{sobre el que no actúan agentes externos (fuerzas)} se mueve en línea recta a velocidad
 constante.
 
 
 \subsection{Principio de la constancia de la velocidad de la Luz}
- \begin{quotation}
-\ovalbox{La velocidad (rapidez) de la luz tiene el mismo valor en todo SRI.}
-\end{quotation}
+\begin{ley}{Principio de la constancia de la velocidad de la luz}
+La velocidad (rapidez) de la luz tiene el mismo valor en todo SRI.
+\end{ley}
 Más detalladamente, esto significa que las señales luminosas se propagan, \textit{en el vacío}, rectilíneamente con la misma rapidez ($=:c$) en todo instante, en todas direcciones, en todos los SRI's, independiente del movimiento de sus fuentes. El resultado del experimento de Michelson-Morley es consistente con el principio de constancia de la velocidad de la luz.
 
 Además, se supone que la interacción electromagnética (``la luz'') se propaga a la \textit{máxima velocidad posible}. En otras palabras, se supone que no existe una señal (más rigurosamente, una forma de propagar energía) que viaje con rapidez mayor a la de la luz.
@@ -161,10 +161,10 @@ Por lo tanto, en la teoría de RE, la existencia de una velocidad máxima de pro
 De hecho, la definición actual del patrón de longitud en el Sistema
 Internacional (SI), el metro, se basa en medidas de tiempo. En 1983 (en la 17a
 conferencia de pesos y medidas) se acordó que\footnote{Recuerde además que, por definición, un segundo es ``la duración de 9.192.631.770 periodos de la radiación correspondiente a la transición entre los dos niveles hiperfinos del estado fundamental del átomo de Cesio 133''. Ver \href{http://physics.nist.gov/cuu/Units/current.html}{esta} página del NIST para un resumen de las unidades en el S.I. e información de la historia asociada a cada unidad.}.
-\begin{quotation}
-\ovalbox{Un \textbf{metro} es la distancia que la luz recorre en
-$1/299792458$ segundos.}
-\end{quotation}
+\begin{definicion}[metro]
+Un \textbf{metro} es la distancia que la luz recorre en
+$1/299792458$ segundos.
+\end{definicion}
 Como una consecuencia de esta definición, la rapidez de la luz es hoy una
 cantidad \textit{exacta} con valor
 \begin{equation}
@@ -400,9 +400,11 @@ t'=\frac{t-\frac{Vx}{c^2}}{\sqrt{1-\frac{V^2}{c^2}}}, \qquad
 x'=\frac{x-Vt}{\sqrt{1-\frac{V^2}{c^2}}}. \label{b1}
 \end{equation}
 Definimos el ``factor de Lorentz'' $\gamma:={1}/{\sqrt{1-\beta^ 2}}$, de modo que podemos escribir:
-\begin{equation}\marginnote{Boost 1D}
-\boxed{ct'=\gamma (ct-\beta x), \qquad x'=\gamma(x-\beta ct).} \label{boost1}
+\begin{resultado}[boost 1D]
+\begin{equation}
+ct'=\gamma (ct-\beta x), \qquad x'=\gamma(x-\beta ct). \label{boost1}
 \end{equation}
+\end{resultado}
 
 Esta transformación es conocida como un \textbf{boost} (o transformación de Lorentz simple) en la dirección $x$ y representa la transformación de las coordenadas espaciotemporales \textit{de un mismo evento} desde un SRI $K$ a otro $K'$, que se mueve con velocidad $V$ con respecto al primero.
 
@@ -596,12 +598,14 @@ La clasificación de eventos asociada al cono de luz está relacionada con los v
 
 \subsection{Boost en una dirección arbitraria}
 En la sección \ref{secboostx} supusimos implícitamente que las coordenadas asociadas a las direcciones normales ($y$ y $z$) a la velocidad relativa de los dos SRI's (eje $x$) no son alteradas por la transformación (la contracción de Lorentz sólo se produce en la dirección de movimiento). En otras palabras, las transformaciones \eqref{boost1} son complementadas con $y'=y$ y $z'=z$. Podemos generalizar este resultado al caso en que la velocidad relativa entre los SRI's $K$ y $K'$ está dirigida en una dirección arbitraria, separando los vectores $\vec{x}$ y $\vec{x}'$ en componentes paralela y perpendicular a la velocidad relativa $\vec{V}=c\vec{\beta}$. Usando el hecho que la componente perpendicular es inalterada, y además el boost unidimensional \eqref{boost1} para la componente paralela, es decir, $\vec{x}'_\perp=\vec{x}_\perp$ mientras que  $x'_\parallel=\gamma(x_\parallel-\beta ct)$, con $x_\parallel:=\hat{\beta}\cdot\vec{x}$, $\vec{x}_\perp=\vec{x}-x_\parallel\hat{\beta}$, $\hat{\beta}=\vec{V}/V=\vec{\beta}/\beta$, etc., es simple verificar que la TL correspondiente a un boost en una dirección arbitraria es de la forma
-\begin{equation}\label{bg1}\marginnote{Boost dirección arbitraria}
-\boxed{\vec{x}' =\vec{x}+\frac{\left(  \gamma-1\right)  }{\beta^2}\left(  \vec{\beta}\cdot\vec{x}\right)  \vec{\beta}-\gamma ct\vec{\beta},}
+\begin{resultado}[boost en una dirección arbitraria]
+\begin{equation}\label{bg1}
+\vec{x}' =\vec{x}+\frac{\left(  \gamma-1\right)  }{\beta^2}\left(  \vec{\beta}\cdot\vec{x}\right)  \vec{\beta}-\gamma ct\vec{\beta},
 \end{equation}
 \begin{equation}\label{bg2}
-\boxed{ct' = \gamma\left( ct-\vec{\beta}\cdot\vec{x}\right).}
+ct' = \gamma\left( ct-\vec{\beta}\cdot\vec{x}\right).
 \end{equation}
+\end{resultado}
 Esta TL describe el cambio entre los SRI's $K$ y $K'$, tal que $K'$ se mueve con velocidad $\vec{V}=c\vec{\beta}$ respecto a $K$, pero donde los ejes espaciales de $K$ y $K'$ son paralelos (en este sentido, esta TL \textit{no incluye rotaciones}).
 
 \subsubsection{Composición de velocidades.}
@@ -1313,9 +1317,11 @@ Reemplazando (\ref{idb1}) y (\ref{idb2}) en (\ref{genboost}) obtenemos el boost 
 Definiremos la \textbf{4-velocidad} como una cantidad que sea un vector bajo
 TL's y que está \textit{relacionada} con la usual velocidad. Recuerde que la velocidad de una partícula \textit{no forma} directamente un 4-vector bajo TL's, ver (\ref{transv}).
 Para esto, usaremos el intervalo de tiempo propio $d\tau={ds}/{c}=\gamma^{-1}dt$ sobre la trayectoria de una partícula, que es un escalar bajo TL's, \textit{para parametrizar la línea de mundo de la misma partícula}. En lugar de usar $\vec{x}=\vec{x}(t)$, usaremos $x^\mu=x^\mu(\tau)$, y definimos la 4-velocidad (instantánea) por
-\begin{equation}\marginnote{4-velocidad}
-\boxed{u^\mu :=\frac{dx^\mu }{d\tau}. \label{def4vel}}
+\begin{definicion}[4-velocidad]
+\begin{equation}
+u^\mu :=\frac{dx^\mu }{d\tau}. \label{def4vel}
 \end{equation}
+\end{definicion}
 Debido a las propiedades de transformación de las coordenadas $x^\mu$ y del
 tiempo propio $d\tau$, es directo verificar que la 4-velocidad $u^\mu$ es un
 4-vector (contravariante) bajo TL's. Además, la definición
@@ -1356,9 +1362,11 @@ c,-\gamma \vec{v})$.
 \subsection{4-aceleración}
 Análogamente a la 4-velocidad, definimos la \textbf{4-aceleración}
 $\mathsf{a}^\mu$ de una partícula, por
-\begin{equation}\marginnote{4-aceleración}
-\boxed{\mathsf{a}^\mu:=\frac{du^\mu}{d\tau}.}
+\begin{definicion}[4-aceleración]
+\begin{equation}
+\mathsf{a}^\mu:=\frac{du^\mu}{d\tau}.
 \end{equation}
+\end{definicion}
 Usando la identidad (\ref{uuc2}) es directo probar que
 \begin{equation}
 \mathsf{a}^\mu u_\mu\equiv 0.

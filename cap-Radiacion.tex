@@ -165,9 +165,11 @@ Para entender mejor estas relaciones, considere por simplicidad el caso en que l
 $\Psi_{\rm ret}(\vec{x},t)=0$ para $t>t_{\rm f}$. Note que tanto $\Psi_{\rm i}$ como $\Psi_{\rm f}$ satisfacen la ecuación de la onda homogénea.
 
 Como en general nos interesa predecir los campos producidos por una distribución de cargas y corrientes, es decir, calcular cuánto valdrán los campos electromagnéticos en el futuro, nos concentraremos en los potenciales retardados. Las expresiones para estos potenciales son similares a aquellas válidas en los casos electrostático y magnetostático, ver \eqref{perho} y \eqref{defA} respectivamente, salvo que las fuentes dentro de la integral están evaluadas en el tiempo retardado, que depende tanto del tiempo como de la posición\footnote{Note que esta propiedad no es en general válida si los potenciales satisfacen gauges distintos al de Lorenz.}. Esto muestra que los potenciales retardados en un punto $\vec{x}$ y tiempo $t$ son una \textit{superposición de términos proporcionales a las fuentes ubicadas en \textit{cada punto} $\vec{x}'$, pero en tiempos anteriores} $t_{\rm ret}$, de forma tal que el \textit{evento}\footnote{es decir, un punto determinado del espacio y del tiempo.} definido por $(ct_{\rm ret},\vec{x}')$ tiene una \textit{relación tipo luz} con el evento $(ct,\vec{x})$. Esto último significa, como se desprende de (\ref{deftret}), que
-\begin{equation}\marginnote{relación tipo luz}
+\begin{resultado}[relación tipo luz]
+\begin{equation}
  c^2(t-t_{\rm ret})^2-|\vec{x}-\vec{x}'|^2=0.
 \end{equation}
+\end{resultado}
 En otras palabras, los valores del campo en un evento dado están determinados por los valores de las fuentes en los puntos del \textbf{cono de luz pasado} asociado a tal evento. Ver figura \ref{fig:cdl2}.
 \begin{figure}[!h]
 \centerline{\includegraphics[height=5.5cm]{fig/fig-cono-de-luz-01.pdf}}
@@ -503,10 +505,12 @@ La sustitución en (\ref{dtA}) conduce entonces a
 \end{eqnarray}
 Tenemos ahora los ingredientes necesarios para calcular el campo eléctrico:
 \begin{eqnarray}
-4\pi\varepsilon\vec{E}&=&\frac{q}{(R-\vec{\beta}\cdot\vec{R})^2}\left[\frac{\hat{n}}{\gamma^2(1-\vec{\beta}\cdot\hat{n})}+\frac{1}{c^2}\frac{(\vec{a}\cdot\vec{R})\hat{n}}{(1-\vec{\beta}\cdot\hat{n})}-\vec\beta-\frac{1}{c^2}\vec{a}R-\frac{1}{c^2}\frac{\vec{\beta}(\vec{a}\cdot\vec{R})}{(1-\vec{\beta}\cdot\hat{n})}+\vec\beta-\frac{\vec\beta}{\gamma^2(1-\vec{\beta}\cdot\hat{n})}\right] \nonumber \\
+4\pi\varepsilon\vec{E}&=&\frac{q}{(R-\vec{\beta}\cdot\vec{R})^2}\left[\frac{\hat{n}}{\gamma^2(1-\vec{\beta}\cdot\hat{n})}+\frac{1}{c^2}\frac{(\vec{a}\cdot\vec{R})\hat{n}}{(1-\vec{\beta}\cdot\hat{n})}-\vec\beta-\frac{1}{c^2}\vec{a}R\right. \nonumber\\
+&&\left.{}-\frac{1}{c^2}\frac{\vec{\beta}(\vec{a}\cdot\vec{R})}{(1-\vec{\beta}\cdot\hat{n})}+\vec\beta-\frac{\vec\beta}{\gamma^2(1-\vec{\beta}\cdot\hat{n})}\right] \nonumber \\
 &=&\frac{q}{(R-\vec{\beta}\cdot\vec{R})^2}\left[\frac{\hat{n}-\vec\beta}{\gamma^2(1-\vec{\beta}\cdot\hat{n})}+\frac{1}{c^2}\frac{(\vec{a}\cdot\vec{R})\hat{n}}{(1-\vec{\beta}\cdot\hat{n})}-\frac{1}{c^2}\vec{a}R-\frac{1}{c^2}\frac{\vec{\beta}(\vec{a}\cdot\vec{R})}{(1-\vec{\beta}\cdot\hat{n})}\right] \\
 &=&\frac{q(\hat{n}-\vec\beta)}{\gamma^2R^2(1-\vec{\beta}\cdot\hat{n})^3}+\frac{q}{c^2(R-\vec{\beta}\cdot\vec{R})^2}\left[\frac{(\vec{a}\cdot\vec{R})\hat{n}}{(1-\vec{\beta}\cdot\hat{n})}-\vec{a}R-\frac{\vec{\beta}(\vec{a}\cdot\vec{R})}{(1-\vec{\beta}\cdot\hat{n})}\right] \\
-&=&\frac{q(\hat{n}-\vec\beta)}{\gamma^2R^2(1-\vec{\beta}\cdot\hat{n})^3}+\frac{q}{c^2R^2(1-\vec{\beta}\cdot\hat{n})^3}\left[(\vec{a}\cdot\vec{R})\hat{n}-\vec{a}R+\vec{a}\vec{\beta}\cdot\vec{R}-\vec{\beta}(\vec{a}\cdot\vec{R})\right] \\
+&=&\frac{q(\hat{n}-\vec\beta)}{\gamma^2R^2(1-\vec{\beta}\cdot\hat{n})^3}\nonumber\\
+&&{}+\frac{q}{c^2R^2(1-\vec{\beta}\cdot\hat{n})^3}\left[(\vec{a}\cdot\vec{R})\hat{n}-\vec{a}R+\vec{a}\vec{\beta}\cdot\vec{R}-\vec{\beta}(\vec{a}\cdot\vec{R})\right] \\
 &=&\frac{q(\hat{n}-\vec\beta)}{\gamma^2R^2(1-\vec{\beta}\cdot\hat{n})^3}+\frac{q}{c^2R(1-\vec{\beta}\cdot\hat{n})^3}\left[(\vec{a}\cdot\hat{n})(\hat{n}-\vec{\beta})-\vec{a}+\vec{a}\vec{\beta}\cdot\hat{n}\right] .
 \end{eqnarray}
 Usando la identidad
@@ -515,19 +519,23 @@ Usando la identidad
 \times{\vec{a}}\right],
 \end{equation}
 encontramos finalmente que\textit{ el campo eléctrico generado por una carga $q$ en movimiento arbitrario} es de la forma
-\begin{equation}\marginnote{campo $\vec{E}$ carga $q$}
-\boxed{\vec{E}(\vec{x},t)=\vec{E}_{(1)}+\vec{E}_{(2)}=\frac{q}{4\pi\varepsilon}\left.\frac{\left(
+\begin{resultado}[campo $\vec{E}$ de una carga $q$]
+\begin{equation}
+\vec{E}(\vec{x},t)=\vec{E}_{(1)}+\vec{E}_{(2)}=\frac{q}{4\pi\varepsilon}\left.\frac{\left(
 \hat{n}-\vec{\beta}\right)
 }{\gamma^2R^2\left(1-\vec{\beta}\cdot\hat{n}\right)^3}\right|_{\rm ret}+
 \frac{q\mu}{4\pi}\left.\frac{\hat{n}\times\left[ \left( \hat{n}-\vec{\beta}\right)
 \times{\vec{a}}\right] }{R\left( 1-\vec{\beta}\cdot\hat{n}\right)
-^3}\right|_{\rm ret} .} \label{Egen}
+^3}\right|_{\rm ret} . \label{Egen}
 \end{equation}
+\end{resultado}
 El campo magnético puede calcularse de forma similar, encontrándose que \textit{puede expresarse completamente en términos del campo eléctrico}:
-\begin{equation}\marginnote{campo $\vec{B}$ carga $q$}
-\boxed{\vec{B}(\vec{x},t)=\frac{1}{c}\left. \hat{n}\right|_{\rm
-ret}\times\vec{E}(\vec{x},t) .}
+\begin{resultado}[campo $\vec{B}$ de una carga $q$]
+\begin{equation}
+\vec{B}(\vec{x},t)=\frac{1}{c}\left. \hat{n}\right|_{\rm
+ret}\times\vec{E}(\vec{x},t) .
 \end{equation}
+\end{resultado}
 Este resultado muestra, por lo tanto, que \textit{el campo magnético producido por una carga puntual es, en cada punto del espacio, perpendicular al campo eléctrico y al vector que une la posición \underline{retardada} de la carga con el punto de observación}.
 
 Note que para distancias $r$ muy grandes (comparadas con las dimensiones de la
@@ -662,9 +670,11 @@ Este resultado es conocido como \emph{fórmula de Larmor}\footnote{Joseph Larmor
 %\begin{equation}
 %\boxed{P=\frac{2q^2}{3c^3}\,\vec{a}^2.}\label{R-larmor}
 %\end{equation}
-\begin{equation}\marginnote{fórmula de Larmor}
-\boxed{P(t)=\frac{q^2\mu}{6\pi c}\,\vec{a}^2_{\rm ret}.}\label{R-larmor}
+\begin{resultado}[fórmula de Larmor]
+\begin{equation}
+P(t)=\frac{q^2\mu}{6\pi c}\,\vec{a}^2_{\rm ret}.\label{R-larmor}
 \end{equation}
+\end{resultado}
 
 Este importante resultado implica, en particular, que cargas de igual magnitud, pero masas distintas sometidas a la acción de una misma fuerza (o fuerzas de igual magnitud) radian con potencias distintas si sus masas son distintas. Por ejemplo, \textit{en un sistema formado por protones y electrones, acelerados bajo la acción de un mismo campo eléctrico externo, serán los electrones quienes más energía radiarán} puesto que, si bien sus cargas son iguales en módulo, la masa de los electrones es mucho menor que la de los protones ($m_{\rm p}\approx 1836\,m_{\rm e}$, ver apéndice \ref{app:constantes}. Por lo tanto, $P_{\rm e}\approx 3\times 10^6\, P_{\rm p}$). Como consecuencia, en \textit{primera aproximación, son los electrones los principales responsables de la radiación emitida por un sistema}.
 
@@ -1076,7 +1086,8 @@ Para el caso del campo producido por una carga puntual, la expresión (\ref{defA
 Para simplificar la integral introducimos la nueva variable de integración
 $t':=t_{\rm ret}(t)=t-{R}/{c}$ y usamos (\ref{dtt'2}), de modo que podemos escribir
 \begin{align}
-\int_0^{T}\left.\frac{\hat{n}\times\left[\left(\hat{n}-\vec{\beta}\right)\times\vec{a}\right] }{\left(1-\vec{\beta}\cdot\hat{n}\right)^3}\right|_{\rm ret} e^{-i\omega_{m}t}dt &= \int_{-R/c}^{T-R/c}\left.\frac{\hat{n}\times\left[ \left( \hat{n}-\vec{\beta}\right)\times{\vec{a}}\right] }{\left( 1-\vec{\beta}\cdot\hat{n}\right)^3}\right|_{t'}e^{-i\omega_m (t'+R(t')/c)}\left(1-\vec{\beta}\cdot\hat{n}\right) dt' \\
+&\int_0^{T}\left.\frac{\hat{n}\times\left[\left(\hat{n}-\vec{\beta}\right)\times\vec{a}\right] }{\left(1-\vec{\beta}\cdot\hat{n}\right)^3}\right|_{\rm ret} e^{-i\omega_{m}t}dt \nonumber\\
+&= \int_{-R/c}^{T-R/c}\left.\frac{\hat{n}\times\left[ \left( \hat{n}-\vec{\beta}\right)\times{\vec{a}}\right] }{\left( 1-\vec{\beta}\cdot\hat{n}\right)^3}\right|_{t'}e^{-i\omega_m (t'+R(t')/c)}\left(1-\vec{\beta}\cdot\hat{n}\right) dt' \\
 &= \int_{-R/c}^{T-R/c}\left.\frac{\hat{n}\times\left[ \left( \hat{n}-\vec{\beta}\right)
 \times{\vec{a}}\right] }{\left(1-\vec{\beta}\cdot\hat{n}\right)^2}
 \right|_{t'}e^{-i\omega_m (t'+R(t')/c)} dt' \\
@@ -1122,8 +1133,9 @@ Es posible simplificar aún más esta expresión usando la identidad
 \end{equation}
 y efectuando una integración por partes, ya que
 \begin{align}
-\frac{1}{c}\int_0^{T}\frac{\hat{n}\times\left[\left(\hat{n}-\vec{\beta}\right)
+&\frac{1}{c}\int_0^{T}\frac{\hat{n}\times\left[\left(\hat{n}-\vec{\beta}\right)
 \times\vec{a}\right]}{\left(1-\vec{\beta}\cdot\hat{n}\right)^2} e^{-i\omega_{m}\left(t-\frac{1}{c}\vec{z}\cdot\hat{n}\right)}dt
+\nonumber\\
 &= \left.\frac{\hat{n}\times\left(\hat{n}\times\vec{\beta}\right)
 }{\left(1-\vec{\beta}\cdot\hat{n}\right)} e^{-i\omega_{m}\left(t-\frac{1}{c}\vec{z}\cdot\hat{n}\right)  }\right|^T_0
 \nonumber\\
@@ -1152,13 +1164,15 @@ Nuestro resultado final es entonces una expresión analítica para la potencia p
 $\omega_m=m\omega_1=2\pi {m}/{T}$ por una carga $q$ que se mueve en una
 trayectoria periódica arbitraria (en general, relativista) $\vec{z}(t)$, de
 periodo $T$:
-\begin{equation}\marginnote{Distribución discreta de potencia}
-\boxed{\left\langle \frac{dP_{m}}{d\Omega}\right\rangle (\hat{n})
+\begin{resultado}[distribución discreta de potencia]
+\begin{equation}
+\left\langle \frac{dP_{m}}{d\Omega}\right\rangle (\hat{n})
 =\frac{q^2\mu}{4\pi c}\frac{m^2\omega_1^4}{\left(2\pi\right)^3}\left|
 \int_0^{2\pi/\omega_1}\left(  \vec{v}\times\hat{n}\right)
-e^{-i\omega_{m}\left(t-\frac{\vec{z}\cdot\hat{n}}{c}\right)}dt\right|^2.}
+e^{-i\omega_{m}\left(t-\frac{\vec{z}\cdot\hat{n}}{c}\right)}dt\right|^2.
 \label{promradperiódico}
 \end{equation}
+\end{resultado}
 Como consecuencia, encontramos que $\left\langle {dP_{m}}/{d\Omega}\right\rangle=0$ para $m=0$, por lo que \eqref{dPdOsumm} puede entonces ser reescrita como
 \begin{equation}
 \boxed{\left\langle \frac{dP}{d\Omega}\right\rangle (\hat{n}) = \sum_{m=1}^\infty\left\langle \frac{dP_{m}}{d\Omega}\right\rangle (\hat{n}).}
@@ -1366,13 +1380,15 @@ En el caso de la radiación de una carga acelerada, tenemos
 \end{equation}
 
 Ahora usamos la misma técnica usada en el caso periódico, consistente en cambiar variable de integración desde $t$ hasta $t'=t_{\rm ret}$. De forma análoga, encontramos entonces que la energía total irradiada por unidad de ángulo sólido e intervalo de frecuencia es (en el límite $r\to\infty$)
-\begin{equation}\marginnote{Distribución de energía en frecuencia}
-\boxed{\frac{d^2E}{d\Omega d\omega}(\hat{n},\omega)
+\begin{resultado}[distribución de energía en frecuencia]
+\begin{equation}
+\frac{d^2E}{d\Omega d\omega}(\hat{n},\omega)
 =\frac{q^2\mu}{16\pi^3c}\left|\int_{-\infty}^{\infty
 }\frac{\hat{n}\times\left[ \left( \hat{n}-\vec{\beta}\right)
 \times{\vec{a}}\right] }{\left( 1-\vec{\beta}\cdot\hat{n}\right)^2}
-e^{-i\omega (t-\vec{z}(t)\cdot\hat{n}/c)} dt\right|^2 .} \label{dEdOdo}
+e^{-i\omega (t-\vec{z}(t)\cdot\hat{n}/c)} dt\right|^2 . \label{dEdOdo}
 \end{equation}
+\end{resultado}
 En general, \textit{una carga en un movimiento arbitrario irradiará en un continuo de frecuencias}. Esto se refleja en que ${d^2E}/{d\Omega d\omega}$ será una cierta función continua de la frecuencia $\omega$ de emisión.
 
 Note además que es posible usar una expresión análoga a (\ref{promradperiódico}) para el caso del espectro continuo, bajo ciertas condiciones adicionales. Usando la identidad (\ref{iddt1}) tenemos que
@@ -1388,12 +1404,14 @@ e^{-i\omega\left(t-\frac{1}{c}\vec{z}\cdot\hat{n}\right)}\right|^{+\infty}_{-\in
 e^{-i\omega\left(t-\frac{1}{c}\vec{z}\cdot\hat{n}\right)  }dt. \label{intpartes2}
 \end{align}
 En general, el primer término del lado derecho de esta expresión puede no ser nulo. Sin embargo, \textit{si la velocidad de la carga tiende a cero para} $t\to\pm\infty$, entonces el primer término del lado derecho de \eqref{intpartes2} se anula y podemos escribir
+\begin{resultado}[caso $\vec{v}\to\vec{0}$ para $t\to\pm\infty$]
 \begin{equation}
-\boxed{\frac{d^2E}{d\Omega d\omega}(\hat{n},\omega)
+\frac{d^2E}{d\Omega d\omega}(\hat{n},\omega)
 =\frac{q^2\mu\omega^2}{16\pi^3c}\left|\int_{-\infty}^{+\infty}
 \left(  \vec{v}\times\hat{n}\right)
-e^{-i\omega\left(t-\frac{\vec{z}\cdot\hat{n}}{c}\right)  }dt\right|^2 .} \label{dEdOdo2} \marginnote{Si $\vec{v}\to\vec{0}$ para $t\to\pm\infty$}
+e^{-i\omega\left(t-\frac{\vec{z}\cdot\hat{n}}{c}\right)  }dt\right|^2 . \label{dEdOdo2}
 \end{equation}
+\end{resultado}
 
 \section{Dipolo de Hertz (dipolo eléctrico ideal)}
 
