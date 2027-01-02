@@ -1,0 +1,70 @@
+% Conos de luz futuro y pasado del evento (ct,x), con un evento fuente en el tiempo retardado
+% Compilar con: pdflatex fig-cono-de-luz-01.tex y copiar el resultado a ../fig/fig-cono-de-luz-01.pdf
+\documentclass[border=2pt]{standalone}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[default,scaled=0.96]{sourcesanspro}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows,positioning}
+
+\definecolor{fmazul}{HTML}{1F4E79}   % cono de luz
+\definecolor{fmgris}{HTML}{5B6470}   % flechas indicadoras
+\definecolor{fmoro}{HTML}{F2A541}    % eventos
+\def\opacidad{0.58}  % de los conos: deja ver lo que queda por debajo
+\tikzset{
+  eje/.style={->,line width=0.8pt},
+  indica/.style={->,fmgris,line width=0.7pt},
+  manto/.style={draw=fmazul!80!black,line width=0.6pt,line join=round,
+    left color=fmazul,right color=fmazul!12,fill opacity=\opacidad},
+  interior/.style={draw=fmazul!80!black,line width=0.6pt,
+    left color=fmazul!12,right color=fmazul,fill opacity=\opacidad},
+  rotulo/.style={inner sep=2pt,align=center},
+  evento/.style={circle,draw=black,fill=fmoro,line width=0.7pt,inner sep=0pt,minimum size=5pt},
+}
+\begin{document}
+\small
+\begin{tikzpicture}[>=stealth']
+% El origen de la figura es el vértice del cono, el evento (ct,x)
+\def\h{2.06}  % altura de cada cono
+\def\a{1.93}  % semiejes de la elipse que limita cada cono
+\def\b{0.42}  % mayor \b: conos vistos desde un ángulo más elevado
+% Ángulo de los puntos donde las generatrices del contorno son tangentes a la elipse
+\pgfmathsetmacro{\q}{asin(\b/\h)}
+
+%%%% por debajo de los conos: ejes
+\coordinate (O) at (-1.16,-1.05);
+\draw[eje] (O) -- ++(0,2.5) coordinate (T);
+\draw[eje] (O) -- ++(2.91,0) coordinate (X);
+\draw[eje] (O) -- ++(-2.04,-1.53) coordinate (Y);
+
+%%%% cono pasado
+\path[manto]
+  (0,0) -- ({\a*cos(\q)},{-\h+\b*sin(\q)})
+  arc[start angle=\q,end angle=-180-\q,x radius=\a,y radius=\b] -- cycle;
+%%%% cono futuro: manto exterior y superficie interior visible
+\path[manto]
+  (0,0) -- ({\a*cos(\q)},{\h-\b*sin(\q)})
+  arc[start angle=-\q,end angle=-180+\q,x radius=\a,y radius=\b] -- cycle;
+\path[interior] (0,\h) ellipse [x radius=\a,y radius=\b];
+
+%%%% rótulos de los ejes
+\node[rotulo,below right=0pt and 1pt of T] {$ct$};
+\node[rotulo,right=0pt of X] {$x$};
+\node[rotulo,above left=0pt of Y] {$y$};
+
+%%%% eventos: la fuente está sobre el cono de luz pasado
+\node[evento] (E) at (0,0) {};
+\node[evento] (F) at ({-\a*cos(\q)},{-\h+\b*sin(\q)}) {};
+\node[rotulo,right=0.75cm of E] (nE) {$(ct,\vec{x})$};
+\draw[indica] (nE) -- ([xshift=2pt]E.east);
+\node[rotulo,below left=0.65cm and -0.35cm of F] (nF) {$(ct_\mathrm{ret},\vec{x}')$};
+\draw[indica] (nF) -- ([shift={(-120:4.5pt)}]F);
+
+%%%% rótulos de los conos
+\node[rotulo] (cf) at ([shift={(3,1.2)}]E) {cono de luz\\ futuro};
+\draw[indica] (cf.west) to[bend left=20] ([shift={(1.5,1.43)}]E);
+\node[rotulo] (cp) at ([shift={(3,-1.75)}]E) {cono de luz\\ pasado};
+\draw[indica] (cp.west) to[bend right=20] ([shift={(1.45,-2.02)}]E);
+\end{tikzpicture}
+\end{document}
